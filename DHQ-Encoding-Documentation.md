@@ -4,7 +4,7 @@ This document provides an introduction to using the DHQ markup language. Because
 
 The following is a checklist of things to look for in the encoded document.
 
-*If converting via OxGarage, you may need to do significant cleanup of the resulting TEI. The following are some possible conversion artifacts that should be addressed, and there may be others not listed here:*
+**If converting via OxGarage, you may need to do significant cleanup of the resulting TEI. The following are some possible conversion artifacts that should be addressed, and there may be others not listed here:**
 
 * &lt;p type=&quot;endnote text&quot;&gt; or &lt;p type=&quot;footnote text&quot;&gt; around the content of notes
 * convert all &lt;hi rend=&quot;bold&quot;&gt;, etc., to semantic markup
@@ -13,7 +13,7 @@ The following is a checklist of things to look for in the encoded document.
 * remove unnecessary attributes from &lt;graphic&gt; (anything except @url)
 * remove &lt;desc&gt; inside &lt;figure&gt; once no longer needed
 
-*In addition, the following features should be encoded:*
+**In addition, the following features should be encoded:**
 
 * All titles should be encoded as &lt;title&gt;; use @rend to distinguish between titles rendered in italics, in quotation marks, or with no rendition
 * Any technical terms (or words which are treated as special terms, even if not strictly technical) should be encoded with &lt;term&gt;
@@ -29,7 +29,7 @@ The following is a checklist of things to look for in the encoded document.
 * Any footnotes or endnotes should be encoded at the point of attachment with &lt;note&gt;. Any bibliographic references within the notes should be moved into the bibliography; notes should be used only for prose comments. Any note which consists solely of a bibliographic reference can be eliminated.
 * Any lists should be encoded with &lt;list&gt; and &lt;item&gt;. By default, lists are considered to be unordered, but the @type attribute can be used to indicate that a list is ordered (i.e. numbered).
 
-*Ask yourself the following questions before requesting a server update:*
+**Ask yourself the following questions before considering the encoding process complete:**
 
 * Is your DHQ-TEI document valid?
 ** Is the entire document structure accurately represented in the nesting of &lt;div&gt; elements?
