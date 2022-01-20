@@ -300,7 +300,7 @@ The &lt;quote&gt; element is used for quotations of material from outside the te
 * The @source attribute carries a pointer to the associated <bibl> in the bibliography.
 * When accompanied by a bibliographic citation (encoded as &lt;ptr&gt; or &lt;ref&gt;), a quote should be enclosed within a &lt;cit&gt; element to associate the quote and the citation.
 
-*&lt;cit&gt;*
+#### &lt;cit&gt; ####
 
 The &lt;cit&gt; element is used to represent complete citation: a quotation and the source from which it is taken. It groups together a &lt;quote&gt; element and some form of bibliographic reference.
 
@@ -365,9 +365,9 @@ The &lt;ptr&gt; element is an empty element, used for internal bibliographic ref
 
 The &lt;ptr&gt; element is used in three cases:
 
-# For simple internal references to bibliographic items, in cases where the link text can be automatically generated from the @label attribute on &lt;bibl&gt; and the @loc attribute on &lt;ptr&gt; (e.g. &quot;Smith 2008, 19&quot;). The @target attribute on &lt;ref&gt; contains the @xml:id of the targeted bibl, preceded by a hash mark (#): e.g. &lt;ptr target=&quot;#smith2008&quot;/&gt;. In cases where the author wants to supply some additional text for the link (e.g. &quot;see Smith's excellent introduction, especially page 19&quot;) the &lt;ref&gt; element should be used instead of &lt;ptr&gt;.
-# For simple references to external URIs from within the bibliography. In these cases, the @target attribute on ref carries the full URI (including the protocol: &quot;http://&quot;, etc.).
-# For references to the DHQ "annex", which is where author-supplied code/components that DHQ does not support are stored. We encode these references as &lt;ptr type="dhq-annex-embed"&gt;. The @target attribute is used to point to the relevant code or object to be embedded, which is stored in the annex. 
+* For simple internal references to bibliographic items, in cases where the link text can be automatically generated from the @label attribute on &lt;bibl&gt; and the @loc attribute on &lt;ptr&gt; (e.g. &quot;Smith 2008, 19&quot;). The @target attribute on &lt;ref&gt; contains the @xml:id of the targeted bibl, preceded by a hash mark (#): e.g. &lt;ptr target=&quot;#smith2008&quot;/&gt;. In cases where the author wants to supply some additional text for the link (e.g. &quot;see Smith's excellent introduction, especially page 19&quot;) the &lt;ref&gt; element should be used instead of &lt;ptr&gt;.
+* For simple references to external URIs from within the bibliography. In these cases, the @target attribute on ref carries the full URI (including the protocol: &quot;http://&quot;, etc.).
+* For references to the DHQ "annex", which is where author-supplied code/components that DHQ does not support are stored. We encode these references as &lt;ptr type="dhq-annex-embed"&gt;. The @target attribute is used to point to the relevant code or object to be embedded, which is stored in the annex. 
 
 For display purposes, the information encoded with &lt;ptr&gt; will be presented either as a URL (in the case of external targets) or as the formatted label of a bibliographic reference (in the case of internal pointers to the bibliography). If there is a value for @loc, the display will include that information as well; for instance:
 
@@ -379,9 +379,9 @@ For values of @loc that are not simple page numbers, a prefix should be included
 
 The &lt;ref&gt; element is very similar to &lt;ptr&gt;, but it must contain content. It is used for several purposes:
 
-# cases where the wording of a bibliographic reference is significant and needs to be preserved. For instance, &quot;McGann 2006, 16 (emphasis in original)&quot;. In these cases, page number information needs to be represented in the content of &lt;ref&gt; as well as on @loc, so that it is accessible to readers and for processing.
-# references to external URIs in the body of the article. In some of these cases, the URI should appear both in the content and in the value of @target. In other cases, it may be more appropriate to put the name of the site or page instead of a URI in the content of &lt;ref&gt;; see stylistic note below.
-# internal cross-references to other sections, notes, etc. in the DHQ article or in other DHQ articles. In these cases, the @target attribute should contain the @xml:id of the element being pointed to (e.g. &lt;ref target=&quot;#figure01&quot;&gt;Figure 1, below&lt;/ref&gt;).
+* cases where the wording of a bibliographic reference is significant and needs to be preserved. For instance, &quot;McGann 2006, 16 (emphasis in original)&quot;. In these cases, page number information needs to be represented in the content of &lt;ref&gt; as well as on @loc, so that it is accessible to readers and for processing.
+* references to external URIs in the body of the article. In some of these cases, the URI should appear both in the content and in the value of @target. In other cases, it may be more appropriate to put the name of the site or page instead of a URI in the content of &lt;ref&gt;; see stylistic note below.
+* internal cross-references to other sections, notes, etc. in the DHQ article or in other DHQ articles. In these cases, the @target attribute should contain the @xml:id of the element being pointed to (e.g. &lt;ref target=&quot;#figure01&quot;&gt;Figure 1, below&lt;/ref&gt;).
 
 The ref element also carries a @loc attribute; although this is not used for display, it can be used for analysis and to ensure that the page reference is captured in a formal manner.
 
