@@ -1,10 +1,10 @@
 This document provides an introduction to using the DHQ markup language. Because DHQ is a customization of TEI, most of the elements in DHQ markup are fully documented as part of the TEI Guidelines. This guide is intended to provide an overview of the DHQ document structure and information about good practice; it also documents the DHQ-specific elements and usages that may depart from standard TEI usage.
 
-== Checklist for Encoding ==
+## Checklist for Encoding ##
 
 The following is a checklist of things to look for in the encoded document.
 
-'''If converting via OxGarage, you may need to do significant cleanup of the resulting TEI. The following are some possible conversion artifacts that should be addressed, and there may be others not listed here:'''
+*If converting via OxGarage, you may need to do significant cleanup of the resulting TEI. The following are some possible conversion artifacts that should be addressed, and there may be others not listed here:*
 
 * &lt;p type=&quot;endnote text&quot;&gt; or &lt;p type=&quot;footnote text&quot;&gt; around the content of notes
 * convert all &lt;hi rend=&quot;bold&quot;&gt;, etc., to semantic markup
@@ -13,7 +13,7 @@ The following is a checklist of things to look for in the encoded document.
 * remove unnecessary attributes from &lt;graphic&gt; (anything except @url)
 * remove &lt;desc&gt; inside &lt;figure&gt; once no longer needed
 
-'''In addition, the following features should be encoded:'''
+*In addition, the following features should be encoded:*
 
 * All titles should be encoded as &lt;title&gt;; use @rend to distinguish between titles rendered in italics, in quotation marks, or with no rendition
 * Any technical terms (or words which are treated as special terms, even if not strictly technical) should be encoded with &lt;term&gt;
@@ -29,7 +29,7 @@ The following is a checklist of things to look for in the encoded document.
 * Any footnotes or endnotes should be encoded at the point of attachment with &lt;note&gt;. Any bibliographic references within the notes should be moved into the bibliography; notes should be used only for prose comments. Any note which consists solely of a bibliographic reference can be eliminated.
 * Any lists should be encoded with &lt;list&gt; and &lt;item&gt;. By default, lists are considered to be unordered, but the @type attribute can be used to indicate that a list is ordered (i.e. numbered).
 
-'''Ask yourself the following questions before requesting a server update:'''
+*Ask yourself the following questions before requesting a server update:*
 
 * Is your DHQ-TEI document valid?
 ** Is the entire document structure accurately represented in the nesting of &lt;div&gt; elements?
@@ -40,48 +40,48 @@ The following is a checklist of things to look for in the encoded document.
 * Did you commit your changes from working copy to repository?
 * Did you move the item into the TOC internal preview?
 
-=== Oxygen commands ===
+### Oxygen commands ###
 
 * Surround text with tags: Command-e
 * Insert new element: &lt;
 * Split element: Control-Option-d
 
-== DHQ-TEI Element Descriptions ==
+## DHQ-TEI Element Descriptions ##
 
 DHQauthor markup is fairly intuitive, particularly if you are already familiar with the TEI Guidelines. A simple DHQ document consists of a &lt;teiHeader&gt; containing document metadata, followed by a &lt;text&gt; that contains the content of the article. The text can be subdivided into sections represented as &lt;div&gt; elements, and each of these is composed of components such as paragraphs, lists, figures, and the like. Within paragraph-level components, there are smaller elements available to encode names, emphasis, quotations, bibliographic references, foreign-language words, terminology, and other aspects of the verbal texture. At the end of the article there are sections for encoding works cited. As a shortcut, we provide a [http://www.digitalhumanities.org/dhq/submissions/dhq_author_template.xml template] with all required metadata elements and guidance on encoding.
 
-=== Structural Elements ===
-==== &lt;text&gt; ====
+### Structural Elements ###
+#### &lt;text&gt; ####
 
 The main content of a DHQ article is contained within the &lt;text&gt; element. Within &lt;text&gt;, there are three major components. The &lt;front&gt; contains a teaser and abstract, both of which are supplied by the author (either upon submission or after the article has been accepted for publication). The &lt;body&gt; element contains the article proper, including any appendices. The &lt;back&gt; element contains the bibliography of works cited, encoded as &lt;listBibl&gt;.
 
-==== &lt;body&gt; ====
+#### &lt;body&gt; ####
 
 In a short article with no internal subdivisions, the body element may simply contain paragraphs and paragraph-level things. In longer articles containing multiple sections, the individual sections are encoded with &lt;div&gt;. The &lt;div&gt; element should not be used if there are no internal subdivisions.
 
-* '''Appendices''' should be encoded with &lt;div&gt;, with a heading of &quot;Appendix&quot;.<br />
-* '''Acknowledgements''' should be encoded as the final &lt;div&gt; within &lt;body&gt;, with a heading of &quot;Acknowledgements&quot;.
+* *Appendices* should be encoded with &lt;div&gt;, with a heading of &quot;Appendix&quot;.<br />
+* *Acknowledgements* should be encoded as the final &lt;div&gt; within &lt;body&gt;, with a heading of &quot;Acknowledgements&quot;.
 
-==== &lt;floatingText&gt; ====
+#### &lt;floatingText&gt; ####
 
 To embed a complete embedded text within a DHQ article (for instance, a letter, a game, a poem that does not originate outside the text), use the &lt;floatingText&gt; element. Its structure is essentially the same as that of &lt;text&gt;. The &lt;floatingText&gt; element may go anywhere within &lt;body&gt; or &lt;div&gt;.
 
-==== &lt;div&gt; ====
+#### &lt;div&gt; ####
 
 The &lt;div&gt; element is used to represent subdivisions of the text. This element may nest inside itself as necessary to represent nesting subdivisions. A division should begin with a &lt;head&gt; and includes one or more paragraphs and other paragraph-level structures (e.g. quotes, lists, figures, examples), or further subdivisions. DHQ does not use any @type or @n attributes on &lt;div&gt;. It is also unnecessary to assign IDs to &lt;div&gt; elements unless they are the target of a cross-reference.
 
 Division headings should not consist simply of a number, but should give the reader some idea of the section's topical focus and where the argument is going.
 
-Divisions may also include '''epigraphs''' (short quotation with accompanying citation) following the division heading.
+Divisions may also include *epigraphs* (short quotation with accompanying citation) following the division heading.
 
-* '''Appendices''' should be encoded with &lt;div&gt;, with a heading of &quot;Appendix&quot;.<br />
-* '''Acknowledgements''' should be encoded as the final &lt;div&gt; within &lt;body&gt;, with a heading of &quot;Acknowledgements&quot;.
+* *Appendices* should be encoded with &lt;div&gt;, with a heading of &quot;Appendix&quot;.<br />
+* *Acknowledgements* should be encoded as the final &lt;div&gt; within &lt;body&gt;, with a heading of &quot;Acknowledgements&quot;.
 
-==== &lt;head&gt; ====
+#### &lt;head&gt; ####
 
 The &lt;head&gt; element is used for all headings (of articles, sections, tables, figures, examples, etc.). The &lt;text&gt; and &lt;div&gt; elements will typically start with a &lt;head&gt; element. In the case of &lt;text&gt; this is the title of the article. In the case of &lt;div&gt; it is the heading for the section. The &lt;head&gt; element may contain basic inline elements (see below). While the &lt;head&gt; element is optional, in a long article it is good practice to include headings for the divisions. Headings should not consist simply of a number, but should give the reader some idea of where the argument is going.
 
-==== &lt;epigraph&gt; ====
+#### &lt;epigraph&gt; ####
 
 The  &lt;epigraph&gt; element is used to encode short quoted passages at the start of a division. Epigraphs may appear at the top of a &lt;text&gt; or &lt;div&gt;, following the &lt;head&gt;. Epigraphs will typically contain a &lt;cit&gt; element, which consists of a quotation (encoded with &lt;quote&gt;) followed by a citation (typically encoded with &lt;ptr&gt; or &lt;ref&gt;, but see below for special cases). A graphic or example may be used in place of &lt;cit&gt;.
 
@@ -101,35 +101,35 @@ The  &lt;epigraph&gt; element is used to encode short quoted passages at the st
 
 </div>
 
-=== Poetry and Drama ===
+### Poetry and Drama ###
 
-==== &lt;lg&gt; ====
+#### &lt;lg&gt; ####
 
 Verse is encoded using the &lt;lg&gt; element, which represents a &quot;line group&quot; of one or more poetic lines.
 
-==== &lt;l&gt; ====
+#### &lt;l&gt; ####
 
 Within &lt;lg&gt;, individual lines of poetry are encoded with &lt;l&gt;. A &quot;line&quot; in this context does not make significant semantic claims to being verse, but simply represents a line of text that operates as a unit that cannot be arbitrarily broken or relineated.
 
-==== &lt;sp&gt; ====
+#### &lt;sp&gt; ####
 
 Within dramatic dialogue, individual speeches or utterances are encoded using the &lt;sp&gt; element. This element may contain one or more &lt;p&gt;, &lt;lg&gt;, or &lt;stage&gt; elements in any order.
 
-==== &lt;stage&gt; ====
+#### &lt;stage&gt; ####
 
 The &lt;stage&gt; element is used to represent stage directions.
 
-=== Phrase-level Elements ===
+### Phrase-level Elements ###
 
-==== &lt;said&gt; ====
+#### &lt;said&gt; ####
 
 Direct speech or thought should be represented with &lt;said&gt;. However, most cases of direct speech in DHQ articles will also be quotations, and should be encoded simply with &lt;quote&gt; rather than with &lt;quote&gt; and  &lt;said&gt;. The use of &lt;said&gt; should be confined to cases where direct speech is being uttered within the context of the article (e.g. It's as if one were to say &quot;Hello!&quot; without really meaning it...)
 
-==== &lt;emph&gt; ====
+#### &lt;emph&gt; ####
 
 The &lt;emph&gt; element is used to encode words and phrases that are intended to be rhetorically emphatic. It will typically display in italics.
 
-==== &lt;foreign&gt; ====
+#### &lt;foreign&gt; ####
 
 The &lt;foreign&gt; element is used to encode words and phrases that are in a language other than that of the surrounding text. It carries an @xml:lang attribute which should always be used to indicate what language its contents are in. The values for the @xml:lang attribute are two-letter language codes as follows:
 
@@ -233,7 +233,7 @@ The &lt;foreign&gt; element is used to encode words and phrases that are in a la
 </div>
 [http://www.wwp.brown.edu/encoding/training/ISO/iso639.html#2letter comprehensive list]
 
-==== &lt;hi&gt; ====
+#### &lt;hi&gt; ####
 
 The &lt;hi&gt; element is a fall-back element used to apply necessary formatting that is not driven by one of the more semantically distinctive elements provided in the schema. For instance, it might be used to represent superscripts or subscripts, or to highlight a portion of a code sample to bring it to the reader's attention. Its @rend attribute takes the following values:
 
@@ -247,11 +247,11 @@ The &lt;hi&gt; element is a fall-back element used to apply necessary formatting
 
 No other values have any processing attached to them at this time.
 
-==== &lt;name&gt; ====
+#### &lt;name&gt; ####
 
 The &lt;name&gt; element is used to encode names in the text: typically the names of persons, but also place names and the names of organizations as well. At present this element is not processed in any special way, but in the future we may provide a more detailed rationale for encoding certain types of names (e.g. the names of significant figures in digital humanities) to support analysis. Authors wishing to encode names are free to do so.
 
-==== &lt;q&gt; ====
+#### &lt;q&gt; ####
 
 The &lt;q&gt; element is used to represent words or phrases (other than technical terms, quotations and direct speech) that should be presented in quotation marks. It encompasses the following:
 
@@ -261,11 +261,11 @@ The &lt;q&gt; element is used to represent words or phrases (other than technica
 
 The &lt;q&gt; element should only be used in cases where neither &lt;quote&gt;, &lt;said&gt;,  or  &lt;term&gt; is appropriate.
 
-==== &lt;term&gt; ====
+#### &lt;term&gt; ####
 
 The &lt;term&gt; element is used for technical terms, which will typically be displayed with italics. In the future this element may serve as the basis for a DHQ glossary. Authors wishing to encode terms are free to do so.
 
-==== &lt;title&gt; ====
+#### &lt;title&gt; ####
 
 The &lt;title&gt; element is used to encode the titles of works discussed or cited in a DHQ article. Within the &lt;bibl&gt; element it represents the title of the work being cited. In running prose, it should be used for any title mentioned.
 
@@ -279,7 +279,7 @@ For foreign-language titles, the &lt;title&gt; element should carry an @xml:lang
 
 In addition, for articles that are discussing markup or programming, the following additional elements may be useful.
 
-=== Elements for Representing Markup and Code Samples ===
+### Elements for Representing Markup and Code Samples ###
 
 Representing markup and code samples within the context of an XML-encoded article involves several layers:
 * a layer of markup is necessary to indicate the semantics of what is being expressed: for instance, to indicate that a given phrase is a code sample, or an attribute value.
@@ -300,15 +300,15 @@ A CDATA section should always go inside the semantic element (such as &lt;eg&gt;
 
 The elements below represent different semantic constructs, and also produce specific formatting behaviors. Many of them can also be used in combination with a CDATA section.
 
-==== &lt;att&gt; ====
+#### &lt;att&gt; ####
 
 The &lt;att&gt; element is used to encode the name of an XML attribute. It will typically be formatted in a way that signals this fact: e.g. using the conventional @ prefix.
 
-==== &lt;val&gt; ====
+#### &lt;val&gt; ####
 
 The &lt;val&gt; element is used to encode an XML attribute value. It will typically be formatted in a way that signals this fact: e.g. by enclosing it within quotation marks.
 
-==== &lt;eg&gt; ====
+#### &lt;eg&gt; ####
 
 The &lt;eg&gt; element is used to encode multi-line literal examples, which may be sample code or other material that needs to be presented with its formatting and line breaks intact. If it contains an XML sample, its contents should be escaped, either by containing them inside a CDATA section, or by escaping the individual characters (we prefer the former). The &lt;eg&gt; element is treated as a block-level element for display purposes, so it will be set off from the surrounding text and all internal white space and lineation will be preserved. By default its contents will be displayed in a fixed-width font. Within &lt;eg&gt;, the &lt;hi&gt; element is permitted to allow for highlighting of significant sections, and the &lt;formula&gt; element is permitted to allow for the representation of mathematical expressions. (See for instance article 000526.xml.) However, if the code sample is XML (and hence the &lt;eg&gt; element contains a CDATA section), the &lt;hi&gt; element cannot be nested directly within the CDATA section. Instead, the contents of &lt;eg&gt; will need to be broken into sections, working around the &lt;hi&gt; elements as needed. 
 
@@ -342,21 +342,21 @@ First line of the code sample
 </div>
 </div>
 
-==== &lt;dhq:example&gt; ====
+#### &lt;dhq:example&gt; ####
 
 The &lt;dhq:example&gt; element is used for any kind of structured examples, including sample code and non-code examples, that includes a caption or requires some internal markup beyond &lt;hi&gt;. and do not require exact preservation of white space (for instance, a sample text that will be discussed in the article). This is a DHQ-specific element; it contains an optional &lt;head&gt; followed by the sample text (which may be encoded with &lt;floatingText&gt;, &lt;eg&gt;, or with other structural elements such as &lt;p&gt;, &lt;sp&gt;, etc. as needed) and an optional &lt;dhq:caption&gt;.
 
-==== &lt;code&gt; ====
+#### &lt;code&gt; ####
 
 The &lt;code&gt; element is used for short snippets of code (such as XML or programming languages), typically no more than a single line. It is treated as an inline element for display purposes, so it will wrap with the text that surrounds it. By default, its contents will typically be displayed in a fixed-width font. As with the &lt;eg&gt; element, if the contents of &lt;code&gt; are XML, they will need to be enclosed within a CDATA section or else the individual characters will need to be escaped (e.g. &amp;lt;tag&amp;gt;).
 
-==== &lt;gi&gt; ====
+#### &lt;gi&gt; ####
 
 The &lt;gi&gt; element is used to encode the name of an XML element (without attributes). It will typically be formatted in a way that signals this fact: e.g. by enclosing it within angle brackets. For XML tags that include attributes, use &lt;code&gt; (and include the angle-bracket delimiters since those will not be supplied automatically).
 
-=== Quotation and Citation ===
+### Quotation and Citation ###
 
-==== &lt;quote&gt; ====
+#### &lt;quote&gt; ####
 
 The &lt;quote&gt; element is used for quotations of material from outside the text (e.g. other articles, books, aphorisms, etc.).
 
@@ -364,7 +364,7 @@ The &lt;quote&gt; element is used for quotations of material from outside the te
 * The @source attribute carries a pointer to the associated <bibl> in the bibliography.
 * When accompanied by a bibliographic citation (encoded as &lt;ptr&gt; or &lt;ref&gt;), a quote should be enclosed within a &lt;cit&gt; element to associate the quote and the citation.
 
-'''&lt;cit&gt;'''
+*&lt;cit&gt;*
 
 The &lt;cit&gt; element is used to represent complete citation: a quotation and the source from which it is taken. It groups together a &lt;quote&gt; element and some form of bibliographic reference.
 
@@ -374,7 +374,7 @@ The &lt;cit&gt; element is used to represent complete citation: a quotation and 
 
 In all cases, the @target attribute of &lt;ref&gt; or &lt;ptr&gt; points to the @xml:id of a &lt;bibl&gt; element in the &lt;listBibl&gt; at the end of the document. In rare cases, a &lt;ref&gt; may simply contain a brief citation without pointing to a &lt;bibl&gt; (for instance, if the quotation is from a famous speech or other non-bibliographic source), in which case &lt;ref&gt; should carry a @type attribute with the value &quot;offline&quot;.
 
-==== &lt;dhq:citRef&gt; ====
+#### &lt;dhq:citRef&gt; ####
 
 The &lt;dhq:citRef&gt; element is used to handle cases where there is material in the citation that is not appropriate to include within &lt;ref&gt; (since the contents of &lt;ref&gt; are a link to an item in the article's bibliography). The &lt;dhq:citRef&gt; element contains a &lt;ref&gt; or &lt;ptr&gt; element, plus whatever text content is present:
 
@@ -402,7 +402,7 @@ out by new technology&lt;/quote&gt;
 
 </div>
 
-==== &lt;bibl&gt; ====
+#### &lt;bibl&gt; ####
 
 The &lt;bibl&gt; element is used to encode individual items in the bibliography for the article. In the future, most bibliographic items will be stored in a comprehensive bibliographic database and their data will be extracted and imported automatically into DHQ articles. However, all items will be represented by a &quot;stub&quot; &lt;bibl&gt; element, typically carrying an attribute that will point to the full bibliographic record in the database. Some items may be unsuitable for inclusion in Biblio, either because they are too odd or because they are too article-specific (e.g. &quot;Personal interview with the author, June 2008&quot;). These should receive a full bibliographic entry in the article itself.
 
@@ -423,7 +423,7 @@ The value of the @label attribute should be the label that will be displayed in 
 
 The value of @key is typically the same as @xml:id, unless the disambiguation characters within the DHQ article are different from those used within Biblio.
 
-==== &lt;ptr&gt; ====
+#### &lt;ptr&gt; ####
 
 The &lt;ptr&gt; element is an empty element, used for internal bibliographic references and certain external URIs. Its @loc attribute can be used to provide a page number or page range (for printed sources) or a section or paragraph number (for online sources).
 
@@ -435,11 +435,11 @@ The &lt;ptr&gt; element is used in three cases:
 
 For display purposes, the information encoded with &lt;ptr&gt; will be presented either as a URL (in the case of external targets) or as the formatted label of a bibliographic reference (in the case of internal pointers to the bibliography). If there is a value for @loc, the display will include that information as well; for instance:
 
-&lt;ptr target=&quot;jones1999&quot; loc=&quot;4&quot;/&gt;would display as [Jones 1999, 4]. &lt;ptr target=&quot;http://www.digitalhumanities.org&quot;/&gt;will be presented as '''&lt;http://www.digitalhumanities.org&gt;'''.
+&lt;ptr target=&quot;jones1999&quot; loc=&quot;4&quot;/&gt;would display as [Jones 1999, 4]. &lt;ptr target=&quot;http://www.digitalhumanities.org&quot;/&gt;will be presented as *&lt;http://www.digitalhumanities.org&gt;*.
 
 For values of @loc that are not simple page numbers, a prefix should be included that indicates what kind of reference number is being used: for instance, &quot;para. 1&quot; or &quot;section 3.2&quot; or &quot;item 6&quot;. The value of @loc will be displayed exactly as encoded.
 
-==== &lt;ref&gt; ====
+#### &lt;ref&gt; ####
 
 The &lt;ref&gt; element is very similar to &lt;ptr&gt;, but it must contain content. It is used for several purposes:
 
@@ -457,9 +457,9 @@ The &lt;ref&gt; element may also be used without a target at all. In this case, 
 
 Where a citation accompanies an epigraph, it may be desirable for aesthetic reasons to give the bibliographic information in a more extended form (i.e. not the abbreviated &quot;Emerson 1971&quot; but the more extensive &quot;Emerson, The American Scholar&quot;. In these cases, the desired display text should be encoded as the content of &lt;ref&gt;, and the target attribute should point to the &lt;bibl&gt; element in the usual way.
 
-=== Figures, Tables, Media ===
+### Figures, Tables, Media ###
 
-==== &lt;figure&gt; ====
+#### &lt;figure&gt; ####
 
 Figures are encoded with the &lt;figure&gt; element. It contains several child elements:
 
@@ -471,11 +471,11 @@ Each &lt;figure&gt; element should carry a unique identifier (@xml:id) to permit
 
 Image files should be named figure01.jpg (etc.).
 
-==== &lt;figDesc&gt; ====
+#### &lt;figDesc&gt; ####
 
 The &lt;figDesc&gt; element contains a short description of the accompanying figure, to be used when the image itself cannot be viewed or displayed. DHQ typically supplies the contents of &lt;figDesc&gt; but in cases where specialized knowledge is required the author should supply a description.
 
-==== &lt;graphic&gt; ====
+#### &lt;graphic&gt; ####
 
 The &lt;graphic&gt; element is an empty element; it carries a @url attribute that points to the relevant image file. It should use a relative path and point to the resources directory for the article, as in the example below. To control the size of the image, use the @style attribute and include a CSS height property with a value that gives the number of pixels, as in the example below.
 
@@ -491,11 +491,11 @@ The &lt;graphic&gt; element is an empty element; it carries a @url attribute tha
 
 </div>
 
-==== &lt;dhq:caption&gt; ====
+#### &lt;dhq:caption&gt; ####
 
 The &lt;dhq:caption&gt; element is now deprecated in favor of &lt;head&gt;. The following information is provided for historical purposes only. &lt;dhq:caption&gt; was a DHQ-specific element used to encode captions (of figures, tables, and examples). It may contain plain text with phrase-level elements, or a series of paragraphs. The content is supplied by the author; if none is supplied, the element is not needed. This element was only used for captions that contain significant internal structure (such as paragraphing).
 
-==== &lt;media&gt; ====
+#### &lt;media&gt; ####
 
 Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In the article, a &lt;figure&gt; element is used with a &lt;media&gt; element pointing to the Vimeo link. The height and width of the video are specified to avoid excess white space, using @height and @width on the &lt;media&gt; element:
 
@@ -509,7 +509,7 @@ Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In 
 
 If the video is hosted on YouTube, the @height and @width are not necessary. In some situations, the author may want to embed a video in a place where the heading is not desirable. In that case, the &lt;media&gt; element can be used on its own. This should be treated as an edge case (since the &lt;figDesc&gt; potentially provides important accessibility information).
 
-==== &lt;dhq:passThroughCode&gt; ====
+#### &lt;dhq:passThroughCode&gt; ####
 
 In situations where the author includes HTML code (or potentially other code) that needs to be executed (and hence needs to be embedded in the TEI markup and passed through for execution to the HTML output) DHQ has created an element &lt;dhq:passThroughCode&gt;. This element can contain any well-formed fragment of XHTML code. This element can be treated as analogous to &lt;dhq:example&gt; and can go in the same kinds of places: either within or between paragraphs. However, if it needs a DHQ caption/heading it can also go inside a &lt;dhq:example&gt; element, with a &lt;head&gt; as the first child. The @lang attribute (not @xml:lang) indicates what formal language, such as XHTML, the code in question is expressed in. The @rend attribute indicates whether the code sample should be treated as an inline or block element. Typical uses for this element include:
 
@@ -553,7 +553,7 @@ For all embedded iFrames, the following code should be included as the content o
 </nowiki>
 
 
-==== &lt;list&gt;, &lt;item&gt; ====
+#### &lt;list&gt;, &lt;item&gt; ####
 
 The &lt;list&gt; element is used to encode lists of all kinds. It contains one or more &lt;item&gt; elements. Its @type attribute takes the following values:
 
@@ -562,7 +562,7 @@ The &lt;list&gt; element is used to encode lists of all kinds. It contains one o
 * &quot;gloss&quot;: formats the contents of label
 * &quot;simple&quot;: no labels at all
 
-==== &lt;table&gt;, &lt;row&gt;, &lt;cell&gt; ====
+#### &lt;table&gt;, &lt;row&gt;, &lt;cell&gt; ####
 
 The &lt;table&gt; element is used to encode tables. It contains a series of &lt;row&gt; elements, each of which contains one or more &lt;cell&gt; elements. It may also contain an optional &lt;head&gt;. The &lt;head&gt; element must be inserted as the first child of &lt;table&gt; in order for it to validate correctly (see below for example).  The optional &lt;dhq:caption&gt; is currently deprecated and will not display.
 
@@ -628,9 +628,9 @@ Humanities
 
 </div>
 
-== Specialized encoding situations ==
+## Specialized encoding situations ##
 
-=== Encoding major post-publication revisions to articles ===
+### Encoding major post-publication revisions to articles ###
 
 When a significant revision to an article is required after the article has been published, we create an archived copy of the original version, and use &lt;dhq:revisionNote&gt; to describe the change(s) made. (Changes can be made silently to articles while they are in public preview, so this policy chiefly affects articles that have been in publication for more than a few months.)
 
@@ -642,7 +642,7 @@ Minor corrections such as fixing typos can be made silently, but substantive cha
 
 Articles 000164.xml and 999882.xml provide examples of this encoding.
 
-=== Encoding "live" code with dhq:passThroughCode===
+### Encoding "live" code with dhq:passThroughCode###
 
 In situations where the author includes HTML code (or potentially other code) that needs to be executed (and hence needs to be embedded in the TEI markup and passed through for execution to the HTML output) DHQ has created an element &lt;dhq:passThroughCode&gt;. This element can contain any well-formed fragment of XHTML code. This element can be treated as analogous to &lt;dhq:example&gt; and can go in the same kinds of places: either within or between paragraphs. However, if it needs a DHQ caption/heading it can also go inside a &lt;dhq:example&gt; element, with a &lt;head&gt; as the first child. The @lang attribute (not @xml:lang) indicates what formal language, such as XHTML, the code in question is expressed in. The @rend attribute indicates whether the code sample should be treated as an inline or block element. Typical uses for this element include:
 
@@ -683,7 +683,7 @@ For all embedded iFrames, the following code should be included as the content o
   </dhq:passThroughCode>
 </nowiki>
 
-=== Encoding audiovisual materials ===
+### Encoding audiovisual materials ###
 
 Audio materials are hosted locally: the audio file itself (MP3 preferred) is stored in the article's resources directory: /resources/audio/filename.mp3. 
 
@@ -706,7 +706,7 @@ Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In 
 
 If the video is hosted on YouTube, the @height and @width are not necessary. In some situations, the author may want to embed a video in a place where the heading is not desirable. In that case, the &lt;media&gt; element can be used on its own. This should be treated as an edge case (since the &lt;figDesc&gt; potentially provides important accessibility information).
 
-=== Special characters ===
+### Special characters ###
 
 Any Unicode character may be included directly in the data for a DHQ file. If the character can be typed directly, that is ideal. If not, then it can be represented as a numeric character reference, using the Unicode code point for the character being represented. For example, to represent an e with an acute accent:
 
@@ -742,7 +742,7 @@ A list of commonly occurring diacritics and other special characters:
 <code>ü: &amp;</code><code>#x00FC;</code><br />
 <code>ñ: &amp;</code><code>#x00F1;</code>
 
-=== Mathematical Expressions ===
+### Mathematical Expressions ###
 We encode mathematical expressions using either ASCIIMath, TeX, or MathML. Knowledgeable authors may submit articles that use MathML or TeX, in which case we can use that code directly. 
 
 Currently (starting April 2020) ASCIIMath is deprecated, because the code to support it in MathJax (the display engine) has not yet been updated. The advice below will apply once the updates have been made. For the time being, we should use TeX or MathML instead.
@@ -759,14 +759,14 @@ The rend attribute indicates whether the mathematical expression is to be render
 * rend="inline"
 * rend="block"
 
-==== ASCIIMath (deprecated for the time being) ====
+#### ASCIIMath (deprecated for the time being) ####
 For expressions encoded with ASCIIMath, each expression must begin and end with the ` character. This delimiter is a signal to the JavaScript that processes the display, letting it know which parts of the code are ASCIIMath.
 
 Example: &lt;formula notation="asciimath" rend="inline"&gt;`ax^2 + bx + c = 0`&lt;/formula&gt;
 
 ASCIIMath is currently deprecated for DHQ, pending an update to the ASCIIMath code that is included in MathJax.
 
-==== TeX ====
+#### TeX ####
 For expressions encoded with TeX, inline expressions must begin with \( and end with \) (i.e. escaped parentheses). Block-level expressions must begin and end with a double dollar sign ($$). These delimiters are a signal to the JavaScript that processes the display, letting it know which parts of the code are TeX.
 
 Examples: 
@@ -775,7 +775,7 @@ Examples:
 
 &lt;formula notation="tex" rend="block"&gt;$$ax^2 + bx + c = 0$$&lt;/formula&gt;
 
-==== MathML ====
+#### MathML ####
 For expressions encoded with MathML, no special delimiters are needed, but within the &lt;formula&gt; element the MathML encoding must be enclosed within a &lt;m:math&gt; element.
 
 Example:
