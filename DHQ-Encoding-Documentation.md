@@ -133,105 +133,41 @@ The &lt;emph&gt; element is used to encode words and phrases that are intended t
 
 The &lt;foreign&gt; element is used to encode words and phrases that are in a language other than that of the surrounding text. It carries an @xml:lang attribute which should always be used to indicate what language its contents are in. The values for the @xml:lang attribute are two-letter language codes as follows:
 
-<div class="table-wrap">
-<div class="table-wrap">
+| Language | Code |
+| :-- | :-- |
+| Arabic | ar |-
+| Armenian | hy |
+| Basque | eu |
+| Bulgarian | bg |
+| Catalan | ca |
+| Chinese | zh |
+| Czech | cs |
+| Danish | da |
+| Dutch | nl |
+| Finnish | fi |
+| French | fr |
+| German | de |
+| Greek (modern) | el |
+| Greek (ancient) | grc |
+| Hebrew | iw |
+| Hindi | hi |
+| Hungarian | hu |
+| Icelandic | is |
+| Italian | it |
+| Japanese | ja |
+| Korean | ko |
+| Latin | la |
+| Norwegian | no |
+| Polish | pl |
+| Portuguese | pt |
+| Romanian | ro |
+| Russian | ru |
+| Sanskrit | sa |
+| Spanish | es |
+| Tibetan | bo |
+| Welsh | cy |
 
-{|
-| Arabic
-| ar
-|-
-| Armenian
-| hy
-|-
-| Basque
-| eu
-|-
-| Bulgarian
-| bg
-|-
-| Catalan
-| ca
-|-
-| Chinese
-| zh
-|-
-| Czech
-| cs
-|-
-| Danish
-| da
-|-
-| Dutch
-| nl
-|-
-| Finnish
-| fi
-|-
-| French
-| fr
-|-
-| German
-| de
-|-
-| Greek (modern)
-| el
-|-
-| Greek (ancient)
-| grc
-|-
-| Hebrew
-| iw
-|-
-| Hindi
-| hi
-|-
-| Hungarian
-| hu
-|-
-| Icelandic
-| is
-|-
-| Italian
-| it
-|-
-| Japanese
-| ja
-|-
-| Korean
-| ko
-|-
-| Latin
-| la
-|-
-| Norwegian
-| no
-|-
-| Polish
-| pl
-|-
-| Portuguese
-| pt
-|-
-| Romanian
-| ro
-|-
-| Russian
-| ru
-|-
-| Sanskrit
-| sa
-|-
-| Spanish
-| es
-|-
-| Tibetan
-| bo
-|-
-| Welsh
-| cy
-|}
-</div>
-[http://www.wwp.brown.edu/encoding/training/ISO/iso639.html#2letter comprehensive list]
+[https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](comprehensive list)
 
 #### &lt;hi&gt; ####
 
