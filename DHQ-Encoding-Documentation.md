@@ -383,7 +383,7 @@ The &lt;ref&gt; element is very similar to &lt;ptr&gt;, but it must contain cont
 * references to external URIs in the body of the article. In some of these cases, the URI should appear both in the content and in the value of @target. In other cases, it may be more appropriate to put the name of the site or page instead of a URI in the content of &lt;ref&gt;; see stylistic note below.
 * internal cross-references to other sections, notes, etc. in the DHQ article or in other DHQ articles. In these cases, the @target attribute should contain the @xml:id of the element being pointed to (e.g. &lt;ref target=&quot;#figure01&quot;&gt;Figure 1, below&lt;/ref&gt;).
 
-The ref element also carries a @loc attribute; although this is not used for display, it can be used for analysis and to ensure that the page reference is captured in a formal manner.
+The &lt;ref&gt; element also carries a @loc attribute; although this is not used for display, it can be used for analysis and to ensure that the page reference is captured in a formal manner.
 
 For example: &lt;ref target=&quot;jones1999&quot; loc=&quot;note 14&quot;&gt;See Jones 1999, note 14&lt;/ref&gt; &lt;ref target=&quot;http://www.wikipedia.org&quot;&gt;Wikipedia&lt;/ref&gt;
 
@@ -439,25 +439,17 @@ Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In 
 
 <div class="codeContent panelContent">
 
-<pre class="code-java"><figure>
-   <head>Locating Grid Technologies: Performativity, Place, Space: Challenging the Institutionalized Spaces of e-Science (2cam2). This camera points towards the rear of the Physics INSORS grid node. The camera is placed to the right of the room space.</head>
-   <figDesc>A video showing a dance performance</figDesc>
-   <media mimeType="video/mp4" url="https://player.vimeo.com/video/9561872" width="640" height="360"/>
-</figure>
+<pre class="code-java">&lt;figure&gt;
+   &lt;head&gt;Locating Grid Technologies: Performativity, Place, Space: Challenging the Institutionalized Spaces of e-Science (2cam2). This camera points towards the rear of the Physics INSORS grid node. The camera is placed to the right of the room space.&lt;/head&gt;
+   &lt;figDesc&gt;A video showing a dance performance&lt;/figDesc&gt;
+   &lt;media mimeType="video/mp4" url="https://player.vimeo.com/video/9561872" width="640" height="360"/&gt;
+&lt;/figure&gt;
 </pre>
 
 </div>
 
 </div>
 
-
- <nowiki>
-<figure>
-   <head>Locating Grid Technologies: Performativity, Place, Space: Challenging the Institutionalized Spaces of e-Science (2cam2). This camera points towards the rear of the Physics INSORS grid node. The camera is placed to the right of the room space.</head>
-   <figDesc>A video showing a dance performance</figDesc>
-   <media mimeType="video/mp4" url="https://player.vimeo.com/video/9561872" width="640" height="360"/>
-</figure>
-</nowiki>
 
 If the video is hosted on YouTube, the @height and @width are not necessary. In some situations, the author may want to embed a video in a place where the heading is not desirable. In that case, the &lt;media&gt; element can be used on its own. This should be treated as an edge case (since the &lt;figDesc&gt; potentially provides important accessibility information).
 
@@ -476,26 +468,23 @@ For all embedded iFrames, the following code should be included as the content o
 
 <div class="codeContent panelContent">
 
-<pre class="code-java"><p>Your browser does not support iframes. Embedded document may be 
-   found at <a href="[link to iframe source]">[link to iframe source]</a>
-</p></pre>
+<pre class="code-java">&lt;p&gt;Your browser does not support iframes. Embedded document may be 
+   found at &lt;a href="[link to iframe source]">[link to iframe source]&lt;/a&gt;
+&lt;/p&gt;</pre>
 
 </div>
 
 </div>
- <nowiki><p>Your browser does not support iframes. Embedded document may be 
-   found at <a href="[link to iframe source]">[link to iframe source]</a>
-</p></nowiki>
 
 <div class="code panel" style="border-width: 1px;">
 
 <div class="codeContent panelContent">
 
-<pre class="code-java"><dhq:passThroughCode lang="xhtml" rend="block">
-  <div xmlns="http://www.w3.org/1999/xhtml">
-   <form action="http://romanrepublic.ac.uk/rdf/repositories/dprr/query" target="_blank">
-     <fieldset>
-       <textarea id="query" name="query" rows="16" cols="80" wrap="soft">
+<pre class="code-java">dhq:passThroughCode lang="xhtml" rend="block">gt;
+  <lt;div xmlns="http://www.w3.org/1999/xhtml">gt;
+   <lt;form action="http://romanrepublic.ac.uk/rdf/repositories/dprr/query" target="_blank">gt;
+     <lt;fieldset>gt;
+       <lt;textarea id="query" name="query" rows="16" cols="80" wrap="soft">gt;
          PREFIX vocab: &lt;http://romanrepublic.ac.uk/rdf/ontology#&gt;
                 select ?name ?officeName 
                 where { 
@@ -506,49 +495,21 @@ For all embedded iFrames, the following code should be included as the content o
                      vocab:isAboutPerson ?person;
                      vocab:hasOffice ?office.
                   ?office vocab:hasName ?officeName
-} </textarea>
-        <input type="hidden" name="ref" value="text"/>
-        <input type="hidden" name="queryLn" value="SPARQL"/>
-        <input type="hidden" name="limit_query" value="0"/>
-        <br/>
-        <input id="exec" type="submit" value="Execute"/>
-      </fieldset>
-    </form>
-  </div>
-  </dhq:passThroughCode>
+} <lt;/textarea>gt;
+        <lt;input type="hidden" name="ref" value="text"/>gt;
+        <lt;input type="hidden" name="queryLn" value="SPARQL"/>gt;
+        <lt;input type="hidden" name="limit_query" value="0"/>gt;
+        <lt;br/>gt;
+        <lt;input id="exec" type="submit" value="Execute"/>gt;
+      <lt;/fieldset>gt;
+    <lt;/form>gt;
+  <lt;/div>gt;
+  <lt;/dhq:passThroughCode>gt;
 </pre>
 
 </div>
 
 </div>
- <nowiki>
-<dhq:passThroughCode lang="xhtml" rend="block">
-  <div xmlns="http://www.w3.org/1999/xhtml">
-   <form action="http://romanrepublic.ac.uk/rdf/repositories/dprr/query" target="_blank">
-     <fieldset>
-       <textarea id="query" name="query" rows="16" cols="80" wrap="soft">
-         PREFIX vocab: &lt;http://romanrepublic.ac.uk/rdf/ontology#&gt;
-                select ?name ?officeName 
-                where { 
-                  ?person a vocab:Person;
-                    vocab:hasName ?name;
-                    vocab:isSex &lt;http://romanrepublic.ac.uk/rdf/entity/Sex/Female&gt;.
-                  ?assertion a vocab:PostAssertion;
-                     vocab:isAboutPerson ?person;
-                     vocab:hasOffice ?office.
-                  ?office vocab:hasName ?officeName
-} </textarea>
-        <input type="hidden" name="ref" value="text"/>
-        <input type="hidden" name="queryLn" value="SPARQL"/>
-        <input type="hidden" name="limit_query" value="0"/>
-        <br/>
-        <input id="exec" type="submit" value="Execute"/>
-      </fieldset>
-    </form>
-  </div>
-  </dhq:passThroughCode>
-</nowiki>
-
 
 #### &lt;list&gt;, &lt;item&gt; ####
 
@@ -641,44 +602,7 @@ Articles 000164.xml and 999882.xml provide examples of this encoding.
 
 ### Encoding "live" code with dhq:passThroughCode###
 
-In situations where the author includes HTML code (or potentially other code) that needs to be executed (and hence needs to be embedded in the TEI markup and passed through for execution to the HTML output) DHQ has created an element &lt;dhq:passThroughCode&gt;. This element can contain any well-formed fragment of XHTML code. This element can be treated as analogous to &lt;dhq:example&gt; and can go in the same kinds of places: either within or between paragraphs. However, if it needs a DHQ caption/heading it can also go inside a &lt;dhq:example&gt; element, with a &lt;head&gt; as the first child. The @lang attribute (not @xml:lang) indicates what formal language, such as XHTML, the code in question is expressed in. The @rend attribute indicates whether the code sample should be treated as an inline or block element. Typical uses for this element include:
-
-* embedded iFrames (for instance, to embed maps, visualizations, examples from other sites)
-* embedded interactive forms that communicate with other online resources (as illustrated in the example below)
-
-For all embedded iFrames, the following code should be included as the content of the iFrame element:
-
- <nowiki><p>Your browser does not support iframes. Embedded document may be 
-   found at <a href="[link to iframe source]">[link to iframe source]</a>
-</p></nowiki>
-
- <nowiki>
-<dhq:passThroughCode lang="xhtml" rend="block">
-  <div xmlns="http://www.w3.org/1999/xhtml">
-   <form action="http://romanrepublic.ac.uk/rdf/repositories/dprr/query" target="_blank">
-     <fieldset>
-       <textarea id="query" name="query" rows="16" cols="80" wrap="soft">
-         PREFIX vocab: &lt;http://romanrepublic.ac.uk/rdf/ontology#&gt;
-                select ?name ?officeName 
-                where { 
-                  ?person a vocab:Person;
-                    vocab:hasName ?name;
-                    vocab:isSex &lt;http://romanrepublic.ac.uk/rdf/entity/Sex/Female&gt;.
-                  ?assertion a vocab:PostAssertion;
-                     vocab:isAboutPerson ?person;
-                     vocab:hasOffice ?office.
-                  ?office vocab:hasName ?officeName
-} </textarea>
-        <input type="hidden" name="ref" value="text"/>
-        <input type="hidden" name="queryLn" value="SPARQL"/>
-        <input type="hidden" name="limit_query" value="0"/>
-        <br/>
-        <input id="exec" type="submit" value="Execute"/>
-      </fieldset>
-    </form>
-  </div>
-  </dhq:passThroughCode>
-</nowiki>
+In situations where the author includes HTML code (or potentially other code) that needs to be executed (and hence needs to be embedded in the TEI markup and passed through for execution to the HTML output) DHQ uses a custom element &lt;dhq:passThroughCode&gt;. 
 
 ### Encoding audiovisual materials ###
 
@@ -686,22 +610,19 @@ Audio materials are hosted locally: the audio file itself (MP3 preferred) is sto
 
 In the article, a &lt;ref&gt; element is used to point to the audio file, e.g.:
 
- <nowiki>
-<p>Click for the accompanying <ref target="resources/audio/john_unsworth.MP3">audio interview</ref>.</p>
-</nowiki>
+<div class="code panel" style="border-width: 1px;">
+
+<div class="codeContent panelContent">
+
+<pre class="code-java">&lt;p&gt;Click for the accompanying &lt;ref target="resources/audio/john_unsworth.MP3"&gt;audio interview&lt;/ref&gt;.&lt;/p&gt;
+</pre>
+
+</div>
+
+</div>
 
 
-Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In the article, a &lt;figure&gt; element is used with a &lt;media&gt; element pointing to the Vimeo link. The height and width of the video are specified to avoid excess white space, using @height and @width on the &lt;media&gt; element:
-
- <nowiki>
-<figure>
-   <head>Locating Grid Technologies: Performativity, Place, Space: Challenging the Institutionalized Spaces of e-Science (2cam2). This camera points towards the rear of the Physics INSORS grid node. The camera is placed to the right of the room space.</head>
-   <figDesc>A video showing a dance performance</figDesc>
-   <media mimeType="video/mp4" url="https://player.vimeo.com/video/9561872" width="640" height="360"/>
-</figure>
-</nowiki>
-
-If the video is hosted on YouTube, the @height and @width are not necessary. In some situations, the author may want to embed a video in a place where the heading is not desirable. In that case, the &lt;media&gt; element can be used on its own. This should be treated as an edge case (since the &lt;figDesc&gt; potentially provides important accessibility information).
+Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In the article, a &lt;figure&gt; element is used with a &lt;media&gt; element pointing to the Vimeo link. 
 
 ### Special characters ###
 
@@ -715,29 +636,29 @@ A list of commonly occurring diacritics and other special characters:
 
 <code>em-dash</code> (used as a punctuational dash): option-shift-hyphen on a Macintosh keyboard<br />
 <code>en-dash</code> (used for number ranges): option-hyphen on a Macintosh keyboard<br />
-<code>à: &amp;</code><code>#x00E0;</code><br />
-<code>á: &amp;</code><code>#x00E1;</code><br />
-<code>â: &amp;</code><code>#x00E2;</code><br />
-<code>ã: &amp;</code><code>#x00E3;</code><br />
-<code>ä: &amp;</code><code>#x00E4;</code><br />
-<code>è: &amp;</code><code>#x00E8;</code><br />
-<code>é: &amp;</code><code>#x00E9;</code><br />
-<code>ê: &amp;</code><code>#x00EA;</code><br />
-<code>ë: &amp;</code><code>#x00EB;</code><br />
-<code>ì: &amp;</code><code>#x00EC;</code><br />
-<code>í: &amp;</code><code>#x00ED;</code><br />
-<code>î: &amp;</code><code>#x00EE;</code><br />
-<code>ï: &amp;</code><code>#x00EF;</code><br />
-<code>ò: &amp;</code><code>#x00F2;</code><br />
-<code>ó: &amp;</code><code>#x00F3;</code><br />
-<code>ô: &amp;</code><code>#x00F4;</code><br />
-<code>õ: &amp;</code><code>#x00F5;</code><br />
-<code>ö: &amp;</code><code>#x00F6;</code><br />
-<code>ù: &amp;</code><code>#x00F9;</code><br />
-<code>ú: &amp;</code><code>#x00FA;</code><br />
-<code>û: &amp;</code><code>#x00FB;</code><br />
-<code>ü: &amp;</code><code>#x00FC;</code><br />
-<code>ñ: &amp;</code><code>#x00F1;</code>
+<code>à:</code> <code>&amp;#x00E0;</code><br />
+<code>á:</code> <code>&amp;#x00E1;</code><br />
+<code>â:</code> <code>&amp;#x00E2;</code><br />
+<code>ã:</code> <code>&amp;#x00E3;</code><br />
+<code>ä:</code> <code>&amp;#x00E4;</code><br />
+<code>è:</code> <code>&amp;#x00E8;</code><br />
+<code>é:</code> <code>&amp;#x00E9;</code><br />
+<code>ê:</code> <code>&amp;#x00EA;</code><br />
+<code>ë:</code> <code>&amp;#x00EB;</code><br />
+<code>ì:</code> <code>&amp;#x00EC;</code><br />
+<code>í:</code> <code>&amp;#x00ED;</code><br />
+<code>î:</code> <code>&amp;#x00EE;</code><br />
+<code>ï:</code> <code>&amp;#x00EF;</code><br />
+<code>ò:</code> <code>&amp;#x00F2;</code><br />
+<code>ó:</code> <code>&amp;#x00F3;</code><br />
+<code>ô:</code> <code>&amp;#x00F4;</code><br />
+<code>õ:</code> <code>&amp;#x00F5;</code><br />
+<code>ö:</code> <code>&amp;#x00F6;</code><br />
+<code>ù:</code> <code>&amp;#x00F9;</code><br />
+<code>ú:</code> <code>&amp;#x00FA;</code><br />
+<code>û:</code> <code>&amp;#x00FB;</code><br />
+<code>ü:</code> <code>&amp;#x00FC;</code><br />
+<code>ñ:</code> <code>&amp;#x00F1;</code>
 
 ### Mathematical Expressions ###
 We encode mathematical expressions using either ASCIIMath, TeX, or MathML. Knowledgeable authors may submit articles that use MathML or TeX, in which case we can use that code directly. 
