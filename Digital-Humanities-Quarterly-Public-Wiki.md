@@ -5,5 +5,5 @@ This wiki includes documentation and tracking of DHQ's technical development, en
 * Submit an article or sign up as a peer reviewer at the [DHQ Open Journal Systems site](https://openjournals.neu.edu/dhq/dhq/home)
 
 Documentation resources:
-* Encoding documentation
+* [Encoding documentation](Encoding-Documentation)
 * OJS processes
