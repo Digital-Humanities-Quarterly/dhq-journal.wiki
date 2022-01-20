@@ -435,6 +435,22 @@ The &lt;dhq:caption&gt; element is now deprecated in favor of &lt;head&gt;. The 
 
 Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In the article, a &lt;figure&gt; element is used with a &lt;media&gt; element pointing to the Vimeo link. The height and width of the video are specified to avoid excess white space, using @height and @width on the &lt;media&gt; element:
 
+<div class="code panel" style="border-width: 1px;">
+
+<div class="codeContent panelContent">
+
+<pre class="code-java"><figure>
+   <head>Locating Grid Technologies: Performativity, Place, Space: Challenging the Institutionalized Spaces of e-Science (2cam2). This camera points towards the rear of the Physics INSORS grid node. The camera is placed to the right of the room space.</head>
+   <figDesc>A video showing a dance performance</figDesc>
+   <media mimeType="video/mp4" url="https://player.vimeo.com/video/9561872" width="640" height="360"/>
+</figure>
+</pre>
+
+</div>
+
+</div>
+
+
  <nowiki>
 <figure>
    <head>Locating Grid Technologies: Performativity, Place, Space: Challenging the Institutionalized Spaces of e-Science (2cam2). This camera points towards the rear of the Physics INSORS grid node. The camera is placed to the right of the room space.</head>
@@ -456,10 +472,55 @@ The &lt;dhq:passThroughCode&gt; element should 'not' be used to embed videos hos
 
 For all embedded iFrames, the following code should be included as the content of the iFrame element:
 
+<div class="code panel" style="border-width: 1px;">
+
+<div class="codeContent panelContent">
+
+<pre class="code-java"><p>Your browser does not support iframes. Embedded document may be 
+   found at <a href="[link to iframe source]">[link to iframe source]</a>
+</p></pre>
+
+</div>
+
+</div>
  <nowiki><p>Your browser does not support iframes. Embedded document may be 
    found at <a href="[link to iframe source]">[link to iframe source]</a>
 </p></nowiki>
 
+<div class="code panel" style="border-width: 1px;">
+
+<div class="codeContent panelContent">
+
+<pre class="code-java"><dhq:passThroughCode lang="xhtml" rend="block">
+  <div xmlns="http://www.w3.org/1999/xhtml">
+   <form action="http://romanrepublic.ac.uk/rdf/repositories/dprr/query" target="_blank">
+     <fieldset>
+       <textarea id="query" name="query" rows="16" cols="80" wrap="soft">
+         PREFIX vocab: &lt;http://romanrepublic.ac.uk/rdf/ontology#&gt;
+                select ?name ?officeName 
+                where { 
+                  ?person a vocab:Person;
+                    vocab:hasName ?name;
+                    vocab:isSex &lt;http://romanrepublic.ac.uk/rdf/entity/Sex/Female&gt;.
+                  ?assertion a vocab:PostAssertion;
+                     vocab:isAboutPerson ?person;
+                     vocab:hasOffice ?office.
+                  ?office vocab:hasName ?officeName
+} </textarea>
+        <input type="hidden" name="ref" value="text"/>
+        <input type="hidden" name="queryLn" value="SPARQL"/>
+        <input type="hidden" name="limit_query" value="0"/>
+        <br/>
+        <input id="exec" type="submit" value="Execute"/>
+      </fieldset>
+    </form>
+  </div>
+  </dhq:passThroughCode>
+</pre>
+
+</div>
+
+</div>
  <nowiki>
 <dhq:passThroughCode lang="xhtml" rend="block">
   <div xmlns="http://www.w3.org/1999/xhtml">
