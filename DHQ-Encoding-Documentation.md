@@ -280,7 +280,7 @@ First line of the code sample
 
 #### &lt;dhq:example&gt; ####
 
-The &lt;dhq:example&gt; element is used for any kind of structured examples, including sample code and non-code examples, that includes a caption or requires some internal markup beyond &lt;hi&gt;. and do not require exact preservation of white space (for instance, a sample text that will be discussed in the article). This is a DHQ-specific element; it contains an optional &lt;head&gt; followed by the sample text (which may be encoded with &lt;floatingText&gt;, &lt;eg&gt;, or with other structural elements such as &lt;p&gt;, &lt;sp&gt;, etc. as needed) and an optional &lt;dhq:caption&gt;.
+The &lt;dhq:example&gt; element is used for any kind of structured examples, including sample code and non-code examples, that includes a caption/heading or requires some internal markup beyond &lt;hi&gt;. and do not require exact preservation of white space (for instance, a sample text that will be discussed in the article). This is a DHQ-specific element; it contains an optional &lt;head&gt; followed by the sample text (which may be encoded with &lt;floatingText&gt;, &lt;eg&gt;, or with other structural elements such as &lt;p&gt;, &lt;sp&gt;, etc. as needed). The &lt;dhq:caption&gt; element is now deprecated; any descriptive information should go in &lt;head&gt;.
 
 #### &lt;code&gt; ####
 
