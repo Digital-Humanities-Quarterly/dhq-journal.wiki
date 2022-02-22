@@ -405,6 +405,8 @@ Figures are encoded with the &lt;figure&gt; element. It contains several child e
 
 Each &lt;figure&gt; element should carry a unique identifier (@xml:id) to permit cross-referencing. The value of the identifier should be &quot;figure01&quot;, &quot;figure02&quot;, etc. for ease of proofreading.
 
+To control the size of a figure, the height should be specified on the &lt;graphic&gt; element (see below).
+
 Image files should be named figure01.jpg (etc.).
 
 #### &lt;figDesc&gt; ####
