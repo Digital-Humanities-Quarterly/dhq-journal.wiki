@@ -290,6 +290,16 @@ The &lt;code&gt; element is used for short snippets of code (such as XML or prog
 
 The &lt;gi&gt; element is used to encode the name of an XML element (without attributes). It will typically be formatted in a way that signals this fact: e.g. by enclosing it within angle brackets. For XML tags that include attributes, use &lt;code&gt; (and include the angle-bracket delimiters since those will not be supplied automatically).
 
+#### Linking to code notebooks and data sets ####
+
+If an author wants to include a downloadable code notebook and/or data set with their article, the process is:
+
+* put the code notebook(s) into /resources/code within the article directory
+* put the data set (as a zip file) into /resources/data within the article directory
+* use &lt;ref&gt; with @target to link to these resources.
+
+If the author has several different code notebooks and wants the reader to just download them all as a group, the code notebooks can also be compressed as a zip file.
+
 ### Quotation and Citation ###
 
 #### &lt;quote&gt; ####
