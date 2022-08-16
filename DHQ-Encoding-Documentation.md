@@ -705,6 +705,8 @@ Examples:
 
 &lt;formula notation="tex" rend="block"&gt;$$ax^2 + bx + c = 0$$&lt;/formula&gt;
 
+You can check the accuracy of the TeX code using a TeX renderer like this one: http://www.texrendr.com
+
 #### MathML ####
 For expressions encoded with MathML, no special delimiters are needed, but within the &lt;formula&gt; element the MathML encoding must be enclosed within a &lt;m:math&gt; element.
 
