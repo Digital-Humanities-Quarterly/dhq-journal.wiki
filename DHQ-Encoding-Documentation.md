@@ -123,7 +123,7 @@ The &lt;stage&gt; element is used to represent stage directions.
 
 #### &lt;said&gt; ####
 
-Direct speech or thought should be represented with &lt;said&gt;. However, most cases of direct speech in DHQ articles will also be quotations, and should be encoded simply with &lt;quote&gt; rather than with &lt;quote&gt; and  &lt;said&gt;. The use of &lt;said&gt; should be confined to cases where direct speech is being uttered within the context of the article (e.g. It's as if one were to say &quot;Hello!&quot; without really meaning it...)
+Instances of dialogue, direct speech or thought ("How interesting!" he thought to himself) should be represented with &lt;said&gt;. However, most cases of direct speech in DHQ articles will also be quotations, and should be encoded simply with &lt;quote&gt; rather than with &lt;quote&gt; and  &lt;said&gt;. The use of &lt;said&gt; should be confined to cases where direct speech is being uttered within the context of the article (e.g. It's as if one were to say &quot;Hello!&quot; without really meaning it...)
 
 #### &lt;emph&gt; ####
 
