@@ -381,7 +381,7 @@ The &lt;ptr&gt; element is used in three cases:
 
 For display purposes, the information encoded with &lt;ptr&gt; will be presented either as a URL (in the case of external targets) or as the formatted label of a bibliographic reference (in the case of internal pointers to the bibliography). If there is a value for @loc, the display will include that information as well; for instance:
 
-&lt;ptr target=&quot;jones1999&quot; loc=&quot;4&quot;/&gt;would display as [Jones 1999, 4]. &lt;ptr target=&quot;http://www.digitalhumanities.org&quot;/&gt;will be presented as *&lt;http://www.digitalhumanities.org&gt;*.
+&lt;ptr target=&quot;#jones1999&quot; loc=&quot;4&quot;/&gt;would display as [Jones 1999, 4]. &lt;ptr target=&quot;http://www.digitalhumanities.org&quot;/&gt;will be presented as *&lt;http://www.digitalhumanities.org&gt;*.
 
 For values of @loc that are not simple page numbers, a prefix should be included that indicates what kind of reference number is being used: for instance, &quot;para. 1&quot; or &quot;section 3.2&quot; or &quot;item 6&quot;. The value of @loc will be displayed exactly as encoded.
 
@@ -395,7 +395,7 @@ The &lt;ref&gt; element is very similar to &lt;ptr&gt;, but it must contain cont
 
 The &lt;ref&gt; element also carries a @loc attribute; although this is not used for display, it can be used for analysis and to ensure that the page reference is captured in a formal manner.
 
-For example: &lt;ref target=&quot;jones1999&quot; loc=&quot;note 14&quot;&gt;See Jones 1999, note 14&lt;/ref&gt; &lt;ref target=&quot;http://www.wikipedia.org&quot;&gt;Wikipedia&lt;/ref&gt;
+For example: &lt;ref target=&quot;#jones1999&quot; loc=&quot;note 14&quot;&gt;See Jones 1999, note 14&lt;/ref&gt; &lt;ref target=&quot;http://www.wikipedia.org&quot;&gt;Wikipedia&lt;/ref&gt;
 
 For references to external URIs, &lt;ref&gt; works just like an HTML link; the author provides the text that will be inserted into the anchor of the resulting hyperlink. DHQ house style stipulates that where the URL is unfamiliar or difficult to discover, or where the reference is to a very specific page on a site, the URL should be included as the content of &lt;ref&gt; so that it remains visible if the reader prints the DHQ page; for URLs that are very familiar or easy to discover (e.g. the New York Times, major funding agencies, etc.) the name of the site be used instead to reduce clutter on the page.
 
