@@ -109,7 +109,7 @@ Verse is encoded using the &lt;lg&gt; element, which represents a &quot;line gro
 
 #### &lt;l&gt; ####
 
-Within &lt;lg&gt;, individual lines of poetry are encoded with &lt;l&gt;. A &quot;line&quot; in this context does not make significant semantic claims to being verse, but simply represents a line of text that operates as a unit that cannot be arbitrarily broken or relineated.
+Within &lt;lg&gt;, individual lines of poetry are encoded with &lt;l&gt;. A &quot;line&quot; in this context does not make significant semantic claims to being verse, but simply represents a line of text that operates as a unit that cannot be arbitrarily broken or relineated. To represent indentation of individual lines, use rend="indent-1" (where the 1 could be any integer). 
 
 #### &lt;sp&gt; ####
 
