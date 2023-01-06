@@ -8,6 +8,8 @@ This page is currently under development!
 
 # Metadata
 
+# Structural Features
+
 # Small-scale Features
 
 # Encoding the Bibliography
