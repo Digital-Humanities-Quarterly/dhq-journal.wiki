@@ -79,6 +79,9 @@ The &lt;stage&gt; element is used to represent stage directions.
 
 ### Phrase-level Elements ###
 
+##### &lt;note&gt; ####
+Notes in DHQ articles are encoded with the &lt;note&gt; element, which is placed at the location of the note anchor in the original manuscript. When the article is transformed, the note will be moved to the end of the document, and a note anchor will be generated that provides a link to the note. 
+
 #### &lt;said&gt; ####
 
 Instances of dialogue, direct speech or thought ("How interesting!" he thought to himself) should be represented with &lt;said&gt;. However, most cases of direct speech in DHQ articles will also be quotations, and should be encoded simply with &lt;quote&gt; rather than with &lt;quote&gt; and  &lt;said&gt;. The use of &lt;said&gt; should be confined to cases where direct speech is being uttered within the context of the article (e.g. It's as if one were to say &quot;Hello!&quot; without really meaning it...)
