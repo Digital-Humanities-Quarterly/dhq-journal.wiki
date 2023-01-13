@@ -57,16 +57,22 @@ If you converted the article using TEIGarage, this front/body/back structure sho
 Within the &lt;body&gt; element, the overall structure of the article is encoded with &lt;div&gt;: each major section of the article should be encoded as a separate &lt;div&gt; element. This element can nest inside itself to represent sections, subsections, sub-subsections, and so forth as needed. In most articles, this section structure is signaled explicitly with headings, and if a heading is present in the article then that necessarily means that a new division (and hence a new &lt;div&gt; element) begins there. In some articles, the author may not use headings but might include section dividers such as asterisks, lines, or other graphical signals. Some articles may not have any internal divisions, in which case paragraphs can be nested directly within &lt;body&gt; and no &lt;div&gt; is necessary. (This is rare.) As you start encoding the article (whether converted with TEIGarage or encoded by hand) you should verify that the &lt;div&gt; structure is accurate before proceeding with any other encoding. 
 
 ## Structural Features
-* figures
-* tables
-* examples
-* quotations
+Once the overall division structure is in place, the next layer to focus on is the "chunk" level: mid-sized structures at the level of a paragraph or block. These include (links will take you to the DHQ encoding documentation):
+* [figures](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#figure)
+* [tables](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#table-row-cell)
+* [lists](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#list-item)
+* [examples](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#dhqexample)
+* [block quotations](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#quote)
 
 ## Small-scale Features
-* terms, highlighting, languages, titles
-* inline quotations
-* special characters
-* citations
+The final layer of encoding is focused on individual words and phrases that are notable either because they serve a specialized function, or because they carry some particular formatting that needs to be expressed. Whenever possible, if a word or phrase in the original manuscript has special formatting (bold, italic, quotation marks, etc.), the encoding should reflect the _function_ of that formatting, rather than simply recording its presence. Most of DHQ's phrase-level encoding captures the semantics of such words/phrases:
+* specialized terms: encode with &lt;term&gt; 
+* titles: encode with &lt;title&gt; and use @rend to indicate whether the title is italicized or in quotation marks
+* inline quotations: encode with &lt;quote rend="inline"&gt;
+* citations: encode with &lt;ptr&gt; or &lt;ref&gt; (see the section on [Quotation and Citation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#quotation-and-citation) in the encoding documentation for full details)
+* words that are italicized to indicate that they are in a foreign language: encode with &lt;foreign&gt;
+
+For words that are highlighted in some way that does not fall into one of those categories (or to add exceptional formatting), we can use the &lt;hi&gt; element with a @rend attribute to express the necessary formatting. You can see examples of this encoding in the sample article (000000.xml). More detail on all of the phrase-level encoding can be found in the [encoding documentation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#phrase-level-elements)
 
 ## Encoding the Bibliography
 
