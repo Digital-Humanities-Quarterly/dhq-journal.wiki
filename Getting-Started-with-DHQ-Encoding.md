@@ -36,6 +36,7 @@ Responsibility for proofreading the article is shared between the author and the
 
 ### Finishing Up
 Once the article has been fully encoded, there are a few final steps to move it into publication:
+1. Check your encoding against the [encoding checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Checklist) to make sure you've covered everything.
 1. Use the DHQproof transformation scenario to convert the article to HTML on your local computer, and scan through it to make sure that it matches the original manuscript. Check that the heading structure is correct, that all figures and tables are present and look OK, that images are displaying properly, and that all bibliographic references have been encoded. Fix any problems you see. This is also another opportunity to notice and fix typographical errors.
 1. Add a link to the article in the internal preview area of the toc.xml file if one doesn't already exist.
 1. Request a server update, which will make the article visible in our internal preview space.
@@ -63,6 +64,7 @@ Once the overall division structure is in place, the next layer to focus on is t
 * [lists](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#list-item)
 * [examples](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#dhqexample)
 * [block quotations](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#quote)
+* [notes](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#note)
 
 ## Small-scale Features
 The final layer of encoding is focused on individual words and phrases that are notable either because they serve a specialized function, or because they carry some particular formatting that needs to be expressed. Whenever possible, if a word or phrase in the original manuscript has special formatting (bold, italic, quotation marks, etc.), the encoding should reflect the _function_ of that formatting, rather than simply recording its presence. Most of DHQ's phrase-level encoding captures the semantics of such words/phrases:
@@ -75,10 +77,13 @@ The final layer of encoding is focused on individual words and phrases that are 
 For words that are highlighted in some way that does not fall into one of those categories (or to add exceptional formatting), we can use the &lt;hi&gt; element with a @rend attribute to express the necessary formatting. You can see examples of this encoding in the sample article (000000.xml). More detail on all of the phrase-level encoding can be found in the [encoding documentation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#phrase-level-elements)
 
 ## Encoding the Bibliography
+The bibliography or Works Cited section of a DHQ article is encoded as a &lt;listBibl&gt; located in the &lt;back&gt; element. Within the &lt;listBibl&gt; each individual entry is a separate &lt;bibl&gt;. More detailed information on encoding bibliographic entries is in the [encoding documentation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#bibl). 
 
-# Are We Done Yet?
-* validate!
-* check against the encoding checklist
-* previewing your article locally with XSLT
-* adding your article to the TOC
-* don't forget to move the article into Production in OJS!
+When the author references a bibliographic entry from within the flow of the article, that reference is encoded with a &lt;ptr&gt; element (or, less commonly, a &lt;ref&gt; element) whose @target attribute is a link to the appropriate &lt;bibl&gt; element. Because of this dependency, it is often most efficient to encode the bibliography first and assign @xml:id attributes to all of the &lt;bibl&gt; elements, and then go back and encode all of the &lt;ptr&gt; elements. In Oxygen, when you enter the @target attribute on &lt;ptr&gt; or &lt;ref&gt;, Oxygen will offer you a list of the available @xml:id values, which makes it easy to enter those accurately.
+
+## Specialized Features
+In addition to the common features described above, there are some special situations you may encounter; we'll just list them here so you can look out for them (links will take you to the encoding documentation):
+* [embedded video](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#media)
+* [mathematical expressions](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#mathematical-expressions)
+* [embedded "live" code](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#dhqpassthroughcode) that needs to be executed rather than simply viewed by the reader
+* [special characters](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#special-characters) that can't be easily typed from the keyboard
