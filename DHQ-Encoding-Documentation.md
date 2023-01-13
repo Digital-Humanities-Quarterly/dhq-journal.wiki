@@ -79,7 +79,7 @@ The &lt;stage&gt; element is used to represent stage directions.
 
 ### Phrase-level Elements ###
 
-##### &lt;note&gt; ####
+#### &lt;note&gt; ####
 Notes in DHQ articles are encoded with the &lt;note&gt; element, which is placed at the location of the note anchor in the original manuscript. When the article is transformed, the note will be moved to the end of the document, and a note anchor will be generated that provides a link to the note. 
 
 #### &lt;said&gt; ####
