@@ -44,8 +44,6 @@ Once the article has been fully encoded, there are a few final steps to move it 
 1. Make any changes requested by the author; if they're substantial, repeat steps 3 and 4 so that the author can confirm their changes have been made successfully.
 1. Let the Publication Kwelbo know that the article is ready to be put into public preview.
 
-## Related Resources
-
 # The Encoding Itself
 ## The Basic Structure of a DHQ Article
 A DHQ article consists of two major pieces: the TEI header (&lt;teiHeader&gt;) and the article text (&lt;text&gt;). The header contains all of the article metadata, and is structured exactly the same way from article to article. The article template contains boilerplate for the header, so you just need to fill in the missing information as indicated by the comments. The main text has some additional components within it:
