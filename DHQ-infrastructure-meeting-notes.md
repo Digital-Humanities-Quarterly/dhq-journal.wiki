@@ -1,0 +1,32 @@
+# Meeting notes 2023-01-23
+
+## Attendees:
+
+- Syd Bauman
+- Ash Clark
+- Julia Flanders
+- Hoyeol Kim
+- Joel Lee 
+- John Walsh
+
+## Summary
+
+First meeting of DHQ Collaborative Development + Ash and Syd. Discussed goals for new infrastructure and next steps.
+
+## Notes
+
+- **desideratum**: New infrastructure that generates a static site more or less identical to current dynamically generated Cocoon site. Must facilitate access to existing content at existing URLs.
+- **desideratum**: New search engine to replace Lucene and dependency on Java.
+
+## Actions
+- Ash, with assistance from John and Hoyeol, will start designing a meta document or configuration file that can control the process of static site generation. One way to think of this meta document is a union of the Cocoon sitemap.xmap and toc.xml files. 
+
+## Next Meeting
+- review progress on actions (above)
+- start discussing pros and cons of different approaches to generating the static site (e.g., [Ant](https://ant.apache.org), [Gulp](https://gulpjs.com), shell script, or other automation system; xproc; some combination; other?)
+
+## Software and technologies discussed at meeting
+- [Lunr](https://lunrjs.com)
+- [staticSearch](https://endings.uvic.ca/staticSearch/docs/)
+- [Jekyll](https://jekyllrb.com)
+- xproc \[[1.0](https://www.w3.org/TR/xproc/)\] \[[3.0](https://xproc.org)\]
