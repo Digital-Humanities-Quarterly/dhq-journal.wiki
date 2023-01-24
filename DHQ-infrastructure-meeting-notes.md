@@ -23,10 +23,10 @@ First meeting of DHQ Collaborative Development + Ash and Syd. Discussed goals fo
 
 ## Next Meeting
 - review progress on actions (above)
-- start discussing pros and cons of different approaches to generating the static site (e.g., [Ant](https://ant.apache.org), [Gulp](https://gulpjs.com), shell script, or other automation system; xproc; some combination; other?)
+- start discussing pros and cons of different approaches to generating the static site (e.g., Makefile, [Ant](https://ant.apache.org), [Gulp](https://gulpjs.com), [Gradle](https://gradle.org/), shell script, or other automation system; [XProc](https://xproc.org/); some combination; other?)
 
 ## Software and technologies discussed at meeting
 - [Lunr](https://lunrjs.com)
 - [staticSearch](https://endings.uvic.ca/staticSearch/docs/)
 - [Jekyll](https://jekyllrb.com)
-- xproc \[[1.0](https://www.w3.org/TR/xproc/)\] \[[3.0](https://xproc.org)\]
+- [XProc 3.0](https://xproc.org)
