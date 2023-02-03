@@ -1,7 +1,8 @@
 This document provides an introduction to using the DHQ markup language. Because DHQ is a customization of TEI, most of the elements in DHQ markup are fully documented as part of the TEI Guidelines. This guide is intended to provide an overview of the DHQ document structure and information about good practice; it also documents the DHQ-specific elements and usages that may depart from standard TEI usage.
 
 Other useful materials:
-* [Encoding checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Checklist)
+* [Anatomy of a DHQ Article](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Anatomy-of-a-DHQ-Article): gives an overview of the features we encode and what elements to use
+* [Encoding checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Checklist): provides a checklist to help you know when you're done
 
 
 ## DHQ-TEI Element Descriptions ##
