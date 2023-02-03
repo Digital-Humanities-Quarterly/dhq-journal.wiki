@@ -43,4 +43,4 @@ Once the article has been fully encoded, there are a few final steps to move it 
 1. Let the Publication Kwelbo know that the article is ready to be put into public preview.
 
 ## Next Steps...
-Once you've read this initial orientation, you're probably ready to take a look at an Anatomy of a DHQ Article, which will give you a big-picture view of how we encode our articles, with links to the DHQ encoding documentation.
+Once you've read this initial orientation, you're probably ready to take a look at an [Anatomy of a DHQ Article](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Anatomy-of-a-DHQ-Article), which will give you a big-picture view of how we encode our articles, with links to the DHQ encoding documentation.
