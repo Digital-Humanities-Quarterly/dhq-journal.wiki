@@ -1,6 +1,9 @@
 # Meeting notes 2023-04-03
 - Hoyeol, Joel, and Ben met recently to discuss UI enhancements and a feature/suggested/recommended articles UI element.
 - Joel created [issue](https://github.com/Digital-Humanities-Quarterly/dhq-journal/issues/28) on enhancements to "Previous Issues" index.
+- Discussed keyword searching 
+- Confirmed our decision from last time to proceed with Ant for automating site build
+- Need to create specification to guide project.
 
 # Meeting notes 2023-01-23
 
