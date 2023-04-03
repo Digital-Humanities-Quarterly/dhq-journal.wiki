@@ -1,3 +1,6 @@
+# Meeting notes 2023-04-03
+- Hoyeol, Joel, and Ben met recently to discuss UI enhancements and a feature/suggested articles UI element.
+
 # Meeting notes 2023-01-23
 
 ## Attendees:
