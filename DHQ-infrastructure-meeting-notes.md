@@ -12,7 +12,7 @@
 ## Notes
 - Hoyeol, Joel, and Ben met recently to discuss UI enhancements and a feature/suggested/recommended articles UI element.
 - Joel created [issue](https://github.com/Digital-Humanities-Quarterly/dhq-journal/issues/28) on enhancements to "Previous Issues" index.
-- Discussed keyword searching 
+- Discussed keyword searching; could be implemented in new search/indexing tool for new infrastructure. 
 - Confirmed our decision from last time to proceed with Ant for automating site build
 - Started [specification](https://docs.google.com/document/d/1zN8R58ZQK8ZepyPZNt7wpVepfBYiORSXTrYJ7iCuSt8/edit#) to guide new infrastructure project.
 
