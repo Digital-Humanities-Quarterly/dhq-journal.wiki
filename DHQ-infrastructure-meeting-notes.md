@@ -1,4 +1,15 @@
 # Meeting notes 2023-04-03
+
+## Attendees:
+
+- Syd Bauman
+- Ash Clark
+- Julia Flanders
+- Hoyeol Kim
+- Joel Lee 
+- John Walsh
+
+## Notes
 - Hoyeol, Joel, and Ben met recently to discuss UI enhancements and a feature/suggested/recommended articles UI element.
 - Joel created [issue](https://github.com/Digital-Humanities-Quarterly/dhq-journal/issues/28) on enhancements to "Previous Issues" index.
 - Discussed keyword searching 
