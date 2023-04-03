@@ -3,7 +3,7 @@
 - Joel created [issue](https://github.com/Digital-Humanities-Quarterly/dhq-journal/issues/28) on enhancements to "Previous Issues" index.
 - Discussed keyword searching 
 - Confirmed our decision from last time to proceed with Ant for automating site build
-- Need to create specification to guide project.
+- Started [specification](https://docs.google.com/document/d/1zN8R58ZQK8ZepyPZNt7wpVepfBYiORSXTrYJ7iCuSt8/edit#) to guide new infrastructure project.
 
 # Meeting notes 2023-01-23
 
