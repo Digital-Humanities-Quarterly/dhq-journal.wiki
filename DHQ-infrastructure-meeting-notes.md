@@ -11,6 +11,8 @@
 ## Notes
 
 - Ash created a new branch (<https://github.com/Digital-Humanities-Quarterly/dhq-journal/tree/static_site_generation>) with Saxon jar, Saxon licenses, `build.xml`, `build-properties.xml`, etc.
+- The ant task `previewArticle` is working.
+
 
 
 # Meeting notes 2023-04-03
