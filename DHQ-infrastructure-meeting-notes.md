@@ -12,7 +12,7 @@
 
 - Ash created a new branch (<https://github.com/Digital-Humanities-Quarterly/dhq-journal/tree/static_site_generation>) with Saxon jar, Saxon licenses, `build.xml`, `build-properties.xml`, etc.
 - The ant task `previewArticle` is working.
-- Ash will review where Ash was at end of her recent development and reach out to rest of group for input and coding assistance.
+- Ash will review where Ash was at end of Ash's recent development and reach out to rest of group for input and coding assistance.
 
 
 
