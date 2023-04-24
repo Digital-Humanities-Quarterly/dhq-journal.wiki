@@ -1,3 +1,18 @@
+# Meeting notes 2023-04-24
+
+## Attendees:
+
+- Syd Bauman
+- Ash Clark
+- Julia Flanders
+- Joel Lee 
+- John Walsh
+
+## Notes
+
+- Ash created a new branch (<https://github.com/Digital-Humanities-Quarterly/dhq-journal/tree/static_site_generation>) with Saxon jar, Saxon licenses, `build.xml`, `build-properties.xml`, etc.
+
+
 # Meeting notes 2023-04-03
 
 ## Attendees:
