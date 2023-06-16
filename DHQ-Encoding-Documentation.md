@@ -407,7 +407,22 @@ The &lt;dhq:caption&gt; element is now deprecated in favor of &lt;head&gt;. The 
 
 #### &lt;media&gt; ####
 
-Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In the article, a &lt;figure&gt; element is used with a &lt;media&gt; element pointing to the Vimeo link. The height and width of the video are specified to avoid excess white space, using @height and @width on the &lt;media&gt; element:
+Embedded audio and video materials are encoded using &lt;media&gt;. In both cases the @mimeType attribute indicates what format the audiovisual resource is in, and the @url attribute provides a file path or URL to the resource. 
+
+For audio materials, the resource is stored locally, and the encoding looks like this:
+
+<div class="code panel" style="border-width: 1px;">
+
+<div class="codeContent panelContent">
+
+<pre class="code-java">&lt;media mimeType="audio/mpeg" url="resources/audio/harold_short.MP3"&gt;
+   &lt;desc&gt;[Fallback text content, similar to a figure description]&lt;/desc&gt;
+&lt;/media&gt;
+</pre>
+</div>
+</div>
+
+Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In the article, a &lt;figure&gt; element is used with a &lt;media&gt; element pointing to the Vimeo link. The height and width of the video are specified to avoid excess white space, using @height and @width on the &lt;media&gt; element (this is usually needed for Vimeo videos):
 
 <div class="code panel" style="border-width: 1px;">
 
@@ -423,7 +438,7 @@ Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In 
 </div>
 
 </div>
-
+To find the embed link for a Vimeo video, visit the Vimeo page for the video, click "Share", and the copy the link from the @src attribute in the <iFrame> element, in the "Embed" section of the dialogue.
 
 If the video is hosted on YouTube, the @height and @width are not necessary. In some situations, the author may want to embed a video in a place where the heading is not desirable. In that case, the &lt;media&gt; element can be used on its own. This should be treated as an edge case (since the &lt;figDesc&gt; potentially provides important accessibility information).
 
@@ -596,7 +611,20 @@ In the article, a &lt;media&gt; element is used to point to the audio file, e.g.
 </div>
 
 
-Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In the article, a &lt;figure&gt; element is used with a &lt;media&gt; element pointing to the Vimeo link. 
+Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In the article, a &lt;figure&gt; element is used with a &lt;media&gt; element pointing to the Vimeo link. The use of &lt;figure&gt; makes it possible to include a caption (within the &lt;head&gt; element). With Vimeo videos, it's necessary to specify the width and height to avoid extra whitespace around the video. With YouTube videos, this may not be necessary. Here's an example:
+
+<div class="code panel" style="border-width: 1px;">
+
+<div class="codeContent panelContent">
+<pre class="code-java">
+&lt;figure xml:id="figure03a"&gt;
+          &lt;head&gt;"After Ghostcatching HD excerpts." Source credit: The OpenEndedGroup.&lt;/head&gt;
+          &lt;media mimeType="video/mp4" url="https://player.vimeo.com/video/26407428" width="640" height="360"/&gt;
+&lt;/figure&gt;
+</pre>
+</div>
+
+</div>
 
 ### Special characters ###
 
