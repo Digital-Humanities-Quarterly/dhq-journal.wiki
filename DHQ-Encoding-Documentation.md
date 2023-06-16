@@ -582,13 +582,13 @@ In situations where the author includes HTML code (or potentially other code) th
 
 Audio materials are hosted locally: the audio file itself (MP3 preferred) is stored in the article's resources directory: /resources/audio/filename.mp3. 
 
-In the article, a &lt;ref&gt; element is used to point to the audio file, e.g.:
+In the article, a &lt;media&gt; element is used to point to the audio file, e.g.:
 
 <div class="code panel" style="border-width: 1px;">
 
 <div class="codeContent panelContent">
 
-<pre class="code-java">&lt;p&gt;Click for the accompanying &lt;ref target="resources/audio/john_unsworth.MP3"&gt;audio interview&lt;/ref&gt;.&lt;/p&gt;
+<pre class="code-java">&lt;p&gt;Click for the accompanying &lt;media mimeType="audio/mpeg" target="resources/audio/john_unsworth.MP3"&gt;audio interview&lt;/media&gt;.&lt;/p&gt;
 </pre>
 
 </div>
