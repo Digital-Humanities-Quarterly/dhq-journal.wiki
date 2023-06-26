@@ -13,9 +13,15 @@
 - Discussed need to evaluate search/indexing solutions for new satics site. Options to explore include:
     - [Solr](https://solr.apache.org) (Joel will report on Solr)
     - [Lunr](https://lunrjs.com) (John will do an in-depth look and report back to group.)
-    - [projectEndings staticSearch generator](https://endings.uvic.ca/staticSearch/docs/)
+    - [projectEndings staticSearch generator](https://endings.uvic.ca/staticSearch/docs/) (John and Syd will explore and report back.)
     - [elasticSearch](https://www.elastic.co/elasticsearch/) (free version?)
 - Discussed keywords for articles
+- Evaluation criteria for search/indexing tools
+    - Will it work in a minimalist/static computing environment (e.g., without requiring something like Tomcat)?
+    - Does it work with our existing XML/XHTML structure, or do we need new code to create new structures?
+    - Does it have multilingual support?
+    - Is it free and open source?
+
 
 
 
