@@ -1,3 +1,28 @@
+# Meeting notes 2023-06-26
+
+## Attendeees
+- Syd Bauman
+- Hoyeol Kim
+- Julia Flanders
+- Joel Lee 
+- John Walsh
+
+## Notes
+- Syd reported on static site generation progress
+- Hoyeol and Joel reported on keyword extraction work. See <https://docs.google.com/document/d/1yYJhWlFSbIFGEiN83yT0fZFBmpGUTaepobG8Kx6QXBY/edit?usp=sharing>
+- Discussed need to evaluate search/indexing solutions for new satics site. Options to explore include:
+    - [Solr](https://solr.apache.org)
+    - [Lunr](https://lunrjs.com)
+    - [projectEndings staticSearch generator](https://endings.uvic.ca/staticSearch/docs/)
+    - [elasticSearch](https://www.elastic.co/elasticsearch/) (free version?)
+- Discussed keywords for articles
+
+
+
+
+
+
+
 # Meeting notes 2023-04-24
 
 ## Attendees:
