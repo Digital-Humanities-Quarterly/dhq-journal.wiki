@@ -10554,7 +10554,7 @@
   href="https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/add-keywords/articles/000695/000695.xml"
   >XML</a></td>
 <td/>
-<td>No CDATA but yes, needs manual copy-paste.</td>
+<td>No CDATA but yes, needs manual copy-paste. (Article file unfinished, add keywords post-merge with main -BRG</td>
 </tr>
 <tr>
 <th>000696</th>
