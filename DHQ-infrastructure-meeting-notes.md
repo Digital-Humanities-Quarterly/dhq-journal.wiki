@@ -11,7 +11,7 @@
         - still needs documentation
         - it is a static site but not stand-alone because of path issues in XSLT. This can be addressed in future.
     - we can all test by checking out branch and running Ant tasks.
-        - Ash will add some brief testing documentation about Ant tasks to run and what each does. documentation will be in github issue.
+        - Ash will add some brief testing documentation about Ant tasks to run and what each does. [documentation will be in github issue](https://github.com/Digital-Humanities-Quarterly/dhq-journal/issues/40#issuecomment-1638241864).
 
     
 
