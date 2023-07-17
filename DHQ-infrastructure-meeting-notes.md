@@ -1,3 +1,18 @@
+# Meeting notes 2023-07-17
+
+- J and H met with Ben Lee and Benjamin Gray. 
+    - Ben and Benjamin are going to create set of articles to test models on and give output to put on page as proof of concept.
+    - Setting up GitHub project for this work. Waiting on Ben to create repo.
+- Ash and Syd are nearing an end point? for static site work.
+    - outstanding issues:
+        - needs testing on windows
+        - test output
+        - still missing editorial area
+        - still needs documentation
+        - it is a static site but not stand-alone because of path issues in XSLT. This can be addressed in future.
+    - we can all test by checking out branch and running Ant tasks.
+
+
 # Meeting notes 2023-06-26
 
 ## Attendeees
@@ -10,7 +25,7 @@
 ## Notes
 - Syd reported on static site generation progress
 - Hoyeol and Joel reported on keyword extraction work. See <https://docs.google.com/document/d/1yYJhWlFSbIFGEiN83yT0fZFBmpGUTaepobG8Kx6QXBY/edit?usp=sharing>
-- Discussed need to evaluate search/indexing solutions for new satics site. Options to explore include:
+- Discussed need to evaluate search/indexing solutions for new satic site. Options to explore include:
     - [Solr](https://solr.apache.org) (Joel will report on Solr)
     - [Lunr](https://lunrjs.com) (John will do an in-depth look and report back to group.)
     - [projectEndings staticSearch generator](https://endings.uvic.ca/staticSearch/docs/) (John and Syd will explore and report back.)
