@@ -1,4 +1,4 @@
-To read the journal or learn how to submit an article for publication, please see [DHQ's Publication Site](http://www.digitalhumanities.org/dhq/) | Copyright © 2005 - 2023
+To read the journal or learn how to submit an article for publication, please see [DHQ's publication site](http://www.digitalhumanities.org/dhq/) | Copyright © 2005 - 2023
 
 ![](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/common/images/bannerimg/banner21.jpg)
 
