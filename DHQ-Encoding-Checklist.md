@@ -1,9 +1,8 @@
-# Checklist for Encoding
 The following is a checklist of things to look for as you encode document for DHQ. New encoders should consult this checklist ahead of encoding. More experienced encoders should treat this as a reference to check their work against after encoding. [See below for the completion checklist](#completing-the-encoding-process).
 
 ***
 
-## TEI-Garage Conversion Artifacts
+# TEI-Garage Conversion Artifacts
 If converting via TEI-Garage, you may need to do significant cleanup of the resulting xml file. The following are some possible conversion artifacts that should be addressed, and there may be others not listed here:
 
 * `<p type="endnote text">` or `<p type="footnote text">` around the content of notes
@@ -13,7 +12,7 @@ If converting via TEI-Garage, you may need to do significant cleanup of the resu
 * remove unnecessary attributes from `<graphic>` (anything except `@url`)
 * remove `<desc>` inside `<figure>` once no longer needed (and likely converted to `<head>`)
 
-## DHQ-Supported Semantic Markup Features
+# DHQ-Supported Semantic Markup Features
 In addition to removing the above artifacts, the following features should be encoded:
 
 * All titles should be encoded as `<title>`. Use `@rend` to distinguish between titles rendered in italics, in quotation marks, or with no rendition
@@ -30,7 +29,7 @@ In addition to removing the above artifacts, the following features should be en
 * Any footnotes or endnotes should be encoded at the point of attachment with `<note>`. Any bibliographic references within the notes should be moved into the bibliography. Notes should be used only for prose comments. Any note which consists solely of a bibliographic reference can be eliminated or converted into a `<ptr>`.
 * Any lists should be encoded with `<list>` and `<item>`. By default, lists are considered to be unordered, but the `@type` attribute can be used to indicate that a list is ordered (i.e. `type="numbered"`).
 
-## Encoding Article Keywords
+# Encoding Article Keywords
 When entering article metadata such as author names, author bios, etc., you should also encode the appropriate keywords for the article. Author-defined keywords are found in OJS under **Publication** → **Metadata**. Suggestions for DHQ-controlled keywords from the author(s) may also be found there, preceded by a \#.
 
 * Author-defined keywords are entered verbatim as child elements of `<keywords scheme="#authorial_keywords">`
@@ -68,7 +67,7 @@ When entering article metadata such as author names, author bios, etc., you shou
 					</list>
 				</keywords>
 ```
-## Helpful Default Oxygen Commands
+# Helpful Default Oxygen Commands
 
 |Command|Mac|PC|
 |:---:|:---:|:---:|
@@ -79,7 +78,7 @@ When entering article metadata such as author names, author bios, etc., you shou
 
 ***
 
-## Completing the Encoding Process
+# Completing the Encoding Process
 Ask yourself the following questions before considering the encoding process complete:
 
 * Is your DHQ-TEI document both well formed and valid?
