@@ -1,11 +1,10 @@
-# The Big Picture 
-## Scope and Approach for DHQ encoding
+# The Big Picture: Scope and Approach for DHQ encoding
 DHQ uses a customization of the [TEI Guidelines](https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html) to encode all of our journal articles. The DHQ customized schema focuses largely on features that are natural features of journal articles: metadata, headings, paragraphs, quotations, lists, figures, tables, examples, notes, citations. In addition, we include a few specialized features that are distinctive to DHQ, such as specialized encoding to embed visualizations or working program code. Our broad encoding philosophy is: 
 * to focus the encoding on the _function_ of specific textual features, and to handle the _styling and presentation_ of those features through stylesheets. As a result, the encoding is generally very consistent from article to article, and there aren't many opportunities for fine-tuning the appearance of the article, or controlling things like precise positioning of images. 
 * to focus on features that will either support the fundamental requirements of making the article legible, or support some potential analysis (such as a study of citation patterns).
 
-## Workflow for Encoding
-### Creating the XML File
+# Workflow for Encoding
+## Creating the XML File
 There are two ways to create the initial XML file for DHQ article. When first learning the process, we recommend encoding entirely by hand since it gives more exposure to the markup:
 * Make sure your local GitHub repository is up to date
 * Check the articles directory to identify the next number in the series (e.g. 000678) and create a folder with that number
@@ -21,18 +20,23 @@ For more routine encoding, we make use of the [TEIGarage](https://teigarage.tei-
 * Save the file into the folder you created (e.g. 000678) with the appropriate filename (e.g. 000678.xml).
 * Commit your changes and push them to GitHub.
 
-### The Markup Process
+## The Markup Process
 Whichever approach you used to create the initial file, the goals of the markup process are the same, but the actual work flow may be different:
-* If you are hand-encoding the article, it makes sense to first set up the overall structure of the document with &lt;div&gt; elements representing the major sections. During this process you can make sure that the structure of sections and subsections is accurately represented, with &lt;div&gt; nested inside &lt;div&gt; (or even further &lt;div&gt; layers!) as needed. Some articles use clear and consistent heading structures that make this easy. With others, you may need to read the article carefully to make sure you're getting the nesting correct. Once you have the overall structure in place, you can then work through from the start of the article, pasting in paragraphs and quotation blocks, and creating figures and tables as you come to them. Be careful as you work to encode any words in italics or in quotation marks with the appropriate element (see detailed encoding guidelines below and consult the [encoding documentation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation) for full information).
-* If you have converted the article using TEIGarage, the encoding of &lt;p&gt; will be in place, and some of the overall markup structure of &lt;div&gt; may also be in place, and other features such as figures and tables may be correctly encoded as well. However, you will need to check the &lt;div&gt; structure carefully to make sure that TEIGarage has interpreted the headings correctly. In some cases, there may be no &lt;div&gt;s at all, and the headings may be represented as paragraphs. In addition, phrase-level features (like titles, emphasis, and italicized terms) will need to be reviewed and encoded according to DHQ's guidelines.
+* If you are hand-encoding the article, it makes sense to first set up the overall structure of the document with `<div>` elements representing the major sections. During this process you can make sure that the structure of sections and subsections is accurately represented, with `<div>` nested inside `<div>` (or even further `<div>` layers!) as needed. Some articles use clear and consistent heading structures that make this easy. With others, you may need to read the article carefully to make sure you're getting the nesting correct. Once you have the overall structure in place, you can then work through from the start of the article, pasting in paragraphs and quotation blocks, and creating figures and tables as you come to them. Be careful as you work to encode any words in italics or in quotation marks with the appropriate element (see detailed encoding guidelines below and consult the [encoding documentation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation) for full information).
+* If you have converted the article using TEIGarage, the encoding of `<p>` will be in place, and some of the overall markup structure of `<div>` may also be in place, and other features such as figures and tables may be correctly encoded as well. However, you will need to check the `<div>` structure carefully to make sure that TEIGarage has interpreted the headings correctly. In some cases, there may be no `<div>`s at all, and the headings may be represented as paragraphs. In addition, phrase-level features (like titles, emphasis, and italicized terms) will need to be reviewed and encoded according to [DHQ's guidelines.](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation).
 
-### Validation
-As you encode, you should validate your work at intervals. The article encoding template includes a schema reference at the top (line 2) so you can validate by typing Command-shift-v (Mac) or Control-shift-v (Windows/Linux). At first, you'll see a lot of error messages, and this is a good sign: it means that Oxygen is reading the schema and your file is saved in the right place. If you see an error message that begins "java.io.FileNotFoundException", that means that the link to the schema is broken: either because you've saved the file someplace other than the articles directory, or because the link in line 2 has been deleted or altered. Read the error messages and try to figure out what they're telling you; don't just ignore them. (An error message crib sheet will be available shortly.) When you've finished encoding the article, there should be no error message relating to the body of the article; there will still be some missing items in the article metadata, relating to the final publication of the article.
+## Validation
+As you encode, you should validate your work at intervals. The article encoding template includes a schema reference at the top (line 2) so you can validate by typing `Command`+`shift`+`v` (Mac) or `Control`+`shift`+`v` (Windows/Linux). At first, you'll see a lot of error messages, and this is a good sign: it means that Oxygen is reading the schema and your file is saved in the right place.
+> If you don't see any error messages at all, navigate to **Options** → **Preferences** and type "idref" in the **Filter Text** search bar.
+> 
+> If the option for **Check ID/IDREF** is selected, deselect it and select **Apply**. Your file should now begin to be validated against the schema.
+> 
+If you see an error message that begins "java.io.FileNotFoundException", that means that the link to the schema is broken: either because you've saved the file someplace other than the articles directory, or because the link in line 2 has been deleted or altered. Read the error messages and try to figure out what they're telling you; don't just ignore them. (An error message crib sheet will be available shortly.) When you've finished encoding the article, there should be no error message relating to the body of the article; there will still be some missing items in the article metadata, relating to the final publication of the article.
 
-### Proofreading
+## Proofreading
 Responsibility for proofreading the article is shared between the author and the managing editor. As you encode the article, if you see typographical errors, missing words, or other obvious problems, you should fix them as you go. If the article seems to have problems that require input from the author, keep notes on these and include them when you email the author at the end of the process. If there are problems that prevent you from finalizing the encoding (for instance, ambiguous division structures), you can email the author for clarification.
 
-### Finishing Up
+## Finishing Up
 Once the article has been fully encoded, there are a few final steps to move it into publication:
 1. Check your encoding against the [encoding checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Checklist) to make sure you've covered everything.
 1. Use the DHQproof transformation scenario to convert the article to HTML on your local computer, and scan through it to make sure that it matches the original manuscript. Check that the heading structure is correct, that all figures and tables are present and look OK, that images are displaying properly, and that all bibliographic references have been encoded. Fix any problems you see. This is also another opportunity to notice and fix typographical errors.
@@ -42,5 +46,5 @@ Once the article has been fully encoded, there are a few final steps to move it 
 1. Make any changes requested by the author; if they're substantial, repeat steps 3 and 4 so that the author can confirm their changes have been made successfully.
 1. Let the Publication Kwelbo know that the article is ready to be put into public preview.
 
-## Next Steps...
+# Next Steps...
 Once you've read this initial orientation, you're probably ready to take a look at an [Anatomy of a DHQ Article](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Anatomy-of-a-DHQ-Article), which will give you a big-picture view of how we encode our articles, with links to the DHQ encoding documentation.
