@@ -4,6 +4,7 @@
 * [Getting Started](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Getting-Started)
 * [Anatomy of a DHQ Article](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Anatomy-of-a-DHQ-Article)
 * [Encoding Checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Encoding-Checklist)
+* [Encoding Documentation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation)
 # Development and Data Management
 * [New Keywords Status Report](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/New-keywords-report)
 * [Infrastructure Meeting Notes](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-infrastructure-meeting-notes)
