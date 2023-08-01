@@ -82,9 +82,9 @@ When entering article metadata such as author names, author bios, etc., you shou
 Ask yourself the following questions before considering the encoding process complete:
 
 * Is your DHQ-TEI document both well formed and valid?
-** Is the entire document structure accurately represented in the nesting of `<div>` elements?
-** Are all headings encoded with `<head>`?
-** Have all italicized words been accurately captured with appropriate elements?
+    * Is the entire document structure accurately represented in the nesting of `<div>` elements?
+    * Are all headings encoded with `<head>`?
+    * Have all italicized words been accurately captured with appropriate elements?
 * Is the header metadata complete (i.e. author bio, abstract, volume, issue, both types of keywords...)
 * Did you apply DHQ Transformation Scenario to Preview article's HTML view?
 * Did you commit your changes from working copy to repository?
