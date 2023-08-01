@@ -38,7 +38,7 @@ Responsibility for proofreading the article is shared between the author and the
 
 ## Finishing Up
 Once the article has been fully encoded, there are a few final steps to move it into publication:
-1. Check your encoding against the [encoding checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Checklist) to make sure you've covered everything.
+1. Check your encoding against the [encoding checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Encoding-Checklist) to make sure you've covered everything.
 1. Use the DHQproof transformation scenario to convert the article to HTML on your local computer, and scan through it to make sure that it matches the original manuscript. Check that the heading structure is correct, that all figures and tables are present and look OK, that images are displaying properly, and that all bibliographic references have been encoded. Fix any problems you see. This is also another opportunity to notice and fix typographical errors.
 1. Add a link to the article in the internal preview area of the toc.xml file if one doesn't already exist.
 1. Request a server update, which will make the article visible in our internal preview space.
