@@ -4,6 +4,7 @@ Other useful materials:
 * [Anatomy of a DHQ Article](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Anatomy-of-a-DHQ-Article): gives an overview of the features we encode and what elements to use
 * [Encoding checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Encoding-Checklist): provides a checklist to help you know when you're done encoding
 
+This set of documentation is meant to function as the human-readable explanation of DHQ's markup language. To get a more comprehensive sense of how to encode the various elements outlined below, and to be able to see the way they are styled for publication, consult article 000000.xml in the article directory.
 
 ## DHQ-TEI Element Descriptions ##
 
