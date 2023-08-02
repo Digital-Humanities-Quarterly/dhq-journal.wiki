@@ -1,5 +1,6 @@
 [![](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/common/images/dhqlogo.png)](http://www.digitalhumanities.org/dhq/)
 
+[Wiki Home](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki)
 # Encoding Resources
 [Getting Started](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Getting-Started)
 
