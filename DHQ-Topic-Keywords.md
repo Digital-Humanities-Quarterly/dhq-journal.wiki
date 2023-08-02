@@ -1,92 +1,98 @@
-This is a list of keywords to assist DHQ peer reviewers and authors in identifying topic areas in DHQ articles, and identifying areas of reviewer expertise. It is not intended to be exhaustive, so reviewers and authors are welcome to include additional keywords (in their OJS reviewer profiles and in the keywords for their DHQ submissions). 
+# Key Concepts for Reviewers and Authors
+This is a list of keywords to assist DHQ peer reviewers and authors in identifying topic areas in DHQ articles, and identifying areas of reviewer expertise.
+> For reviewers and authors looking to include these keywords in your reviewer profile or submission to the journal, please indicate the topic keyword by the name given in the "Keyword" column of the table below, including the preceding "#" (e.g., #markup).
+> 
+This list is not intended to be exhaustive, so reviewers and authors are welcome to include additional keywords (in their OJS reviewer profiles and in the keywords for their DHQ submissions). *Additional* keywords in profiles and submissions should *not* be given a "#" prefix.
 
-| Keyword | Conceptual scope |
-| -------- | --------------- |
-| #access | access terms and systems, open access, copyright, fair use, intellectual property, licensing, peer review |
-| #annotation | annotation, annotation systems |
-| #anthropology | anthropology, ethnography |
-| #ar | augmented reality, virtual reality, immersive environments, 3D |
-| #archaeology | archaeology, ancient civilizations |
-| #archives | archives, archival systems, archival studies, digital archives |
-| #area_studies | geographical/cultural area studies: [fill in as needed] |
-| #citation | citation analysis, bibliometrics |
-| #classics | classics, digital classics |
-| #code_studies | code studies, software studies, critical code studies |
-| #collaboration | collaboration, collaborative scholarship |
-| #comics | comics, comic studies, graphic novels |
-| #communications | communication studies, marketing, public relations |
-| #content_analysis | content analysis, qualitative analysis, qualitative coding |
-| #corpora | corpora, corpus studies, corpus-based analysis, corpus linguistics |
-| #cs | computer science, computer programming |
-| #cultural_criticism | cultural criticism, cultural studies, transformDH |
-| #cultural_heritage | cultural heritage institutions, museums, galleries, archives, libraries |
-| #data_analytics | data analytics, text analysis, text mining, data mining |
-| #data_curation | data curation, sustainability, preservation, digital preservation |
-| #data_modeling | data modeling, knowledge representation, simulation |
-| #data_visualization | data visualization, visualization, information visualization |
-| #databases | databases, database design, database tools, database programming |
-| #dh | digital humanities as a field, history of digital humanities, humanities computing |
-| #digital | digitality, digital condition, status of digital information, the digital medium |
-| #digital_libraries | digital libraries, digital library systems |
-| #digital_literacy | digital literacy |
-| #digitization | digitization, data capture methods, data conversion, capta, data cleaning, OCR |
-| #editing | editing, scholarly editing, digital editing, documentary editing, textual scholarship, analytical bibliography, critical editing, philology |
-| #elit | electronic literature, interactive fiction, electronic poetry |
-| #ecocriticism | environmental perspectives, ecocriticism |
-| #ethics | ethics, ethical practice |
-| #games | game studies, video games |
-| #gender | gender, gender studies, gender and sexuality studies, women's studies, feminist studies, feminist approaches, trans studies |
-| #geospatial | geospatial analysis, GIS, mapping |
-| #glam | GLAMs, DH in library/gallery/museum spaces, librarians doing DH |
-| #globalDH | global digital humanities |
-| #graphic_design | typography, graphic design, visual aspects of user interface design |
-| #history | history, historical studies |
-| #hypertext | hypertext |
-| #images | image analysis, image processing |
-| #indigenous | indigenous peoples, indigenous materials, indigeneity |
-| #info_architecture | information architecture, system design |
-| #informatics | informatics, information science |
-| #information_retrieval | information retrieval, search, query languages, discovery systems |
-| #infrastructure | infrastructure, cyberinfrastructure, e-science, grid technologies, platforms, institutional support for digital projects and programs, centers/labs/DH spaces |
-| #interdisciplinarity | interdisciplinarity |
-| #language_studies | studies of specific languages, used with an IANA language code |
-| #linguistics | linguistics, lexicography, philology |
-| #literary_studies | literary studies, digital literary studies |
-| #machine_learning | machine learning, machine reading, text summarization |
-| #manuscripts | manuscripts, manuscript studies, manuscript transcription, manuscript collections |
-| #markup | markup technologies, markup languages, text encoding, XML |
-| #materialisms | hardware, physical exigencies, materialities |
-| #media_history | media history, history of the book, history of technology |
-| #media_studies | media studies, new media studies, multimedia |
-| #medieval | medieval studies, medieval texts |
-| #metadata | metadata, metadata standards |
-| #minimal_computing | minimal computing, DH and constraints |
-| #mobile | mobile applications and mobile design |
-| #moving_images | film studies, cinema studies, television, online video platforms, audiovisual media |
-| #music | music, digital music, musicology |
-| #network | network analysis, networks, network science |
-| #nlp | natural language processing, text generation, language parsing |
-| #oral_history | oral history |
-| #pedagogy | pedagogy, curriculum development, digital pedagogy, teaching |
-| #performance | performing arts, theatre, dance, spoken poetry, performance studies |
-| #philosophy | philosophy |
-| #project_management | project management, project design, project development, organizational systems |
-| #project_report | project reports, case studies |
-| #public_history | public history, public humanities |
-| #publishing | publishing, digital publishing, digital publishing systems |
-| #race | race, race studies, critical race studies, african-american studies, ethnic studies |
-| #reading | practices and technologies of reading and writing |
-| #religion | religious studies, biblical studies, theology |
-| #rhetoric | rhetoric, composition, writing studies, writing centers |
-| #semantic_web | semantic web technologies, RDF, linked open data, ontologies |
-| #social_justice | social justice, activism |
-| #social_media | social media |
-| #sound | sound studies, audio, audio analysis, sonification, soundscapes, radio, podcasts, audio recordings |
-| #standards | standards, information standards, interoperability |
-| #stylistics | stylistics, stylometry, authorship attribution |
-| #tools | tools, tool design, interface tools |
-| #transcription | transcription, community transcription, digital transcription, data creation, crowd-sourced data creation |
-| #translation | translations, translation studies, comparative translations |
-| #users | user studies, usability, user needs, user interface design |
-| #visual_art | art, art history, digital art |
-| #web | web technologies, web 2.0, web applications |
+# Topic Keywords
+
+| Keyword<br>(`@xml:id`) | Preferred Term<br>(`@prefLabel`) | Additional Terms within Scope<br>(additional `<term>`) | Description<br>(`@description`) | Scope Notes<br>(`@scopeNote`) |
+| :---: | :---: | :---: | --- | --- |
+| #access | **Access Terms And Systems** | open access, copyright, fair use, intellectual property, licensing, peer review, accessibility | Articles concerned with access-related publication practices and attempts to reduce payment-based barriers to literature. | Includes both issues of licensing and equity. |
+| #annotation | **Annotation Systems** | annotation | Articles concerned with issues of manual and machine-assisted annotation as well as their related systems and interfaces. | Also covers analysis of texts via annotation. |
+| #anthropology | **Anthropology** | ethnography | Articles concerned with the study of human behaviors, cultures, and the observation of these behaviors and cultures. | Also includes reports on the pedagogical intersections of digital humanities and these academic subjects in the classroom setting. |
+| #ar | **Augmented And Virtual Reality** | augmented reality, virtual reality, immersive environments, 3D | Articles concerned with augmented forms of reality, which may include immersive technologies, virtual reality, and digital reconstructions. |  |
+| #archaeology | **Archaeology** | ancient civilizations | Articles concerned with archaeological findings, the practice of the discipline, or the history of ancient civilizations and cultural practices. |  |
+| #archives | **Archives** | archival systems, archival studies, digital archives | Articles concerned with physical and digital archives and their maintenance. | This also contains discussions on the study of archives and archival management systems. |
+| #area_studies | **Area Studies** | geographical/cultural area studies: \[fill in as needed\] | Articles concerned with any sort of particular geographic or cultural focus. |  |
+| #citation | **Citation Analysis** | bibliometrics | Articles concerned with citation practices and new or traditional forms of their analysis. |  |
+| #classics | **Classics** | digital classics | Articles concerned with classics as a discipline, as well as its study in digital form. |  |
+| #code_studies | **Code Studies** | software studies, critical code studies | Articles concerned with the cultural and interpretive significance of code. |  |
+| #collaboration | **Collaboration** | collaborative scholarship | Articles concerned with collaborative academic scholarship and publications. | For crowd-sourced efforts see **#translation** instead. |
+| #comics | **Comics** | comic studies, graphic novels | Articles covering the creation and criticism of comics and graphic-intensive print publications like graphic novels. Also, comics and graphic novels in digital form. |  |
+| #communications | **Communication Studies** | marketing, public relations | Articles covering methods of communication such as speeches, public relations, and marketing intiatives, but also the theoretical and statistical study of communication at the macro level. | For finer detail analysis of specific texts and publications, see **#content_analysis**. |
+| #content_analysis | **Qualitative Analysis** | content analysis, qualitative coding | Articles concerned with qualitative analysis of the content of documents (texts, audio, images, or video). |  |
+| #corpora | **Corpus-Based Analysis** | corpora, corpus studies, corpus linguistics | Articles covering the creation and study of corpora, sometimes via linguistic analyses. |  |
+| #cs | **Computer Science** | computer programming | Articles directly concerned with issues of computer science or computer programming, as well as their implementation and practice by digital humanists. |  |
+| #cultural_criticism | **Cultural Criticism** | cultural studies, transformDH | Articles covering the discipline of cultural studies, the act of cultural criticism, and issues of representation and marginalization in the digital humanities. | This also includes articles related to the decentralized network of scholars known as "#TransformDH". |
+| #cultural_heritage | **Cultural Heritage Institutions** | museums, galleries, archives, libraries | Articles either concerned with the discovery and preservation of cultural, ethnic, or academic heritage, and the institutions in which preservation often occurs (museums, galleries, archives, libraries, etc.) | See **#glam** for articles which address the digital humanities in these spaces. |
+| #data_analytics | **Data Analytics** | text analysis, text mining, data mining | Articles concerned with the analysis of raw data (whether textual or another form). | Also includes all forms of data mining. |
+| #data_curation | **Data Curation** | sustainability, preservation, digital preservation | Articles about the curation and preservation of data. | This includes issues of sustainable practices as well as physical and digital concerns about preservation strategies. |
+| #data_modeling | **Data Modeling** | knowledge representation, simulation | Articles concerned with the modeling of data (including text as data). | This includes articles interested in the creation, design, and philosophical implications of modeling, simulations, and knowledge representation generally. |
+| #data_visualization | **Data Visualization** | visualization, information visualization | Articles covering the visual representation of data, techniques of data visualization, and effects of visualizations in comparison with other forms of knowledge representation. |  |
+| #databases | **Databases** | database design, database tools, database programming | Articles conerned with databases, their design, use, effects, and preservation. | See **#infrastructure** for more on data maintenance. |
+| #dh | **Digital Humanities** | history of digital humanities, humanities computing, humanities informatics | Articles concerned with issues of digital humanities as a field or collection of practices: specifically, the landscape, history, and future of digital humanities. |  |
+| #digital | **Digitality** | digital condition, status of digital information, the digital medium | Articles concerned with issues of digitality and the unique nature of the digital medium, for both born-digital and digitized materials. |  |
+| #digital_libraries | **Digital Libraries** | digital library systems | Articles covering digital libraries: digital or digitized library collections, and libraries of materials available digitally. |  |
+| #digital_literacy | **Digital Literacy** |  | Articles concerned with issues of information literacy, digital literacy, skills, and competencies. |  |
+| #digitization | **Digitization** | data capture methods, data conversion, capta, data cleaning, OCR | Articles about digitization and its relevant data. | Includes the conversion of non-digital materials to a digital format, or from one digital format to another. Also covers the tools and methods of digitization as well as related practices such as data cleaning, and critical perspectives on the effects of digitization. |
+| #editing | **Editing** | scholarly editing, digital editing, documentary editing, textual scholarship, analytical bibliography, critical editing, philology | Articles covering theories, practices, and technologies of editing, especially as a scholarly practice. |  |
+| #elit | **Electronic Literature** | interactive fiction, electronic poetry | Articles concerned with issues of electronic literature, interactive fiction, chatbots, and related genres of creative digitally or algorithmically generated texts. | Connected to **#hypertext** via hypertext fiction. |
+| #ecocriticism | **Ecocriticism** | environmental perspectives | Articles concerned with issues of the environment, ecocriticism, and digital humanities through an environmental lens. | This includes ecologically-focused projects which use digital humanities methods, environmental perspectives on digital humanities, and the environmental impact of digital materials. |
+| #ethics | **Ethics** | ethical practice | Articles about ethics and best practices in the digital humanities, as well as in computing more generally. |  |
+| #games | **Game Studies** | video games | Articles about games, game studies, and ludology. | Includes video games, text adventures, and the study of organized play more generally. |
+| #gender | **Gender And Sexuality Studies** | gender, gender studies, women's studies, feminist studies | Articles concerned with issues of gender, sexuality, and related fields of study including gender and sexuality studies, trans studies, queer theory, and feminist approaches. |  |
+| #geospatial | **Geospatial Analysis** | GIS, mapping | Articles covering mapping, digital humanities oriented towards physical and geographical space, geography as a field, and geospatial analysis methods and tools. |  |
+| #glam | **Glams** | DH in library/gallery/museum spaces, librarians doing DH | Articles concerned with issues of digital humanities in GLAMs (Galleries, Libraries, Archives, and Museums) and digital humanities done by cultural workers in GLAMs within and outside the academy. |  |
+| #globalDH | **Global Digital Humanities** |  | Articles concerned with issues of global DH or digital humanities as an international community. Also, DH done via international collaborations with specific attention to an international audience, as well as issues of Eurocentrism in digital humanities. |  |
+| #graphic_design | **Graphic Design** | typography, visual aspects of interface design, graphicality | Articles concerned with issues of the visual aspects of interface design and digital materials, or graphic design more broadly. | Includes typography and font studies. |
+| #history | **History** | historical studies | Articles concerning historical events or scholarly production methods, and historical materials. |  |
+| #hypertext | **Hypertext** |  | Articles about hypertext and hypertext technologies. | Sometimes connected to **#elit** via hypertext fiction. |
+| #images | **Image Analysis** | image processing | Articles concerned with issues of image studies and the processing or analysis of images as separate from the study of visual art. | Often includes studies of photographic corpora. |
+| #indigenous | **Indigeneity** | indigenous peoples, indigenous materials | Articles comprising indigenous and Native American studies, indigeneous communities and cultural materials, and indigeneity broadly speaking. |  |
+| #info_architecture | **Information Architecture** | system design | Articles concerned with information architecture and system design. | Specifically, the organization and design of information systems as separate from infrastructure. |
+| #informatics | **Information Science** | informatics | Articles concerned with issues of informatics and information science. | In this context, informatics may refer to the study of computational systems(related to computer science), or to the study of information preservation, collection or analysis (connected to information science, and sometimes connected to library science). |
+| #information_retrieval | **Information Retrieval** | search, query languages, discovery systems | Articles concerned with issues of information retrieval and discovery. | This includes search engines, query languages, and browsing. |
+| #infrastructure | **Infrastructure** | cyberinfrastructure, e-science, grid technologies, platforms, institutional support for digital projects and programs, centers/labs/DH spaces | Articles about infrastructure for digital materials and the digital humanities. | This can refer to physical infrastructure (e.g. servers and physical collections of digital materials), cyberinfrastructure, and organizational infrastructure that sustains DH initiatives. |
+| #interdisciplinarity | **Interdisciplinarity** |  | Articles concerned with issues of interdisciplinary practice, the adaptation of practices from one discipline to another, disciplinarity in the academy, and interdisciplinary teams. |  |
+| #language_studies | **Studies Of Specific Languages** | lexicography | Articles concerned with the study of specific languages (e.g. Nauhatl, Latin, etc., used with an IANA language code) or texts in those languages. |  |
+| #linguistics | **Linguistics** | lexicography, philology | Articles concerned with issues of linguistics as a field and liguistic techniques in the digital humanities. |  |
+| #literary_studies | **Literary Studies** | digital literary studies | Articles covering the study of literature and poetry; digital approaches to literature and literary texts. |  |
+| #machine_learning | **Machine Learning** | machine reading, text summarization, topic modeling | Articles concerned with machine learning and artificial intelligence as well as their uses in the digital humanities. |  |
+| #manuscripts | **Manuscripts** | manuscript studies, manuscript transcription, manuscript collections | Articles covering manuscripts and the study of manuscripts. | This comprises transcription and preservation of manuscripts, digital collections of manuscripts, and digital tools for manuscript studies. |
+| #markup | **Markup Languages** | markup technologies, text encoding, XML | Articles concerned with issues of text encoding and markup languages. | This includes XML, TEI, text editors, and studies of markup broadly speaking. |
+| #materialisms | **Materialisms** | materialities, hardware, physical exigencies | Articles concerned with issues of materialisms or the material turn in the humanities. | Also covers the physical components of digital production (including hardware and physical demands on equipments and humans), and materialities in the digital humanities. |
+| #media_history | **Media History** | history of the book, history of computing, history of information systems, history of technology | Articles covering the history of media, information systems, print technology, and computation. |  |
+| #media_studies | **Media Studies** | new media studies, multimedia | Articles concerned with issues of media, multimedia, and (new) media studies. |  |
+| #medieval | **Medieval Studies** | medieval texts | Articles concerned with the Middle Ages, medieval materials (especially medieval texts), and medieval studies. |  |
+| #metadata | **Metadata** | metadata standards | Articles about metadata and the study of metadata, metadata creation, as well as metadata standards.  |  |
+| #minimal_computing | **Minimal Computing** | DH and constraints | Articles concerned with issues of minimal computing as a field. | Includes constraints in digital production and the digital humanities, as well as the use of minimal computing principles in digital projects. |
+| #mobile | **Mobile Applications** | mobile design | Articles concerned with issues of mobile technology. | These may include: mobile applications, mobile design, adapting existing digital resources for mobile use, the unique nature of the mobile digital medium, or the use of mobile technologies. |
+| #moving_images | **Audiovisual Media** | film studies, cinema studies, television, online video platforms | Articles concerned with moving images, including film, cinema, and other forms of audiovisual media. | Also covers film and cinema studies as well as video technologies and their respective platforms. |
+| #music | **Music** | digital music, musicology | Articles covering music, music history, and musicology as separate from sound and sound studies. |  |
+| #network | **Networks** | network analysis, network science | Articles concerned with issues of networks and network science. | This includes social networks and peer networks as well as physical or data networks. See **#social_media** for that particular subset of networked interactions. |
+| #nlp | **Natural Language Processing** | text generation, language parsing, topic modeling | Articles concerned with issues of NLP (natural language processing), sentiment analysis, language parsing, and other generative or interpretive interactions of computers with natural language. |  |
+| #oral_history | **Oral History** |  | Articles covering the creation and study of oral histories, as well as methods for their preservation. | Many articles under this term are published in an interview format. |
+| #pedagogy | **Pedagogy** | curriculum development, digital pedagogy, teaching | Articles concerned with issues of teaching, pedagogy, and the digital in the classroom. |  |
+| #performance | **Performing Arts** | performance studies, theatre, dance, spoken poetry | Articles concerned with issues of performance, the performing arts, and performance studies. | Includes performing art as a genre of fine art, dance, theatre, and spoken poetry. |
+| #philosophy | **Philosophy** | project design | Articles concerned with issues of philosophy and its application in the digital humanities, the appliation of digital humanities methods to philosophical study, and philosphies of digital humanities. |  |
+| #project_management | **Project Management** | project design, project development, organizational systems | Articles concerned with issues of project mangement, project design, and workflows. |  |
+| #project_report | **Project Reports** | case studies | Articles comprising case studies, project reports, conference reports/reviews, and accounts of classes taught. | Projects might include: events, websites, and other self-contained digital humanities efforts/outputs. |
+| #public_history | **Public Humanities** | public history | Articles concerned with issues of public history and public humanities (historical or humanistic work that faces or takes place outside the academic realm). | Includes articles which do public history and humanities as well as articles about these fields. |
+| #publishing | **Publishing** | digital publishing, digital publishing systems | Articles covering issues of publishing, especially in relation to the digital medium. | Closely connected to **#editing**. |
+| #race | **Race Studies** | race, critical race studies, african-american studies, ethnic studies | Articles concerned with issues of race and race studies. | This includes critical race studies, ethnic studies, and Africana studies. |
+| #reading | **Reading Methods** | practices and technologies of reading and writing, close reading, distant reading | Articles concerned with issues of reading. | This comprises technologies and methods of reading, how the digital medium affects reading practices, and close/distant reading, as well application of the theoretical frameworks of reading to non-text media. |
+| #religion | **Religious Studies** | biblical studies, theology | Articles concerned with issues of religion, theology, and religious studies. |  |
+| #rhetoric | **Writing Studies** | rhetoric, composition, writing centers | Articles concerned with issues of rhetorics, digital rhetorics, and rhetoric and composition as a field. |  |
+| #semantic_web | **Semantic Web Technologies** | RDF, linked open data, ontologies | Articles concerned with the semantic web, its associated practices, technologies, and standards. | Includes articles about or implementing RDF (Resource Description Framework) and LOD (Linked Open Data). Sometimes called Web 3.0; not to be confused with Web3 or blockchain technology. |
+| #social_justice | **Social Justice** | activism | Articles concerned with issues of social justice and the study of social justice. | This includes articles about social justice within and beyond digital humanities, as well as articles about implementing social justice practices in digital humanities projects. |
+| #social_media | **Social Media** | audio | Articles concerned with social media. |  |
+| #sound | **Sound Studies** | audio, audio analysis, sonification, soundscapes, radio, podcasts, audio recordings | Articles covering sound and sound studies. | This comprises all non-musical audio material (e.g. podcasts, radio, analysis of sound, and recordings of ambient soundscapes). |
+| #standards | **Information Standards** | standards, interoperability | Articles concerned with the use and setting of shared standards across digital humanities projects and organizations. |  |
+| #stylistics | **Stylometry** | stylistics, authorship attribution | Articles concerned with tools and methods for stylistic analysis. |  |
+| #tools | **Tools** | tool design, interface tools | Articles about digital tools of all kinds (from platforms to apps to workflows). | This category also includes explicit critical frameworks, the presentation of new tools, tool reviews, and reports on tool adoption. Often closely linked with **#project_report**. |
+| #transcription | **Transcription** | community transcription, digital transcription, data creation, crowd-sourced data creation | Articles concerned with transcription tools, methods, and workflows. | This covers automated transcription, collaborative transcription and crowdsourced transcription. |
+| #translation | **Translations** | translation studies, comparative translations | Articles covering the translation of texts (especially via translation tools) and reports on translation projects. | This category does not cover coding languages. |
+| #users | **Usability** | user studies, user needs, user interface design | Articles concerned with users and user interfaces. | This encompasses the experiences and needs of users as they interact with digital artifacts and tools of all kinds; it also covers discussions of user interfaces. |
+| #visual_art | **Art** | art history, digital art | Articles concerned with visual art, e.g. sculpture, painting, and printmaking, the study of visual art, and digital tools dedicated to the study of art. |  |
+| #web | **Web Technologies** | web 2.0, web applications | Articles concerned with issues and technologies of the worldwide web and websites. |  |
