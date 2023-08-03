@@ -457,8 +457,9 @@ To enable a cell to span across multiple columns, use the `@cols` attribute and 
 Rows and cells identified as &quot;label&quot; will be formatted in bold type.
 
 The `<p>` element is not permitted inside table cells; however, to force a line break (e.g. to have multiple sub-items within a cell) you can force a line break with the `<lb/>` element: `<cell>
-Humanities<lb/>Social Sciences<lb/>Natural Sciences</cell>` will generate a cell in a table which looks like this:
+Humanities<lb/>Social Sciences<lb/>Natural Sciences</cell>` will generate a cell in a table which looks like this (with extra headers and data alongside):
 
+|Column Head 1|Column Head 2|Column Head 3|
 |---|---|---|
 |...other data...|Humanities</br>Social Sciences</br>Natural Sciences|...other data...
 
