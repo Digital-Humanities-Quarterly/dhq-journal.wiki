@@ -461,7 +461,7 @@ Humanities<lb/>Social Sciences<lb/>Natural Sciences</cell>` will generate a cell
 
 |Column Head 1|Column Head 2|Column Head 3|
 |---|---|---|
-|...other data...|Humanities</br>Social Sciences</br>Natural Sciences|...other data...
+|...other data...|Humanities<br>Social Sciences<br>Natural Sciences|...other data...
 
 ## Specialized encoding situations ##
 
