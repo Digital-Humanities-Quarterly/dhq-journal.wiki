@@ -1,3 +1,14 @@
+# Meeting notes 2023-08-07
+## Attendees
+- Syd Bauman
+- Hoyeol Kim
+- Julia Flanders
+- John Walsh
+
+# Updates
+- Lunr requires indexed documents to be JSON objects. Seems good for metadata, not so good for long-form documents, like articles.
+
+
 # Meeting notes 2023-07-17
 
 - J and H met with Ben Lee and Benjamin Gray. 
