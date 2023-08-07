@@ -12,6 +12,8 @@
 - Discussed problem with paths to assets and possible solutions. Preferred solution is to have relatives paths so site works on local machine or server.
 - John and Syd will look more closely at Victoria's search engine and report at next meeting.
 - Discussion (mainly Hoyeol and Julia) on automatic keyword extraction.
+  - Hoyeol will invite Julia and John to next meeting about automated keyword extraction.
+
 
 
 # Meeting notes 2023-07-17
