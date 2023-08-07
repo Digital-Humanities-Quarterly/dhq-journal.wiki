@@ -14,7 +14,7 @@
 - Discussion (mainly Hoyeol and Julia) on automatic keyword extraction.
   - Hoyeol will invite Julia and John to next meeting about automated keyword extraction.
 
-## Action
+## Action items
 - new ant task `zipGenerateSite` that creates and zips static site. Existing `generateSite` task will create static site but _not_ zip it.
 - John and Syd explore Victoria indexing at their 8/14 meeting
 - Hoyeol invite John and Julia to next keyword meeting
