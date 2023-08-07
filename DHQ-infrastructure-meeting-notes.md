@@ -8,6 +8,8 @@
 
 # Updates
 - Lunr requires indexed documents to be JSON objects. Seems good for metadata, not so good for long-form documents, like articles.
+- Ran through ant build.xml file and tested some targets. Worked well on John's machine.
+- Discussed problem with paths to assets and possible solutions. Preferred solution is to have relatives paths so site works on local machine or server.
 
 
 # Meeting notes 2023-07-17
