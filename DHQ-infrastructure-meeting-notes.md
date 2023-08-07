@@ -6,13 +6,20 @@
 - Julia Flanders
 - John Walsh
 
-# Updates
+## Updates
 - Lunr requires indexed documents to be JSON objects. Seems good for metadata, not so good for long-form documents, like articles.
 - Ran through ant build.xml file and tested some targets. Worked well on John's machine.
 - Discussed problem with paths to assets and possible solutions. Preferred solution is to have relatives paths so site works on local machine or server.
 - John and Syd will look more closely at Victoria's search engine and report at next meeting.
 - Discussion (mainly Hoyeol and Julia) on automatic keyword extraction.
   - Hoyeol will invite Julia and John to next meeting about automated keyword extraction.
+
+## Action
+- new ant task `zipGenerateSite` that creates and zips static site. Existing `generateSite` task will create static site but _not_ zip it.
+- John and Syd explore Victoria indexing at their 8/14 meeting
+- Hoyeol invite John and Julia to next keyword meeting
+- Add ant task `help.
+- move to relative paths in static site.
 
 
 
