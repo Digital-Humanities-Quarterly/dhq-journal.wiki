@@ -1,6 +1,7 @@
 # Meeting notes 2023-08-07
 ## Attendees
 - Syd Bauman
+- Ash Clark
 - Hoyeol Kim
 - Julia Flanders
 - John Walsh
