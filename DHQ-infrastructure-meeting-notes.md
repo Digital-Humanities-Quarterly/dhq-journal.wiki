@@ -11,6 +11,7 @@
 - Ran through ant build.xml file and tested some targets. Worked well on John's machine.
 - Discussed problem with paths to assets and possible solutions. Preferred solution is to have relatives paths so site works on local machine or server.
 - John and Syd will look more closely at Victoria's search engine and report at next meeting.
+- Discussion (mainly Hoyeol and Julia) on automatic keyword extraction.
 
 
 # Meeting notes 2023-07-17
