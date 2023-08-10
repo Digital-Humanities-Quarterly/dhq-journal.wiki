@@ -33,9 +33,9 @@ In addition to removing the above artifacts, the following features should be en
 When entering article metadata such as author names, author bios, etc., you should also encode the appropriate keywords for the article. Author-defined keywords are found in OJS under **Publication** → **Metadata**. Suggestions for DHQ-controlled keywords from the author(s) may also be found there, preceded by a \#.
 
 * Author-defined keywords are entered verbatim as child elements of `<keywords scheme="#authorial_keywords">`
-** Each keyword is entered invididually as an `<item>` of a `<list>`
+    * Each keyword is entered invididually as an `<item>` of a `<list>`
 * DHQ-controlled keywords are entered using the pre-set vocabulary as child elements of `<keywords scheme="#dhq_keywords">`
-** Each keyword is entered invididually as a `<term>` element where `@corresp` is equal to the `@xml:id` of the related keyword `<category>` in [taxonomy.xml](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/common/xml/taxonomy.xml)
+    * Each keyword is entered invididually as a `<term>` element where `@corresp` is equal to the `@xml:id` of the related keyword `<category>` in [taxonomy.xml](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/common/xml/taxonomy.xml)
 * Here is an example of encoding both types of keywords:
 ```<profileDesc>
 			<langUsage>
