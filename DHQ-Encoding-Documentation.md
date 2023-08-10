@@ -6,6 +6,45 @@ Other useful materials:
 
 This set of documentation is meant to function as the human-readable explanation of DHQ's markup language. To get a more comprehensive sense of how to encode the various elements outlined below, and to be able to see the way they are styled for publication, consult article 000000.xml in the article directory.
 
+## Encoding Article Keywords
+When entering article metadata such as author names, author bios, etc., you should also encode the appropriate keywords for the article. Author-defined keywords are found in OJS under **Publication** → **Metadata**. Suggestions for DHQ-controlled keywords from the author(s) may also be found there, preceded by a \#.
+
+* Author-defined keywords are entered verbatim as child elements of `<keywords scheme="#authorial_keywords">`
+    * Each keyword is entered invididually as an `<item>` of a `<list>`
+* DHQ-controlled keywords are entered using the pre-set vocabulary as child elements of `<keywords scheme="#dhq_keywords">`
+    * Each keyword is entered invididually as a `<term>` element where `@corresp` is equal to the `@xml:id` of the related keyword `<category>` in [taxonomy.xml](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/common/xml/taxonomy.xml)
+* Here is an example of encoding both types of keywords:
+```<profileDesc>
+			<langUsage>
+				<language ident="en" extent="original"/>
+				<!--add <language> with appropriate @ident for any additional languages-->
+			</langUsage>
+			<textClass>
+				<keywords scheme="#dhq_keywords">
+					<!--Authors may suggest one or more keywords from the DHQ keyword list,
+					visible at http://www.digitalhumanities.org/dhq/taxonomy.xml;
+					these may be supplemented or modified by DHQ editors-->
+					<term corresp="#data_analytics"/>
+					<term corresp="#data_visualization"/>
+					<term corresp="#corpora"/>
+					<term corresp="#nlp"/>
+					<term corresp="#project_management"/>
+					<term corresp="#project_report"/>
+					<term corresp="#tools"/>
+				</keywords>
+				<keywords scheme="#authorial_keywords">
+					<!--Authors may include one or more keywords of their choice-->
+					<list type="simple">
+						<item>text mining</item>
+						<item>digital archives</item>
+						<item>topic modeling</item>
+						<item>word embeddings</item>
+						<item>corpus exploration</item>
+						<item>visualizations</item>
+					</list>
+				</keywords>
+```
+
 ## DHQ-TEI Element Descriptions ##
 
 DHQauthor markup is fairly intuitive, particularly if you are already familiar with the TEI Guidelines. A simple DHQ document consists of a `<teiHeader>` containing document metadata, followed by a `<text>` that contains the content of the article. The text can be subdivided into sections represented as `<div>` elements, and each of these is composed of components such as paragraphs, lists, figures, and the like. Within paragraph-level components, there are smaller elements available to encode names, emphasis, quotations, bibliographic references, foreign-language words, terminology, and other aspects of the verbal texture. At the end of the article there are sections for encoding works cited. As a shortcut, we provide a [http://www.digitalhumanities.org/dhq/submissions/dhq_author_template.xml template] with all required metadata elements and guidance on encoding.
