@@ -1,11 +1,3 @@
-# Key Concepts for Reviewers and Authors
-This is a list of keywords to assist DHQ peer reviewers and authors in identifying topic areas in DHQ articles, and identifying areas of reviewer expertise.
-> For reviewers and authors looking to include these keywords in your reviewer profile or submission to the journal, please indicate the topic keyword by the name given in the "Keyword" column of the table below, including the preceding "#" (e.g., #markup).
-> 
-This list is not intended to be exhaustive, so reviewers and authors are welcome to include additional keywords (in their OJS reviewer profiles and in the keywords for their DHQ submissions). *Additional* keywords in profiles and submissions should *not* be given a "#" prefix.
-
-# Topic Keywords
-
 | Keyword<br>(`<term type="prefLabel"`) | ID<br>(`@xml:id` Value of `<category>`) | Terms within Scope<br>(`@xml:id` Values and Additional `<term>` Elements) | Description<br>(`<term type="description"`) | Scope Notes<br>(`<term type="scopeNote"`) |
 | :---: | :---: | --- | --- | --- |
 | **Access Terms & Systems** | #access | access, open access, copyright, fair use, intellectual property, licensing, peer review, accessibility | Articles concerned with access-related publication practices and attempts to reduce payment-based barriers to literature. | Includes both issues of licensing and equity. |
