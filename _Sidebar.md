@@ -10,7 +10,7 @@
 [Encoding Documentation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation)
 
 # Public Resources
-[Topic Keywords Lists & Descriptions](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords)
+[Topic Keywords and Descriptions](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords)
 
 # Development and Data Management
 [Infrastructure Meeting Notes](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-infrastructure-meeting-notes)
