@@ -30,43 +30,7 @@ In addition to removing the above artifacts, the following features should be en
 * Any lists should be encoded with `<list>` and `<item>`. By default, lists are considered to be unordered, but the `@type` attribute can be used to indicate that a list is ordered (i.e. `type="numbered"`).
 
 # Encoding Article Keywords
-When entering article metadata such as author names, author bios, etc., you should also encode the appropriate keywords for the article. Author-defined keywords are found in OJS under **Publication** → **Metadata**. Suggestions for DHQ-controlled keywords from the author(s) may also be found there, preceded by a \#.
-
-* Author-defined keywords are entered verbatim as child elements of `<keywords scheme="#authorial_keywords">`
-    * Each keyword is entered invididually as an `<item>` of a `<list>`
-* DHQ-controlled keywords are entered using the pre-set vocabulary as child elements of `<keywords scheme="#dhq_keywords">`
-    * Each keyword is entered invididually as a `<term>` element where `@corresp` is equal to the `@xml:id` of the related keyword `<category>` in [taxonomy.xml](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/common/xml/taxonomy.xml)
-* Here is an example of encoding both types of keywords:
-```<profileDesc>
-			<langUsage>
-				<language ident="en" extent="original"/>
-				<!--add <language> with appropriate @ident for any additional languages-->
-			</langUsage>
-			<textClass>
-				<keywords scheme="#dhq_keywords">
-					<!--Authors may suggest one or more keywords from the DHQ keyword list,
-					visible at http://www.digitalhumanities.org/dhq/taxonomy.xml;
-					these may be supplemented or modified by DHQ editors-->
-					<term corresp="#data_analytics"/>
-					<term corresp="#data_visualization"/>
-					<term corresp="#corpora"/>
-					<term corresp="#nlp"/>
-					<term corresp="#project_management"/>
-					<term corresp="#project_report"/>
-					<term corresp="#tools"/>
-				</keywords>
-				<keywords scheme="#authorial_keywords">
-					<!--Authors may include one or more keywords of their choice-->
-					<list type="simple">
-						<item>text mining</item>
-						<item>digital archives</item>
-						<item>topic modeling</item>
-						<item>word embeddings</item>
-						<item>corpus exploration</item>
-						<item>visualizations</item>
-					</list>
-				</keywords>
-```
+Please do not forget to encode DHQ Topic Keywords or author-defined keywords. If you do not know how to encode keywords, see the [encoding documentation guidance](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#encoding-article-keywords).
 # Helpful Default Oxygen Commands
 
 |Command|Mac|PC|
