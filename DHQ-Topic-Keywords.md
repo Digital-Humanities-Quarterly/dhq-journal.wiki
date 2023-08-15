@@ -2,7 +2,7 @@
 The table of keywords below is meant to assist peer-reviewers, authors, and managing editors in understanding the DHQ Topic Keywords system. For information on how to add these keywords to an OJS reviewer profile, a journal submission, or an encoded article, please see the forthcoming [Assignment Guidelines page]().
 
 | Keyword | ID | Terms within Scope | Description | Scope Notes |
-|  :---:  | :---: | --- | --- | --- |
+|  :---:  | :---: | :---: | --- | --- |
 | <a name="access">**Access Terms & Systems**</a> | #access | access, open access, copyright, fair use, intellectual property, licensing, peer review, accessibility | Articles concerned with access-related publication practices and attempts to reduce payment-based barriers to literature. | Includes both issues of licensing and equity. |
 | <a name="annotation">**Annotation Systems**</a> | #annotation | annotation | Articles concerned with issues of manual and machine-assisted annotation as well as their related systems and interfaces. | Also covers analysis of texts via annotation. |
 | <a name="anthropology">**Anthropology**</a> | #anthropology | anthropology, ethnography | Articles concerned with the study of human behaviors, cultures, and the observation of these behaviors and cultures. | Also includes reports on the pedagogical intersections of digital humanities and these academic subjects in the classroom setting. |
