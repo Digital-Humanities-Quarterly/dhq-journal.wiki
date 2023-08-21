@@ -362,9 +362,9 @@ The `<ptr>` element is used in three cases:
 
 For display purposes, the information encoded with `<ptr>` will be presented either as a URL (in the case of external targets) or as the formatted label of a bibliographic reference (in the case of internal pointers to the bibliography). If there is a value for `@loc,` the display will include that information as well; for instance:
 
-`<ptr target=&quot;#jones1999&quot; loc=&quot;4&quot;/` would display as [Jones 1999, 4].
+`<ptr target="#jones1999" loc="4"/>` would display as [Jones 1999, 4].
 
-`<ptr target=&quot;http://www.digitalhumanities.org&quot;/>`will be presented as *\<http://www.digitalhumanities.org>*.
+`<ptr target="http://www.digitalhumanities.org"/>`will be presented as *\<http://www.digitalhumanities.org>*.
 
 For values of `@loc` that are not simple page numbers, a prefix should be included that indicates what kind of reference number is being used (e.g., ¶1 or §7.3 or Folder 9A. DHQ uses the pilcrow and section symbol rather than writing the words out. The value of `@loc` will be displayed exactly as encoded.
 
