@@ -10,7 +10,7 @@
 [Encoding Documentation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation)
 
 # Keywords Resources
-Topic Keywords Use and Structure (page coming soon!)
+[Topic Keywords Use and Structure](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords-Guide)
 
 [Topic Keywords and Descriptions](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords)
 
