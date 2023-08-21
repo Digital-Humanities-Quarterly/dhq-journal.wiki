@@ -1,5 +1,5 @@
 # Topic Keywords
-The table of keywords below is meant to assist peer-reviewers, authors, and managing editors in understanding the DHQ Topic Keywords system. For information on how to add these keywords to an OJS reviewer profile, a journal submission, or an encoded article, please see the forthcoming Assignment Guidelines page (coming soon!).
+The table of keywords below is meant to assist peer-reviewers, authors, and managing editors in understanding the DHQ Topic Keywords system. For information on how to add these keywords to an OJS reviewer profile, a journal submission, or an encoded article, please [see the Keywords Use and Structure page](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords-Guide).
 
 | Keyword | ID | Terms within Scope | Description | Scope Notes |
 |  :---:  | :---: | :---: | --- | --- |
