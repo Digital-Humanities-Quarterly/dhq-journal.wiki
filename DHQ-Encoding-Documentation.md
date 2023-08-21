@@ -330,20 +330,23 @@ out by new technology</quote>
 
 The `<bibl>` element is used to encode individual items in the bibliography for the article. In the future, most bibliographic items will be stored in a comprehensive bibliographic database and their data will be extracted and imported automatically into DHQ articles. However, all items will be represented by a &quot;stub&quot; `<bibl>` element, typically carrying an attribute that will point to the full bibliographic record in the database. Some items may be unsuitable for inclusion in Biblio, either because they are too odd or because they are too article-specific (e.g. &quot;Personal interview with the author, June 2008&quot;). These should receive a full bibliographic entry in the article itself.
 
-The `<bibl>` element carries three attributes:
+The `<bibl>` element carries up to four attributes:
 
-* `@xml:id,` which provides a unique identifier so that references in the text can point to their bibliographic item
-* `@label,` which provides a string that can be automatically printed in the text as a reference (e.g. &quot;Liu 2008&quot;)
-* `@key,` whose value is used as a lookup/link to the Biblio database.
+* `@xml:id` which provides a unique identifier so that references in the text can point to their bibliographic item
+* `@label` which provides a string that can be automatically printed in the text as a reference (e.g. &quot;Liu 2008&quot;)
+* `@sortKey` which allows for forcing correct alphabetization with diacritics
+* `@key` whose value is used as a lookup/link to the Biblio database
 
-The value of `@xml:id` should take the form lastnameYYYY, where YYYY is the four-digit year of publication. If there is more than one item by the same author in the same year, then letters may be used for disambiguation: smith2008a, smith2008b, etc. ID values should always be all lower case and should not contain diacritics or punctuation. For multi-author items, use the last name of the first author only followed by "_etal" no matter the number of additional authors.
+The value of `@xml:id` should take the form &quot;lastnameYYYY&quot;, where YYYY is the four-digit year of publication. If there is more than one item by the same author in the same year, then letters may be used for disambiguation: smith2008a, smith2008b, etc. ID values should always be all lower case and should not contain diacritics or punctuation. For multi-author items, use the last name of the first author only followed by &quot;_etal&quot; no matter the number of additional authors. If there is no date associated with the reference, then the `@xml:id` may be just the last name or other identifying information.
 
-The value of the `@label` attribute should be the label that will be displayed in the text when the item is cited, e.g. Smith 2008. The label should be the last name(s) of the authors plus the four-digit year of publication, separated by a space, without a comma. For multi-author items, use the Harvard Reference Style convention of abbreviating with "et al" for items with four or more authors. Some useful examples:
+The value of the `@label` attribute should be the label that will be displayed in the text when the item is cited, e.g. Smith 2008. The label should be the last name(s) of the authors plus the four-digit year of publication, separated by a space, without a comma. If there is no date associated with the reference, use &quot;n.d.&quot; in place of the date. For multi-author items, use the Harvard Reference Style convention of abbreviating with "et al" for items with four or more authors. Some useful examples:
 
 * Smith 2008
 * Smith and Jones 2008
 * Smith et al. 2008
 * Sinclair-Smith 2008
+
+The value of `@sortKey` is given only when necessary. `@sortKey` can be used to approximate the spelling of a name so that it is alphabetized properly, rather than sorted by its Unicode character value. For example, a reference where the `@label` is &quot;Jørgensen 2008&quot; should also be given a `@sortKey` attribute whose value is &quot;Jorgensen 2008&quot;.
 
 The value of `@key` is typically the same as `@xml:id,` unless the disambiguation characters within the DHQ article are different from those used within Biblio.
 
