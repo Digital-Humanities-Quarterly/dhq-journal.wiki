@@ -334,7 +334,7 @@ The `<bibl>` element carries up to four attributes:
 
 * `@xml:id` which provides a unique identifier so that references in the text can point to their bibliographic item
 * `@label` which provides a string that can be automatically printed in the text as a reference (e.g. &quot;Liu 2008&quot;)
-* `@sortKey` which allows for forcing correct alphabetization with diacritics
+* `@sortKey` which allows for forcing correct alphabetization with diacritics or lowercase prefixes.
 * `@key` whose value is used as a lookup/link to the Biblio database
 
 The value of `@xml:id` should take the form &quot;lastnameYYYY&quot;, where YYYY is the four-digit year of publication. If there is more than one item by the same author in the same year, then letters may be used for disambiguation: smith2008a, smith2008b, etc. ID values should always be all lower case and should not contain diacritics or punctuation. For multi-author items, use the last name of the first author only followed by &quot;_etal&quot; no matter the number of additional authors. If there is no date associated with the reference, then the `@xml:id` may be just the last name or other identifying information.
@@ -346,7 +346,7 @@ The value of the `@label` attribute should be the label that will be displayed i
 * Smith et al. 2008
 * Sinclair-Smith 2008
 
-The value of `@sortKey` is given only when necessary. `@sortKey` can be used to approximate the spelling of a name so that it is alphabetized properly, rather than sorted by its Unicode character value. For example, a reference where the `@label` is &quot;Jørgensen 2008&quot; should also be given a `@sortKey` attribute whose value is &quot;Jorgensen 2008&quot;.
+The value of `@sortKey` is given only when necessary. `@sortKey` can be used to approximate the spelling of a name so that it is alphabetized properly in the article's bibliography, rather than sorted by its Unicode character value. For example, a reference where the `@label` is &quot;Jørgensen 2008&quot; should also be given a `@sortKey` attribute whose value is &quot;Jorgensen 2008&quot;. Doing so would correctly place the reference to Jørgensen 2008 alphabetically after James 1999, but before Judge 2011. Using `@sortKey` is also necessary to properly order names like &quot;de Vries&quot; or &quot;van der Wal,&quot; which would be given `@sortKey` values of &quot;Devries&quot; and &quot;Vanderwal&quot; respectively.
 
 The value of `@key` is typically the same as `@xml:id,` unless the disambiguation characters within the DHQ article are different from those used within Biblio.
 
