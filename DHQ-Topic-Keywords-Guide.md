@@ -106,19 +106,20 @@ Article keyword assignments are made in the XML file of each article. The code s
 		<term corresp="#project_management"/>
 		<term corresp="#users"/>
 	</keywords>
+</textClass>
 ```
 Please consult our encoding documentation for more information on [how to encode DHQ Topic Keywords in articles](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#encoding-article-keywords).
 
 # Using the Topic Keywords System
 
 ## OJS Reviewer Profiles
-Thank you for volunteering to be a peer-reviewer for DHQ. We appreciate you choosing to clarify your areas of expertise to us through your OJS profile. We encourage you to browse the [complete list of keywords and their scope](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords) to determine which topic areas may be relevant to your expertise. To add the DHQ Topic Keywords to your OJS profile, complete the following steps:
+Thank you for volunteering to be a peer-reviewer for DHQ. We appreciate you choosing to clarify your areas of expertise to us through your OJS profile. We encourage you to browse our [list of keywords and their descriptions](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords) to determine which topic areas may be relevant to your expertise. To add the DHQ Topic Keywords to your OJS profile, complete the following steps:
 
 1. [Login to OJS](https://openjournals.library.northeastern.edu/dhq/dhq/home) and navigate to the **Edit Profile** option in the upper right.
-2. Enter the **Roles** tab of your profile and add any relevant DHQ Topic Keywords to your profile in the &quot;Reviewing interests&quot; textbox. Add topics by their &quot;ID&quot; value, including the preceeding &quot;#&quot;. We use terms preceeded by a &quot;#&quot; to denote DHQ Topic Keywords.
+2. Enter the **Roles** tab of your profile and add any relevant DHQ Topic Keywords to your profile in the &quot;Reviewing interests&quot; textbox. Add topics by their &quot;ID&quot; value, including the preceding &quot;#&quot;. We use terms preceded by a &quot;#&quot; to denote DHQ Topic Keywords.
 3. Press **Save** to make the keywords part of your profile.
 
-<!--Since the DHQ Topic Keywords are not intended to be an exhaustive list, we encourage reviewers to include (or retain) keywords in their profile which are not part of the DHQ Topic Keywords list. Any additional terms may be those which you find specific to your area of expertise. For example, you may add the DHQ keyword &quot;#moving_images&quot; to your profile should be added to your profile *without* the &quot;#&quot; prefix.-->
+Since the DHQ Topic Keywords are not intended to be fully comprehensive list, we encourage reviewers to include (or retain) keywords in their profile which are not part of the DHQ Topic Keywords list. These terms added to your profile may be those specific to your field or area of expertise, indicating a level of specificity which is not intended by the DHQ list. As an example, consider the following: you are a scholar whose expertise includes digital recreations of 13th and 14th century Florentine paintings. You might add these DHQ Topic Keywords to your profile: #digitization, #history, #medieval, and #visual_art. Beyond the DHQ list, you may also add these terms to your profile: Florence, Firenze, 13th century, pictorial space, panel paintings, Giotto di Bondone.
 
 ## Authors Submitting Manuscripts
 
