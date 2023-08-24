@@ -45,27 +45,27 @@ When entering article metadata such as author names, author bios, etc., you shou
 				</keywords>
 ```
 
-## DHQ-TEI Element Descriptions ##
+## DHQ-TEI Element Descriptions 
 
 DHQauthor markup is fairly intuitive, particularly if you are already familiar with the TEI Guidelines. A simple DHQ document consists of a `<teiHeader>` containing document metadata, followed by a `<text>` that contains the content of the article. The text can be subdivided into sections represented as `<div>` elements, and each of these is composed of components such as paragraphs, lists, figures, and the like. Within paragraph-level components, there are smaller elements available to encode names, emphasis, quotations, bibliographic references, foreign-language words, terminology, and other aspects of the verbal texture. At the end of the article there are sections for encoding works cited. As a shortcut, we provide a [http://www.digitalhumanities.org/dhq/submissions/dhq_author_template.xml template] with all required metadata elements and guidance on encoding.
 
-### Structural Elements ###
-####  text `<text>` ####
+### Structural Elements 
+####  text `<text>` 
 
 The main content of a DHQ article is contained within the `<text>` element. Within `<text>`, there are three major components. The `<front>` contains a teaser and abstract, both of which are supplied by the author (either upon submission or after the article has been accepted for publication). The `<body>` element contains the article proper, including any appendices. The `<back>` element contains the bibliography of works cited, encoded as `<listBibl>`.
 
-####  body `<body>` ####
+####  body `<body>` 
 
 In a short article with no internal subdivisions, the body element may simply contain paragraphs and paragraph-level things. In longer articles containing multiple sections, the individual sections are encoded with `<div>`. The `<div>` element should not be used if there are no internal subdivisions.
 
 * *Appendices* should be encoded with `<div>`, with a heading of &quot;Appendix&quot; where `@type` equals &quot;appendix&quote;.<br />
 * *Acknowledgements* should be encoded as the final `<div>` within `<body>`, with a heading of &quot;Acknowledgements&quot;where `@type` equals &quot;appendix&quote;.
 
-####  floatingText `<floatingText>` ####
+####  floatingText `<floatingText>` 
 
 To embed a complete embedded text within a DHQ article (for instance, a letter, a game, a poem that does not originate outside the text), use the `<floatingText>` element. Its structure is essentially the same as that of `<text>`. The `<floatingText>` element may go anywhere within `<body>` or `<div>`.
 
-####  div `<div>` ####
+####  div `<div>` 
 
 The `<div>` element is used to represent subdivisions of the text. This element may nest inside itself as necessary to represent nesting subdivisions. A division should begin with a `<head>` and includes one or more paragraphs and other paragraph-level structures (e.g. quotes, lists, figures, examples), or further subdivisions. DHQ does not use any `@type` or `@n` attributes on `<div>`. It is also unnecessary to assign IDs to `<div>` elements unless they are the target of a cross-reference.
 
@@ -76,11 +76,11 @@ Divisions may also include *epigraphs* (short quotation with accompanying citati
 * *Appendices* should be encoded with `<div>`, with a heading of &quot;Appendix&quot;.<br />
 * *Acknowledgements* should be encoded as the final `<div>` within `<body>`, with a heading of &quot;Acknowledgements&quot;.
 
-####  head `<head>` ####
+####  head `<head>` 
 
 The `<head>` element is used for all headings (of articles, sections, tables, figures, examples, etc.). The `<text>` and `<div>` elements will typically start with a `<head>` element. In the case of `<text>` this is the title of the article. In the case of `<div>` it is the heading for the section. The `<head>` element may contain basic inline elements (see below). While the `<head>` element is optional, in a long article it is good practice to include headings for the divisions. Headings should not consist simply of a number, but should give the reader some idea of where the argument is going.
 
-####  epigraph `<epigraph>` ####
+####  epigraph `<epigraph>` 
 
 The  `<epigraph>` element is used to encode short quoted passages at the start of a division. Epigraphs may appear at the top of a `<text>` or `<div>`, following the `<head>`. Epigraphs will typically contain a `<cit>` element, which consists of a quotation (encoded with `<quote>`) followed by a citation (typically encoded with `<ptr>` or `<ref>`, but see below for special cases). A graphic or example may be used in place of `<cit>`.
 
@@ -91,38 +91,38 @@ The  `<epigraph>` element is used to encode short quoted passages at the start 
    </cit>
 </epigraph>
 ```
-### Poetry and Drama ###
+### Poetry and Drama 
 
-####  lg `<lg>` ####
+####  lg `<lg>` 
 
 Verse is encoded using the `<lg>` element, which represents a &quot;line group&quot; of one or more poetic lines.
 
-####  l `<l>` ####
+####  l `<l>` 
 
 Within `<lg>`, individual lines of poetry are encoded with `<l>`. A &quot;line&quot; in this context does not make significant semantic claims to being verse, but simply represents a line of text that operates as a unit that cannot be arbitrarily broken or relineated. To represent indentation of individual lines, use rend="indent-1" (where the 1 could be any integer). 
 
-####  sp `<sp>` ####
+####  sp `<sp>` 
 
 Within dramatic dialogue, individual speeches or utterances are encoded using the `<sp>` element. This element may contain one or more `<p>`, `<lg>`, or `<stage>` elements in any order.
 
-####  stage `<stage>` ####
+####  stage `<stage>` 
 
 The `<stage>` element is used to represent stage directions.
 
-### Phrase-level Elements ###
+### Phrase-level Elements 
 
-####  note `<note>` ####
+####  note `<note>` 
 Notes in DHQ articles are encoded with the `<note>` element, which is placed at the location of the note anchor in the original manuscript. When the article is transformed, the note will be moved to the end of the document, and a note anchor will be generated that provides a link to the note. 
 
-####  said `<said>` ####
+####  said `<said>` 
 
 Instances of dialogue, direct speech or thought ("How interesting!" he thought to himself) should be represented with `<said>`. However, most cases of direct speech in DHQ articles will also be quotations, and should be encoded simply with `<quote>` rather than with `<quote>` and  `<said>`. The use of `<said>` should be confined to cases where direct speech is being uttered within the context of the article (e.g. It's as if one were to say &quot;Hello!&quot; without really meaning it...)
 
-####  emph `<emph>` ####
+####  emph `<emph>` 
 
 The `<emph>` element is used to encode words and phrases that are intended to be rhetorically emphatic. It will typically display in italics.
 
-####  foreign `<foreign>` ####
+####  foreign `<foreign>` 
 
 The `<foreign>` element is used to encode words and phrases that are in a language other than that of the surrounding text. It carries an `@xml:lang` attribute which should always be used to indicate what language its contents are in. The values for the `@xml:lang` attribute are two-letter language codes as follows:
 
@@ -162,7 +162,7 @@ The `<foreign>` element is used to encode words and phrases that are in a langua
 
 [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](comprehensive list)
 
-####  hi `<hi>` ####
+####  hi `<hi>` 
 
 The `<hi>` element is a fall-back element used to apply necessary formatting that is not driven by one of the more semantically distinctive elements provided in the schema. For instance, it might be used to represent superscripts or subscripts, or to highlight a portion of a code sample to bring it to the reader's attention. Its `@rend` attribute takes the following values:
 
@@ -176,11 +176,11 @@ The `<hi>` element is a fall-back element used to apply necessary formatting tha
 
 No other values have any processing attached to them at this time.
 
-####  name `<name>` ####
+####  name `<name>` 
 
 The `<name>` element is used to encode names in the text: typically the names of persons, but also place names and the names of organizations as well. At present this element is not processed in any special way, but in the future we may provide a more detailed rationale for encoding certain types of names (e.g. the names of significant figures in digital humanities) to support analysis. Authors wishing to encode names are free to do so.
 
-####  q `<q>` ####
+####  q `<q>` 
 
 The `<q>` element is used to represent words or phrases (other than technical terms, quotations and direct speech) that should be presented in quotation marks. It encompasses the following:
 
@@ -190,11 +190,11 @@ The `<q>` element is used to represent words or phrases (other than technical te
 
 The `<q>` element should only be used in cases where neither `<quote>`, `<said>`,  or  `<term>` is appropriate.
 
-####  term `<term>` ####
+####  term `<term>` 
 
 The `<term>` element is used for technical terms, which will typically be displayed with italics. In the future this element may serve as the basis for a DHQ glossary. Authors wishing to encode terms are free to do so.
 
-####  title `<title>` ####
+####  title `<title>` 
 
 The `<title>` element is used to encode the titles of works discussed or cited in a DHQ article. Within the `<bibl>` element it represents the title of the work being cited. In running prose, it should be used for any title mentioned.
 
@@ -208,7 +208,7 @@ For foreign-language titles, the `<title>` element should carry an `@xml:lang` a
 
 In addition, for articles that are discussing markup or programming, the following additional elements may be useful.
 
-### Elements for Representing Markup and Code Samples ###
+### Elements for Representing Markup and Code Samples 
 
 Representing markup and code samples within the context of an XML-encoded article involves several layers:
 * a layer of markup is necessary to indicate the semantics of what is being expressed: for instance, to indicate that a given phrase is a code sample, or an attribute value.
@@ -219,15 +219,15 @@ Representing markup and code samples within the context of an XML-encoded articl
 
 The elements below represent different semantic constructs, and also produce specific formatting behaviors. Many of them can also be used in combination with a CDATA section.
 
-####  att `<att>` ####
+####  att `<att>` 
 
 The `<att>` element is used to encode the name of an XML attribute. It will typically be formatted in a way that signals this fact: e.g. using the conventional @ prefix.
 
-####  val `<val>` ####
+####  val `<val>` 
 
 The `<val>` element is used to encode an XML attribute value. It will typically be formatted in a way that signals this fact: e.g. by enclosing it within quotation marks.
 
-####  eg `<eg>` ####
+####  eg `<eg>` 
 
 The `<eg>` element is used to encode multi-line literal examples, which may be sample code or other material that needs to be presented with its formatting and line breaks intact. The contents of `<eg>` should be enclosed inside a CDATA section, which will protect the formatting and line breaks. The `<eg>` element is treated as a block-level element for display purposes, so it will be set off from the surrounding text and all internal white space and lineation will be preserved. By default its contents will be displayed in a fixed-width font. Within `<eg>`, the `<hi>` element is permitted to allow for highlighting of significant sections, and the `<formula>` element is permitted to allow for the representation of mathematical expressions. (See for instance article 000526.xml.) However, if the code sample is XML (and hence the `<eg>` element contains a CDATA section), the `<hi>` element cannot be nested directly within the CDATA section. Instead, the contents of `<eg>` will need to be broken into sections, working around the `<hi>` elements as needed. 
 
@@ -255,19 +255,19 @@ First line of the code sample
 </div>
 </div>
 
-####  dhq:example `<dhq:example>` ####
+####  dhq:example `<dhq:example>` 
 
 The `<dhq:example>` element is used for any kind of structured examples, including sample code and non-code examples, that includes a caption/heading or requires some internal markup beyond `<hi>`. and do not require exact preservation of white space (for instance, a sample text that will be discussed in the article). This is a DHQ-specific element; it contains an optional `<head>` followed by the sample text (which may be encoded with `<floatingText>`, `<eg>`, or with other structural elements such as `<p>`, `<sp>`, etc. as needed). The `<dhq:caption>` element is now deprecated; any descriptive information should go in `<head>`.
 
-####  code `<code>` ####
+####  code `<code>` 
 
 The `<code>` element is used for short snippets of code (such as XML or programming languages), typically no more than a single line. It is treated as an inline element for display purposes, so it will wrap with the text that surrounds it. By default, its contents will typically be displayed in a fixed-width font. As with the `<eg>` element, if the contents of `<code>` are XML, they will need to be enclosed within a CDATA section or else the individual characters will need to be escaped (e.g. &amp;lt;tag-content&amp;gt;).
 
-####  gi `<gi>` ####
+####  gi `<gi>` 
 
 The `<gi>` element is used to encode the name of an XML element (without attributes). It will typically be formatted in a way that signals this fact: e.g. by enclosing it within angle brackets. For XML tags that include attributes, use `<code>` (and include the angle-bracket delimiters since those will not be supplied automatically).
 
-#### Linking to code notebooks and data sets ####
+#### Linking to code notebooks and data sets 
 
 If an author wants to include a downloadable code notebook and/or data set with their article, the process is:
 
@@ -277,9 +277,9 @@ If an author wants to include a downloadable code notebook and/or data set with 
 
 If the author has several different code notebooks and wants the reader to just download them all as a group, the code notebooks can also be compressed as a zip file.
 
-### Quotation and Citation ###
+### Quotation and Citation 
 
-####  quote `<quote>` ####
+####  quote `<quote>` 
 
 The `<quote>` element is used for quotations of material from outside the text (e.g. other articles, books, aphorisms, etc.).
 
@@ -287,7 +287,7 @@ The `<quote>` element is used for quotations of material from outside the text (
 * The `@source` attribute carries a pointer to the associated <bibl> in the bibliography.
 * When accompanied by a bibliographic citation (encoded as `<ptr>` or `<ref>`), a quote should be enclosed within a `<cit>` element to associate the quote and the citation.
 
-####  cit `<cit>` ####
+####  cit `<cit>` 
 
 The `<cit>` element is used to represent complete citation: a quotation and the source from which it is taken. It groups together a `<quote>` element and some form of bibliographic reference.
 
@@ -297,7 +297,7 @@ The `<cit>` element is used to represent complete citation: a quotation and the 
 
 In all cases, the `@target` attribute of `<ref>` or `<ptr>` points to the `@xml:id` of a `<bibl>` element in the `<listBibl>` at the end of the document. In rare cases, a `<ref>` may simply contain a brief citation without pointing to a `<bibl>` (for instance, if the quotation is from a famous speech or other non-bibliographic source), in which case `<ref>` should carry a `@type` attribute with the value &quot;offline&quot;.
 
-####  dhq:citRef `<dhq:citRef>` ####
+####  dhq:citRef `<dhq:citRef>` 
 
 
 The `<dhq:citRef>` element is used to handle cases where there is material in the citation that is not appropriate to include within `<ref>` (since the contents of `<ref>` are a link to an item in the article's bibliography). The `<dhq:citRef>` element contains a `<ref>` or `<ptr>` element, plus whatever text content is present:
@@ -326,7 +326,7 @@ out by new technology</quote>
 
 </div>
 
-####  bibl `<bibl>` ####
+####  bibl `<bibl>` 
 
 The `<bibl>` element is used to encode individual items in the bibliography for the article. In the future, most bibliographic items will be stored in a comprehensive bibliographic database and their data will be extracted and imported automatically into DHQ articles. However, all items will be represented by a &quot;stub&quot; `<bibl>` element, typically carrying an attribute that will point to the full bibliographic record in the database. Some items may be unsuitable for inclusion in Biblio, either because they are too odd or because they are too article-specific (e.g. &quot;Personal interview with the author, June 2008&quot;). These should receive a full bibliographic entry in the article itself.
 
@@ -350,7 +350,7 @@ The value of `@sortKey` is given only when necessary. `@sortKey` can be used to 
 
 The value of `@key` is typically the same as `@xml:id,` unless the disambiguation characters within the DHQ article are different from those used within Biblio.
 
-####  ptr `<ptr>` ####
+####  ptr `<ptr>` 
 
 The `<ptr>` element is an empty element, used for internal bibliographic references and certain external URIs. Its `@loc` attribute can be used to provide a page number or page range (for printed sources) or a section or paragraph number (for online sources).
 
@@ -368,7 +368,7 @@ For display purposes, the information encoded with `<ptr>` will be presented eit
 
 For values of `@loc` that are not simple page numbers, a prefix should be included that indicates what kind of reference number is being used (e.g., ¶1 or §7.3 or Folder 9A. DHQ uses the pilcrow and section symbol rather than writing the words out. The value of `@loc` will be displayed exactly as encoded.
 
-####  ref `<ref>` ####
+####  ref `<ref>` 
 
 The `<ref>` element is very similar to `<ptr>`, but it must contain content. It is used for several purposes:
 
@@ -376,19 +376,21 @@ The `<ref>` element is very similar to `<ptr>`, but it must contain content. It 
 * references to external URIs in the body of the article. In some of these cases, the URI should appear both in the content and in the value of `@target.` In other cases, it may be more appropriate to put the name of the site or page instead of a URI in the content of `<ref>`; see stylistic note below.
 * internal cross-references to other sections, notes, etc. in the DHQ article or in other DHQ articles. In these cases, the `@target` attribute should contain the `@xml:id` of the element being pointed to (e.g. &lt;ref target=&quot;#figure01&quot;&gt;Figure 1, below`</ref>`).
 
-The `<ref>` element also carries a `@loc` attribute; although this is not used for display, it can be used for analysis and to ensure that the page reference is captured in a formal manner.
+The `<ref>` element also carries a `@loc` attribute. Although this is not used for display, it can be used for analysis and to ensure that the page reference is captured in a formal manner. Here's an example of how to encode `<ref>` in this situation:
 
-For example: &lt;ref target=&quot;#jones1999&quot; loc=&quot;note 14&quot;&gt;See Jones 1999, note 14`</ref>` &lt;ref target=&quot;http://www.wikipedia.org&quot;&gt;Wikipedia`</ref>`
+* Original text: ...As Jones argued, the siginificance of quality documnetation is not to be understated...
+* Encoded text: `...As <ref target="#jones2015" loc="¶5">Jones</ref> argued, the siginificance of quality documnetation is not to be understated...`
+* Rendered text: ...As [Jones]() argued, the significance of quality documentation is not to be understated...
 
 For references to external URIs, `<ref>` works just like an HTML link; the author provides the text that will be inserted into the anchor of the resulting hyperlink. DHQ house style stipulates that where the URL is unfamiliar or difficult to discover, or where the reference is to a very specific page on a site, the URL should be included as the content of `<ref>` so that it remains visible if the reader prints the DHQ page; for URLs that are very familiar or easy to discover (e.g. the New York Times, major funding agencies, etc.) the name of the site be used instead to reduce clutter on the page.
 
-The `<ref>` element may also be used without a target at all. In this case, no link will be generated. This is appropriate for references that are not to specific published items but to works that have conventionalized citation systems (e.g. Homer and most classical texts, the Bible and other scriptural texts), or that are not available in published form at all (e.g. private communications to the author, keynote lectures, etc.). In these cases, `<ref>` is used with a `@type` attribute whose value is &quot;offline&quot;, indicating that there is neither a bibliographic citation nor a URL available.
+The `<ref>` element may also be used without a target at all. In this case, no link will be generated. This is appropriate for references that are not to specific published items but to works that have conventionalized citation systems (e.g. Homer and most classical texts, the Bible and other scriptural texts), or that are not available in published form at all (e.g. private communications to the author, keynote lectures, etc.). In these cases, `<ref>` is used with a `@type` attribute whose value is "offline", indicating that there is neither a bibliographic citation nor a URL available.
 
-Where a citation accompanies an epigraph, it may be desirable for aesthetic reasons to give the bibliographic information in a more extended form (i.e. not the abbreviated &quot;Emerson 1971&quot; but the more extensive &quot;Emerson, The American Scholar&quot;. In these cases, the desired display text should be encoded as the content of `<ref>`, and the target attribute should point to the `<bibl>` element in the usual way.
+Where a citation accompanies an epigraph, it may be desirable for aesthetic reasons to give the bibliographic information in a more extended form (i.e. not the abbreviated "Emerson 1971" but the more extensive "Emerson, The American Scholar". In these cases, the desired display text should be encoded as the content of `<ref>`, and the target attribute should point to the `<bibl>` element in the usual way.
 
-### Figures, Tables, Media ###
+### Figures, Tables, Media 
 
-####  figure `<figure>` ####
+####  figure `<figure>` 
 
 Figures are encoded with the `<figure>` element. It contains several child elements:
 
@@ -402,21 +404,21 @@ To control the size of a figure, the height should be specified on the `<graphic
 
 Image files should be named figure01.jpg (etc.).
 
-####  figDesc `<figDesc>` ####
+####  figDesc `<figDesc>` 
 
 The `<figDesc>` element contains a short description of the accompanying figure, to be used when the image itself cannot be viewed or displayed. DHQ typically supplies the contents of `<figDesc>` but in cases where specialized knowledge is required the author should supply a description.
 
-####  graphic `<graphic>` ####
+####  graphic `<graphic>` 
 
 The `<graphic>` element is an empty element; it carries a `@url` attribute that points to the relevant image file. It should use a relative path and point to the resources directory for the article, as in the example below. To control the size of the image, use the `@style` attribute and include a CSS height property with a value that gives the number of pixels, as in the example below.
 ```
 <graphic url="resources/images/figure01.jpg" style="height: 100px;">
 ```
-####  dhq:caption `<dhq:caption>` ####
+####  dhq:caption `<dhq:caption>` 
 
 The `<dhq:caption>` element is now deprecated in favor of `<head>`. The following information is provided for historical purposes only. `<dhq:caption>` was a DHQ-specific element used to encode captions (of figures, tables, and examples). ~~It may contain plain text with phrase-level elements, or a series of paragraphs. The content is supplied by the author; if none is supplied, the element is not needed. This element was only used for captions that contain significant internal structure (such as paragraphing).~~
 
-####  media `<media>` ####
+####  media `<media>` 
 
 Embedded audio and video materials are encoded using `<media>`. In both cases the `@mimeType` attribute indicates what format the audiovisual resource is in, and the `@url` attribute provides a file path or URL to the resource. 
 
@@ -441,7 +443,7 @@ To find the embed link for a Vimeo video, visit the Vimeo page for the video, cl
 
 If the video is hosted on YouTube, the `@height` and `@width` are not necessary. In some situations, the author may want to embed a video in a place where the heading is not desirable. In that case, the `<media>` element can be used on its own. This should be treated as an edge case (since the `<figDesc>` potentially provides important accessibility information).
 
-####  dhq:passThroughCode `<dhq:passThroughCode>` ####
+####  dhq:passThroughCode `<dhq:passThroughCode>` 
 
 In situations where the author includes HTML code (or potentially other code) that needs to be executed (and hence needs to be embedded in the TEI markup and passed through for execution to the HTML output) DHQ has created an element `<dhq:passThroughCode>`. This element can contain any well-formed fragment of XHTML code. This element can be treated as analogous to `<dhq:example>` and can go in the same kinds of places: either within or between paragraphs. However, if it needs a DHQ caption/heading it can also go inside a `<dhq:example>` element, with a `<head>` as the first child. The `@lang` attribute (not `@xml:lang)` indicates what formal language, such as XHTML, the code in question is expressed in. The `@rend` attribute indicates whether the code sample should be treated as an inline or block element. Typical uses for this element include:
 
@@ -463,7 +465,7 @@ For all embedded iFrames, the following code should be included as the content o
 	</div>
 </dhq:passThroughCode>
 ```
-#### `<list>`, `<item>` ####
+#### lists: `<list>` & `<item>` 
 
 The `<list>` element is used to encode lists of all kinds. It contains one or more `<item>` elements. Its `@type` attribute takes the following values:
 
@@ -472,7 +474,7 @@ The `<list>` element is used to encode lists of all kinds. It contains one or mo
 * &quot;gloss&quot;: formats the contents of label
 * &quot;simple&quot;: no labels at all
 
-#### `<table>`, `<row>`, `<cell>` ####
+#### tables: `<table>`, `<row>`, `<cell>` 
 
 The `<table>` element is used to encode tables. It contains a series of `<row>` elements, each of which contains one or more `<cell>` elements. It may also contain an optional `<head>`. The `<head>` element must be inserted as the first child of `<table>` in order for it to validate correctly (see below for example).  The optional `<dhq:caption>` is currently deprecated and will not display.
 
@@ -507,9 +509,9 @@ Humanities<lb/>Social Sciences<lb/>Natural Sciences</cell>` will generate a cell
 |---|---|---|
 |...other data...|Humanities<br>Social Sciences<br>Natural Sciences|...other data...
 
-## Specialized encoding situations ##
+## Specialized encoding situations 
 
-### Encoding major post-publication revisions to articles ###
+### Encoding major post-publication revisions to articles 
 
 When a significant revision to an article is required after the article has been published, we create an archived copy of the original version, and use `<dhq:revisionNote>` to describe the change(s) made. (Changes can be made silently to articles while they are in public preview, so this policy chiefly affects articles that have been in publication for more than a few months.)
 
@@ -521,11 +523,11 @@ Minor corrections such as fixing typos can be made silently, but substantive cha
 
 Articles 000164.xml and 999882.xml provide examples of this encoding.
 
-### Encoding "live" code with dhq:passThroughCode###
+### Encoding "live" code with dhq:passThroughCode
 
 In situations where the author includes HTML code (or potentially other code) that needs to be executed (and hence needs to be embedded in the TEI markup and passed through for execution to the HTML output) DHQ uses a custom element `<dhq:passThroughCode>`. 
 
-### Encoding audiovisual materials ###
+### Encoding audiovisual materials 
 
 Audio materials are hosted locally: the audio file itself (MP3 preferred) is stored in the article's resources directory: /resources/audio/filename.mp3. 
 
@@ -544,44 +546,19 @@ Video materials are hosted on DHQ's Vimeo channel (preferred) or on YouTube. In 
 </figure>
 ```
 
-### Special characters ###
+### Special characters 
 
-Any Unicode character may be included directly in the data for a DHQ file. If the character can be typed directly, that is ideal. If not, then it can be represented as a numeric character reference, using the Unicode code point for the character being represented. For example, to represent an e with an acute accent:
+Any Unicode character may be included directly in the data for a DHQ file. This includes characters with diacritic marks, arrows and other symbols, and even emoji. If the character can be typed directly, that is ideal. In most circumstances, it should be possible to either copy the character directly from the author's source file, or simply search online for the character. If not, then it can be represented as a numeric character reference, using the Unicode code point for the character being represented. For example, each of the following represent a different way to render an e with an acute accent:
 
-Typed directly: é Unicode, using the decimal notation: é Unicode, using the hexadecimal notation: é
+* Typed directly, `é` becomes é
+* Unicode (using the decimal notation), `&#233;` becomes &#233;
+* Unicode (using the hexadecimal notation), `&#x00E9;` becomes &#x00E9;
 
-Accented characters should not be used in `@id` values.
+**Note:** Accented characters should never be used in `@id` values.
 
-A list of commonly occurring diacritics and other special characters:
+To find the Unicode character codes, consult the most [current list of characters](https://en.wikipedia.org/wiki/List_of_Unicode_characters).
 
-<code>em-dash</code> (used as a punctuational dash): option-shift-hyphen on a Macintosh keyboard
-
-<code>en-dash</code> (used for number ranges): option-hyphen on a Macintosh keyboard<br />
-<code>à:</code> <code>&amp;#x00E0;</code><br />
-<code>á:</code> <code>&amp;#x00E1;</code><br />
-<code>â:</code> <code>&amp;#x00E2;</code><br />
-<code>ã:</code> <code>&amp;#x00E3;</code><br />
-<code>ä:</code> <code>&amp;#x00E4;</code><br />
-<code>è:</code> <code>&amp;#x00E8;</code><br />
-<code>é:</code> <code>&amp;#x00E9;</code><br />
-<code>ê:</code> <code>&amp;#x00EA;</code><br />
-<code>ë:</code> <code>&amp;#x00EB;</code><br />
-<code>ì:</code> <code>&amp;#x00EC;</code><br />
-<code>í:</code> <code>&amp;#x00ED;</code><br />
-<code>î:</code> <code>&amp;#x00EE;</code><br />
-<code>ï:</code> <code>&amp;#x00EF;</code><br />
-<code>ò:</code> <code>&amp;#x00F2;</code><br />
-<code>ó:</code> <code>&amp;#x00F3;</code><br />
-<code>ô:</code> <code>&amp;#x00F4;</code><br />
-<code>õ:</code> <code>&amp;#x00F5;</code><br />
-<code>ö:</code> <code>&amp;#x00F6;</code><br />
-<code>ù:</code> <code>&amp;#x00F9;</code><br />
-<code>ú:</code> <code>&amp;#x00FA;</code><br />
-<code>û:</code> <code>&amp;#x00FB;</code><br />
-<code>ü:</code> <code>&amp;#x00FC;</code><br />
-<code>ñ:</code> <code>&amp;#x00F1;</code>
-
-### Mathematical Expressions ###
+### Mathematical Expressions 
 We encode mathematical expressions using either ~~ASCIIMath,~~ TeX, or MathML. Knowledgeable authors may submit articles that use MathML or TeX, in which case we can use that code directly. 
 
 Currently (starting April 2020) ASCIIMath is deprecated, because the code to support it in MathJax (the display engine) has not yet been updated. The advice below will apply once the updates have been made. For the time being, we should use TeX or MathML instead.
@@ -590,31 +567,32 @@ If we are encoding mathematical expression ourselves, we recommend using LaTeX, 
 
 ~~If we are encoding mathematical expressions ourselves, we should use ASCIIMath, particularly if the expressions are short and simple. Full documentation for ASCIIMath is here: http://asciimath.org.~~
 
-Full documentation for MathML is here: https://developer.mozilla.org/en-US/docs/Web/MathML and a good tutorial is here: http://danielscully.co.uk/projects/mathml-guide/subsuperscripts.php. There is also a sample encoded document in the DHQ templates area in Subversion (TEI_MathJax_sample.xml), and another sample (article 999888.xml) which is visible in the internal preview area. Below we cover the basic encoding that surrounds the mathematical expression, and some of the most common components.
+Full documentation for MathML is here: [https://developer.mozilla.org/en-US/docs/Web/MathML](https://developer.mozilla.org/en-US/docs/Web/MathML) and a good tutorial is here: [http://danielscully.co.uk/projects/mathml-guide/subsuperscripts.php](http://danielscully.co.uk/projects/mathml-guide/subsuperscripts.php). There is also a sample encoded document in the DHQ templates area in Subversion (TEI_MathJax_sample.xml), and another sample (article 999888.xml) which is visible in the internal preview area. Below we cover the basic encoding that surrounds the mathematical expression, and some of the most common components.
 
+#### formula `<formula>`
 Mathematical expressions should be encoded within the `<formula>` element.
-The notation attribute indicates which notation is being used:
-* ~~notation="asciimath"~~
+`@notation` indicates which notation is being used:
 * notation="tex"
 * notation="mathml"
 
-The rend attribute indicates whether the mathematical expression is to be rendered inline (flowed in with the rest of the text) or as a separate block with whitespace surrounding it:
+`@rend` indicates whether the mathematical expression is to be rendered inline (flowed in with the rest of the text) or as a separate block with whitespace surrounding it:
 * rend="inline"
 * rend="block"
 
+In the interest of readability, if there is any possibility that an expression would span more than a line of text, its `@rend` should be set to "block."
 
-#### TeX ####
-For expressions encoded with TeX, inline expressions must begin with \( and end with \) (i.e. escaped parentheses). Block-level expressions must begin and end with a double dollar sign ($$). These delimiters are a signal to the JavaScript that processes the display, letting it know which parts of the code are TeX.
+#### TeX 
+For expressions encoded with TeX, inline expressions must begin with \\\( and end with \\\) (i.e. escaped parentheses). Block-level expressions must begin and end with a double dollar sign ($$). These delimiters are a signal to the JavaScript that processes the display, letting it know which parts of the code are TeX.
 
 Examples: 
 
-`<formula notation="tex" rend="inline">`\(ax^2 + bx + c = 0\)`</formula>`
+`<formula notation="tex" rend="inline">\(ax^2 + bx + c = 0\)</formula>`
 
-`<formula notation="tex" rend="block">`$$ax^2 + bx + c = 0$$`</formula>`
+`<formula notation="tex" rend="block">$$ax^2 + bx + c = 0$$</formula>`
 
-You can check the accuracy of the TeX code using a TeX renderer like this one: http://www.texrendr.com
+You can check the accuracy of the TeX code using a TeX renderer like this one: [http://www.texrendr.com](http://www.texrendr.com)
 
-#### MathML ####
+#### MathML 
 For expressions encoded with MathML, no special delimiters are needed, but within the `<formula>` element the MathML encoding must be enclosed within a `<m:math>` element.
 
 Example:
@@ -625,16 +603,15 @@ Example:
 
 To test MathML encoding, paste just the MathML portion into one of these sites:
 
-https://jsbin.com/riducokufa/1/edit
-
-https://www.ncbi.nlm.nih.gov/pmc/utils/mathtool/
+* [https://jsbin.com/riducokufa/1/edit](https://jsbin.com/riducokufa/1/edit)
+* [https://www.ncbi.nlm.nih.gov/pmc/utils/mathtool/](https://www.ncbi.nlm.nih.gov/pmc/utils/mathtool/)
 
 and visually compare the output to the author's final submitted version. A few pointers to remember:
 
 * The MathML namespace needs to be declared on the root element
 * The MathML encoding itself needs to EITHER have the MathML namespace on every MathML element, or needs to have a prefix declared (and used on every MathML element), or needs to declare the namespace on every &gt;math&lt; element (in which case the prefix is not needed for the child elements).
 
-<!--#### ASCIIMath (deprecated for the time being) ####
+<!--#### ASCIIMath (deprecated for the time being) 
 For expressions encoded with ASCIIMath, each expression must begin and end with the ` character. This delimiter is a signal to the JavaScript that processes the display, letting it know which parts of the code are ASCIIMath.
 
 Example: `<formula notation="asciimath" rend="inline">``ax^2 + bx + c = 0``</formula>`
