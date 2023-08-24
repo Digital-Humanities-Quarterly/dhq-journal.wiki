@@ -297,7 +297,7 @@ In all cases, the `@target` attribute of `<ref>` or `<ptr>` points to the `@xml:
 `<dhq:citRef>` does not presently (August 2023) validate nor render properly.
 ~~The `<dhq:citRef>` element is used to handle cases where there is material in the citation that is not appropriate to include within `<ref>` (since the contents of `<ref>` are a link to an item in the article's bibliography). The `<dhq:citRef>` element contains a `<ref>` or `<ptr>` element, plus whatever text content is present:~~
 
-```
+<!--```
 <cit>
 &lt;quote rend=&quot;block&quot;&gt;the physical world is generally modelled as
 a series of discrete locations known as <term>rooms</term>. The totality of rooms in a
@@ -313,7 +313,7 @@ to the player character.</quote>
 out by new technology</quote>
 <dhq:citRef>qtd. in &lt;ptr target=&quot;#douglass2007&quot; loc=&quot;21–22&quot;/&gt;</dhq:citRef>
 </cit>
-```
+```-->
 
 #### bibl `<bibl>` 
 
