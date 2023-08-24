@@ -70,8 +70,7 @@ The taxonomy of terms for the DHQ Topic Keywords is the file [taxonomy.xml](http
 		<term>online video platforms</term>
 		<term type="description">Articles concerned with moving images,
 			including film, cinema, and other forms of audiovisual
-			media.</term>
-		<term type="scopeNote">Also covers film and cinema studies as
+			media. Also covers film and cinema studies as
 			well as video technologies and their respective
 			platforms.</term>
 	</catDesc>
