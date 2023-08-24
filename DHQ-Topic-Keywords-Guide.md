@@ -11,9 +11,7 @@ In order to balance these two goals, we created a list of topic keywords that is
 
 This page is intended to be useful to a number of potential readers looking for help in understanding how the DHQ Topic Keywords function and how they might use them. Select which situation below most correctly applies to you to jump to more specific instructions (or simply browse through the entire guide):
 * I am a reviewer looking to [add keywords to my OJS profile](#ojs-reviewer-profiles).
-* I am an author submitting a manuscript to DHQ for review and
-	* [my submission is formatted in OpenOffice, Microsoft Word, RTF, or TEI-XML](#rich-text-submission-formats).
-	* [my submission is formatted in DHQ-XML](#dhq-xml-submission-format).
+* I am an author [submitting a manuscript to DHQ](#authors-submitting-manuscripts).
 * I am a researcher (or journal reader) looking to [understand how the system's data is structured](#keywords-system-design).
 * I am a managing editor [encoding an article or review for publication](#encoding-manging-editors).
 
@@ -87,7 +85,7 @@ Inside the `<catDesc>` element are a series of `<term>` elements. The contents o
 
 Optionally, the `<catDesc>` may contain further `<term>` elements which are also considered a part of the topic. These additional `<term>` elements (in our example: &quot;film studies,&quot; &quot;cinema studies,&quot; &quot;television,&quot; and &quot;online video platforms&quot;) are also considered a part of the topic and operate similarly to a &quot;Use For&quot; or additional term in a controlled vocabulary.
 
-All `<catDesc>` elements also contain a `<term>` where `@type="description"`. This element offers a *description* (and not a definition) of the topic keyword as the DHQ editorial teams use it. In other words, the text content of `<term type="description">` does not suggest a prescriptive definition to be used by DH practitioners in the field, but rather a mere description of how we employ it when assigning keywords to articles. For instance, in our example above, note that the description does not define what it means to be a &quot;film.&quot; It only suggests that articles concerned with film ought to be tagged as a part of this topic keyword.
+All `<catDesc>` elements also contain a `<term>` where `@type="description"`. This element offers a *description* (and not a definition) of the topic keyword as the DHQ editorial teams use it. In other words, the text content of `<term type="description">` does not suggest a prescriptive definition to be used by digital humanities practitioners, but rather a description of how *we* employ it when assigning keywords to articles. For instance, in our example above, note that the description does not define what it means to be a &quot;film.&quot; It only suggests that articles concerned with film ought to be tagged as a part of this topic keyword.
 
 In August of 2023 `@type="scopeNote"` was collapsed into `<term type="description">` for simplicity and clarity. ~~Finally, all `<catDesc>` elements also contain a `<term>` where `@type="scopeNote"`. While some of these are empty elements, many contain text which is meant to further clarify the scope of the keyword category (in English). Frequently, the scope notes suggest links to other topic keywords. They also are used to specify boundary cases where an idea or practice might seem to fall into multiple categories. In the example topic above, the scope note attempts to clarify this topic encapsulates not only articles which critically engage with film as a medium, but also those which critically engage film studies as a discipline.~~
 
@@ -122,19 +120,23 @@ Thank you for volunteering to be a peer-reviewer for DHQ. We appreciate you choo
 Since the DHQ Topic Keywords are not intended to be fully comprehensive list, we encourage reviewers to include (or retain) keywords in their profile which are not part of the DHQ Topic Keywords list. These terms added to your profile may be those specific to your field or area of expertise, indicating a level of specificity which is not intended by the DHQ list. As an example, consider the following: you are a scholar whose expertise includes digital recreations of 13th and 14th century Florentine paintings. You might add these DHQ Topic Keywords to your profile: #digitization, #history, #medieval, and #visual_art. Beyond the DHQ list, you may also add these terms to your profile: Florence, Firenze, 13th century, pictorial space, panel paintings, Giotto di Bondone.
 
 ## Authors Submitting Manuscripts
+DHQ supports two distinct keyword taxonomies for authors: the **DHQ Topic Keywords** and **author-defined keywords**.
+
+The purpose and structure of the **DHQ Topic Keywords** are covered in detail throughout this page, but in brief, they are a keyword system designed to build links between articles. As such, they are a limited vocabulary which intentionally groups articles of similar topics. It may be useful to think of the DHQ Topic Keywords as a system similar in design to the Library of Congress subject headings. In other words, the DHQ Topic Keywords are designed to help describe a published article's relationship to the broader corpus of articles within the journal. We anticipate the DHQ Topic Keywords will form the basis of a &quot;Related Reading&quot; system in the future.
+
+**Author-defined keywords** are an opportunity for the author of a submission to select more nuanced or field/discipline-specific keywords appropriate to their submission. Unlike the DHQ Topic Keywords, you might use the author-defined keywords to help individualize your submission or speak directly to scholars in your given field. It may be useful to think of the author-defined keywords as an extremely brief abstract of your submission.
+
+All submissions to DHQ should include keyword suggestions from the Topic Keywords list *and* their own author-defined keywords.
 
 ### Rich Text Submission Formats
-As you work to finish submitting your manuscript for review, please browse the [complete list of keywords and their scope](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords) to determine which topic areas may be relevant to your submission. The journal asks all authors submitting manuscripts for review to suggest at least two (2) DHQ Topic Keywords. Please note the following particulars about suggesting keywords to accompany your submission:
-* DHQ Topic Keywords can be added to your submission under **Step 3. Enter Metadata** of the OJS submission process.
-* DHQ Topic Keywords are entered in the **Keywords** textbox by their &quot;ID&quot; value, including the preceding &quot;#&quot;.
-* Because the DHQ list is not intended be exhaustive, we also encourage authors to enumerate additional keywords not found in the DHQ list. These additional terms should be added to your submission *without* the &quot;#&quot; prefix. We use terms preceded by a &quot;#&quot; to denote DHQ Topic Keywords.
+(OpenOffice, Microsoft Word, or equivalent RTF)
+As you work to finish submitting your manuscript for review, please browse the [complete list of keywords and their descriptions](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords) to determine which topic areas may be relevant to your submission. The journal asks all authors submitting manuscripts for review to suggest at least two (2) DHQ Topic Keywords. Please note the following particulars about suggesting keywords to accompany your submission within OJS:
+* Keywords can be added to your submission under **Step 3. Enter Metadata** of the OJS submission process.
+* Both author-defined and DHQ Topic Keywords can be entered in the **Keywords** textbox, though the DHQ keywords should be preceded with a &quot;#&quot;.
 
-Generally speaking, **DHQ Topic Keywords** are used to **build links between published articles**, so think broadly when suggesting keywords with your submission. We anticipate the DHQ Topic Keywords will form the basis of a &quot;Related Reading&quot; system in the future.
-
-**Additional keywords** outside of the DHQ list and suggested by authors may be used to **increase the searchability of your specific article** in the future.
+To help ensure accuracy and efficiency in bringng an accepted submission to publication, we ask authors to include the most current version of their article's abstract and suggestions for both sets of keywords in the final copy-edited version of their submission. Please include this information in the front matter of your submission document.
 
 ### DHQ-XML Submission Format
-(OpenOffice, Microsoft Word, RTF, or TEI-XML)
 
 From the managing editor team, thank you for choosing to submit a DHQ-XML encoded document! The process within OJS for articles submitting a pre-encoded manuscript is entirely the same as for [those submitting in RTFs](#rich-text-submission-formats).
 When encoding your submission document, you will want to follow the [encoding documentation guidance for adding keywords to articles](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation#encoding-article-keywords).
