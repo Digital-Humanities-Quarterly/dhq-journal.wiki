@@ -395,7 +395,14 @@ Image files should be named figure01.jpg (etc.).
 
 #### figDesc `<figDesc>` 
 
-The `<figDesc>` element contains a short description of the accompanying figure, to be used when the image itself cannot be viewed or displayed. DHQ typically supplies the contents of `<figDesc>` but in cases where specialized knowledge is required the author should supply a description.
+The `<figDesc>` element contains a short description of the accompanying figure, to be used when the image itself cannot be viewed or displayed. DHQ typically supplies the contents of `<figDesc>` but in cases where specialized knowledge is required the author should supply a description. Key points in writing a figure description:
+
+* The figure description should be short: from a short phrase to a sentence in length in most cases
+The description should convey the image’s meaning or purpose in the context of an article. It is not an exhaustive description of the image, but rather a description that enables the reader to understand the rhetorical or evidentiary function the image was performing.
+* Avoid lengthy descriptions of the visual qualities or materiality of the image, such as color or medium, unless they are key to the function of the image within the article and are not mentioned in either the caption or the accompanying article text.
+* Avoid the use of words like “image” or “graphic” in the description, as most screen readers already say when there is an image.
+* Do not reuse the text from the image caption, as the repetition is not necessary for visual or audio access to the article.
+* For graphs, focus on the meaning or outcomes of the data, rather than what the chart looks like. Consider the following template by Amy Cesal as a beginning point: “[chart type] of [type of data] where [ reason for including chart]”. You may need to deviate from this form to avoid redundancy or provide the most appropriate description for the context.
 
 #### graphic `<graphic>` 
 
