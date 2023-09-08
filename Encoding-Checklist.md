@@ -17,6 +17,7 @@ In addition to removing the above artifacts, the following features should be en
 
 * All titles should be encoded as `<title>`. Use `@rend` to distinguish between titles rendered in italics, in quotation marks, or with no rendition
 * Any technical terms (or words which are treated as special terms, even if not strictly technical) should be encoded with `<term>`
+* All material enclosed within quotation marks should be encoded either with `<quote>` or `<said>`
 * Any foreign-language words should be encoded with `<foreign>` and given a value for `@xml:lang` according to [ISO 639-1 standards](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (or ISO639-3 if necessary)
 * Any words or phrases that have attention drawn to them for other reasons (e.g. ironic distance, words being discussed as words) should be encoded with `<q>`
 * Any words or phrases that are deliberately given rhetorical emphasis should be encoded with `<emph>`
