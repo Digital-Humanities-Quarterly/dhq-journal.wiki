@@ -21,7 +21,7 @@ Site content that should not be indexed:
 - blacklisted files (does not seem that staticSearch currently has this functionality)
 
 Well-formedness discoveries:
-* The University of Victoria Project Endings’ Static Search system (which I have been calling “uvepss” in our repo) seems to read _all_ files that have “htm” in the name, and requires that each be well-formed XHTML5.
+* The University of Victoria Project Endings’ Static Search system (which is abbreviated “uvepss” in filenames our repo) seems to read _all_ files that have “htm” in the name, and requires that each be well-formed XHTML5.
 * Just under a dozen .html files in our repo end in “.html” but are *not* well-formed XHTML5. (Listed in #collaberative-development Slack channel.)
 * Files are tested using Ant `<xmlvalidate lenient="true">`, and interestingly that finds a file that has whitespace _before_ a DOCTYPE declaration (and no XML declaration) ill-formed. But it turns out we had 1 and only 1 such file, and do not need it anymore, so Syd deleted it (in the static_site_for_uvepss_generation branch).
 
