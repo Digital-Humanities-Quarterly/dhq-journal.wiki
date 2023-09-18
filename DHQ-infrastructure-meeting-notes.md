@@ -1,3 +1,22 @@
+# Meeting notes 2023-09-18
+## Attendees
+- Syd Bauman
+- Julia Flanders
+- Joel Lee
+
+## Updates
+- generated a sorted list of recommended articles to get a reality check on which articles are being over/under-recommended
+- Syd showed us the static search generated index; we made some notes about which files should/shouldn't be indexed (see below)
+
+Site content that should be indexed:
+- article XML files
+- issue indexes
+- maybe site content?
+
+Site content that should not be indexed:
+- contents of resource directories
+- maybe site content?
+
 # Meeting notes 2023-08-07
 ## Attendees
 - Syd Bauman
