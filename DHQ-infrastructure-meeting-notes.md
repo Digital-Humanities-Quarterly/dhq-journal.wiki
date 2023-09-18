@@ -7,15 +7,18 @@
 ## Updates
 - generated a sorted list of recommended articles to get a reality check on which articles are being over/under-recommended
 - Syd showed us the static search generated index; we made some notes about which files should/shouldn't be indexed (see below)
+- discussed details of Syd's well-formedness profiling
 
 Site content that should be indexed:
 - article XML files
-- issue indexes
+- issue bios and indexes
 - maybe site content?
+- whitelisted files (need to add this functionality)
 
 Site content that should not be indexed:
 - contents of resource directories
 - maybe site content?
+- blacklisted files (need to add this functionality)
 
 # Meeting notes 2023-08-07
 ## Attendees
