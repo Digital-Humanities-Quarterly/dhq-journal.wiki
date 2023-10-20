@@ -173,8 +173,11 @@ The `<hi>` element is a fall-back element used to apply necessary formatting tha
 * smcaps
 * subscript
 * superscript
+* underline
 
-No other values have any processing attached to them at this time.
+No other values have any processing attached to them at this time. For unusual styling that is not supported by our regular rendition, we can use @style with CSS, e.g.:
+
+`<hi style="color:red;">`
 
 #### name `<name>` 
 
