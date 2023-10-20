@@ -4,6 +4,14 @@ DHQ uses a customization of the [TEI Guidelines](https://tei-c.org/release/doc/t
 * to focus on features that will either support the fundamental requirements of making the article legible, or support some potential analysis (such as a study of citation patterns).
 
 # Workflow for Encoding
+## Create an Entry in the TOC
+DHQ's encoding is tracked through the toc.xml file which is stored in GitHub in the toc directory. Near the top of that file is a section for "Current encoding in progress", followed by the encoding queue of articles that are ready to be encoded. When an article is accepted for publication, it is added (by whoever accepts it) to the encoding queue. 
+
+To begin encoding an article:
+* create an entry in the "Current encoding section" by adding an `<item>` element with the appropriate DHQ ID and an accompanying comment indicating the author name, the OJS number, and the current encoder's name. You will need to know the DHQ ID (so you should create a new directory in the articles folder in GitHub, using the next ID number in the sequence).
+* remove the article from the encoding queue (so that no one else accidentally starts working on it)
+* save the toc.xml file and commit/push to GitHub
+
 ## Creating the XML File
 There are two ways to create the initial XML file for DHQ article. When first learning the process, we recommend encoding entirely by hand since it gives more exposure to the markup:
 * Make sure your local GitHub repository is up to date
