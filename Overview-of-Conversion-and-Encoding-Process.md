@@ -16,7 +16,7 @@ For more routine encoding, we make use of the [TEIGarage](https://teigarage.tei-
 * Make sure your local GitHub repository is up to date.
 * Check the articles directory to identify the next number in the series (e.g. 000678) and create a folder with that number on your local computer.
 * Download the article manuscript from OJS, and upload it to the TEIGarage interface: click "Documents" and choose the appropriate input format (probably Microsoft Word .docx) and output format (TEI P5 XML Document), and then upload the article manuscript and click "Convert". TEIGarage will download the converted file to your computer.
-* Open the converted XML file in Oxygen, and then run the "post-Oxgarage_conversion" transformation scenario. This will remove a lot of unnecessary markup and add the DHQ TEI header and metadata boilerplate.
+* Open the converted XML file in Oxygen, and then run the "convert_tei2dhq" transformation scenario. This will remove a lot of unnecessary markup and add the DHQ TEI header and metadata boilerplate. If the author has used the DHQ MS Word authoring template, this transformation will create markup for common elements including `div`, `head`, `emph`, `term`, and `title`. If the article includes embedded Zotero references, this transformation will also create encoding for pointers and bibliographic citations.
 * Save the file into the folder you created (e.g. 000678) with the appropriate filename (e.g. 000678.xml).
 * Commit your changes and push them to GitHub.
 
