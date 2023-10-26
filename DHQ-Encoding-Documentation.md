@@ -492,6 +492,17 @@ To identify a given row as a header row (or to identify a given cell as a label 
    <cell role="label">
 <row>
 ```
+
+To control the width of the columns, in case the default widths are unsuitable for some reason (for instance if a column has a very long and wordy heading but the values are short), use the `@style` attribute on the columns in the first `<row>` element and indicate the percentage of the total width that each column should occupy. You will need to specify the widths of all columns, and the percentages must add up to 100%:
+
+```
+                     <row>
+                         <cell role="label" style="width: 10%">Folksonomic Metadata</cell>
+                         <cell role="label" style="width: 10%">Score (Voorbij and Kipp Scale)</cell>
+                         <cell role="label" style="width: 80%">Notes</cell>
+                     </row>
+```
+
 To enable a cell to span across multiple columns, use the `@cols` attribute and the number of columns to be spanned. This will reduce the number of `<cell>` elements in that row; so if a table has (for example) six columns and one of them needs to span three columns, the enclosing `<row>` should have only four `<cell>` elements.
 
 ```<row>
