@@ -1,7 +1,7 @@
 [![](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/common/images/dhqlogo.png)](http://www.digitalhumanities.org/dhq/)
 
 # Encoding Resources
-[Overview of Conversion and Encoding Process](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Getting-Started)
+[Overview of Conversion and Encoding Process](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Overview-of-Conversion-and-Encoding-Process)
 
 [Anatomy of a DHQ Article](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Anatomy-of-a-DHQ-Article)
 
