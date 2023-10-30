@@ -1,8 +1,25 @@
+# Meeting notes 2023-109-30
+## Attendees
+- Syd Bauman
+- Julia Flanders
+- Joel Lee
+- Ash Clark
+- Hoyeol Kim
+- John Walsh
+
+## Updates
+- This was kind of a catch-up meeting, esp. on where we stand with static site generation.
+- Syd continues to investigate UVic's static search.
+- John needs to implement relative URLs in existing DHQ->HTML XSLT code to support a working site on users' local machines. Currently hard-coded links requires site to be hosted on server for everything to work.
+- Joel showed a mock-up of keyword display (below abstract in article view).
+- We established a tentative timeline to wrap-up major tasks in static site generation by Dec. 31 2023 and to final testing and tweaks and roll out new site to public in Q1 2024.
+
 # Meeting notes 2023-09-18
 ## Attendees
 - Syd Bauman
 - Julia Flanders
 - Joel Lee
+- John Walsh
 
 ## Updates
 - generated a sorted list of recommended articles to get a reality check on which articles are being over/under-recommended
