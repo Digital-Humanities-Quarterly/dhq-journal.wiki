@@ -11,7 +11,7 @@ In order to run an Ant build, you will first need to have Ant installed. If you 
 
 You should check to see if you already have Ant installed by running `ant -version` from your Terminal. If Ant is installed, you should see a message that includes the version number and compilation date of your copy of Ant. If Ant is *not* installed, the Terminal will report that the command was not found.
 
-If you are on a Linux computer, search your package manager for the `ant` package. If it is not available, you may have to install Ant using one of the other methods described below.
+If you are on a Linux computer, you can likely install `ant` from your distribution’s package manager. If the `ant` package is not available, you may have to install Ant using one of the other methods described below.
 
 If you are on a Mac or using Linux, you can obtain Ant through the [Homebrew package manager](https://brew.sh/). Once Homebrew is installed, you can run `brew install ant` from the command line.
 
@@ -20,13 +20,15 @@ To install Ant from a binary distribution, you can obtain a copy of the current 
 
 ## Using Ant for DHQ
 
-This is an overview on how to use Ant. More specific workflows are covered later in this document.
+This is an overview on how to use Ant with DHQ’s build file. More specific use cases are covered in the [“Build targets” section](#build-targets).
 
-An Ant [build file](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/static_site_generation/build.xml) lists various `<target>`s, each of which represents a separate workflow you might employ. If you do not name the `<target>` you want to execute, Ant will run the target named in the `default` attribute on `<project>`, around line 1. In the DHQ’s build file, the default build target is `previewArticle`, which generates HTML for proofing an article.
+An Ant [build file](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/static_site_generation/build.xml) lists various `<target>`s, each of which represents a separate workflow you might employ. If you do not name the `<target>` you want to execute, Ant will run the target named in the `default` attribute on `<project>`, found at the top of the file.
+
+In the DHQ’s build file, the default build target is `previewArticle`, which generates HTML for proofing an article.
 
 ### Running Ant from the command line
 
-First, navigate to your local copy of the DHQ repository. For example:
+First, navigate to your local copy of the DHQ repository, where `build.xml` lives. For example:
 
 ```shell
 cd /Users/aclark/Documents/DHQ/dhq-journal
@@ -42,11 +44,7 @@ You can either:
 - omit `[target]` to run the default build target, `previewArticle`; *or*
 - replace `[target]` with the name of the build target you would like to use instead.
 
-For a list of DHQ’s `<target>s`, you can run
-
-```shell
-ant help
-```
+For a list of DHQ’s `<target>s`, you can run `ant help`, or check out the descriptions in the [“Build targets” section](#build-targets) of this document.
 
 
 #### Ant with Saxon for XSL transformations
@@ -66,7 +64,7 @@ ant -lib common\lib [target]
 The DHQ build file checks to make sure that Saxon is available before attempting to run any XSLT stylesheets. If you forget the `-lib common/lib` argument, don’t worry! Ant will put out a message describing the right command to use for your operating system.
 
 
-#### Ant with pre-set properties
+#### Setting property values ahead of time
 
 Some of DHQ’s build targets will ask you to define some value to be used in processing. By default, these targets will provide a prompt where you will type or paste in the value you want. However, you can also provide these values ahead of time using this format:
 ```shell
@@ -98,9 +96,23 @@ ant -lib common/lib -Darticle.id=000668 previewArticle
 
 *TO DO*
 
+
 ***
 
 ## Build targets
+
+DHQ’s build file contains these primary targets:
+
+- `help`: Describe the Ant command format and the primary build targets in depth.
+- `previewArticle`: Create an HTML preview version of a single article.
+- `zipPreviewArticle`: Create a ZIP file which contains the HTML preview for a single article, as well as the separate assets.
+- `generateIssues`: Generate static HTML versions of the DHQ issues and their articles, using XSLT on `toc.xml`.
+- `generateSite`: Run `generateIssues`, then generate a full static copy of DHQ intended for the DHQ server.
+
+The default target is `previewArticle`.
+
+Excepting `help`, each of the above targets relies on XSLT processing, and so, they require the Saxon processor and its dependencies to be on the classpath when Ant is called. If these resources are missing, Ant will stop and [provide instructions for running the build with Saxon](#ant-with-saxon-for-xsl-transformations).
+
 
 ### Getting an article preview
 
