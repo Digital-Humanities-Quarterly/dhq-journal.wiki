@@ -1,7 +1,3 @@
-# DHQ Static Site Generation
-
-<!-- Intro describing what this accomplishes -->
-
 DHQ’s static site processes are driven by the build tool [Apache Ant](https://ant.apache.org/manual/index.html). When you run Ant, it will look for a `build.xml` file in your current directory, and use the “targets” defined in that file to execute a series of tasks. [DHQ’s build file](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/static_site_generation/build.xml) can be found in the main directory of the repository, along with the [modifiable properties](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/static_site_generation/build-properties.xml) defined by DHQ.
 
 ## Page contents
