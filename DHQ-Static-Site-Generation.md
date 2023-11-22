@@ -105,7 +105,7 @@ DHQ’s build file contains these primary targets:
 
 - `help`: Describe the Ant command format and the primary build targets in depth.
 - `previewArticle`: Create an HTML preview version of a single article.
-- `zipPreviewArticle`: Create a ZIP file which contains the HTML preview for a single article, as well as the separate assets.
+- `zipPreviewArticle`: Create a ZIP file which contains the HTML preview for a single article, as well as the site and article assets (CSS, JS, images).
 - `generateIssues`: Generate static HTML versions of the DHQ issues and their articles, using XSLT on `toc.xml`.
 - `generateSite`: Run `generateIssues`, then generate a full static copy of DHQ intended for the DHQ server.
 
@@ -125,11 +125,6 @@ The `previewArticle` target assumes that you are proofing locally. When you run 
 The `zipPreviewArticle` target is very similar in that it also stores HTML into the `dhq-preview` directory. However, Ant will also create a ZIP file containing this HTML and all of the CSS, Javascript, and images necessary to view the article on its own, without the surrounding DHQ architecture. Note that the HTML file inside `dhq-preview` will look broken when viewed in a browser. To fully preview the article from your own browser, you should either extract the contents of the ZIP file, or use the `previewArticle` target to replace the HTML file with a working version.
 
 
-### Generating a full static copy of DHQ
+### Generating a static copy of the DHQ site
 
 
-
-<!--
-Other possible sections: 
-  comparison with old system, 
-  inconsistencies -->
