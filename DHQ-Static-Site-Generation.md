@@ -29,6 +29,7 @@ DHQ’s static site processes are driven by the build tool [Apache Ant](https://
 </ol>
 </nav>
 
+
 ## Installing Ant
 
 In order to run an Ant build, you will first need to have Ant installed. If you only plan to run Ant through the oXygen editor, you don’t have to do anything special — oXygen comes bundled with Ant and will be able to process your build file without any additional installation from you. If you plan to run Ant through the Terminal (command line), however, please keep reading.
@@ -151,4 +152,21 @@ The `zipPreviewArticle` target is very similar in that it also stores HTML into 
 
 ### Generating a static copy of the DHQ site
 
+The `generateIssues` and `generateSite` build targets work together to generate a full, static copy of the DHQ website. As part of these targets, Ant sets up a new directory “dhq-static” *next to* the `dhq-journal` repository. By the end of the process, the new folder will contain a full copy of the DHQ website at `dhq-static/dhq/`, and a compressed copy at `dhq-static/dhq.zip`.
 
+It is worth mentioning that this static version of the site is not a *standalone* version of the site. Every page depends upon CSS and Javascript assets served from `/dhq/`, and as such, the static site can only be fully proofed when stored on a server in the `dhq` directory, e.g. `http://digitalhumanities.org/dhq/`. This is a known weakness in the static site building process, and one we hope to fix soon.
+
+Since `generateSite` runs the `generateIssues` target, you will likely find that running `generateSite` alone will serve your needs. You may wish to run `generateIssues` on its own in order to test changes to the XSLT stylesheets, however.
+
+The full static site generation process (`generateSite`) looks like this:
+
+1. Run the `generateIssues` target, which:
+    1. creates a `dhq-static` directory _next to_ the journal repository;
+    2. generates issue indexes, contributor bios, and article HTML in the expected `dhq/vol/#/#/` directory structure in the static directory; and
+    3. generates a map of files from an article’s resources in the `articles` directory, to be copied to the appropriate `dhq/vol/#/#/######` directory within the DHQ site hierarchy.
+2. Run the `generateSite` target, which:
+    1. copies article resources into the expected `dhq/vol/#/#/######` directories;
+    2. copies submissions text files and most web assets (excluding `lib` and `tests`);
+    3. transforms the test file to create `starter.html` in the static directory;
+    4. generates full HTML pages from the snippets in the `about`, `contact`, `news`, `people`, and `submissions` folders; and
+    5. compresses the contents of `dhq-static/dhq/` into `dhq-static/dhq.zip`.
