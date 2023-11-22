@@ -116,8 +116,17 @@ Excepting `help`, each of the above targets relies on XSLT processing, and so, t
 
 ### Getting an article preview
 
+You can generate an HTML version of a specific article with the `previewArticle` and `zipPreviewArticle` targets.
+
+Both of these targets require you to provide a six-digit ID for the article you want to preview. If you are using the command line, you can let Ant prompt you for this ID, or you can [set the property `article.id` as part of your Ant command](#setting-property-values-ahead-of-time).
+
+The `previewArticle` target assumes that you are proofing locally. When you run this build, Ant will create a directory called “dhq-preview” inside your copy of the DHQ repository. An HTML representation of the article will be stored there. When you open the HTML in your browser, you should be able to see the article displayed as if it was part of the DHQ website.
+
+The `zipPreviewArticle` target is very similar in that it also stores HTML into the `dhq-preview` directory. However, Ant will also create a ZIP file containing this HTML and all of the CSS, Javascript, and images necessary to view the article on its own, without the surrounding DHQ architecture. Note that the HTML file inside `dhq-preview` will look broken when viewed in a browser. To fully preview the article from your own browser, you should either extract the contents of the ZIP file, or use the `previewArticle` target to replace the HTML file with a working version.
+
 
 ### Generating a full static copy of DHQ
+
 
 
 <!--
