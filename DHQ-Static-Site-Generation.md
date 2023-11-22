@@ -4,6 +4,30 @@
 
 DHQ’s static site processes are driven by the build tool [Apache Ant](https://ant.apache.org/manual/index.html). When you run Ant, it will look for a `build.xml` file in your current directory, and use the “targets” defined in that file to execute a series of tasks. [DHQ’s build file](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/static_site_generation/build.xml) can be found in the main directory of the repository, along with the [modifiable properties](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/static_site_generation/build-properties.xml) defined by DHQ.
 
+## Page contents
+
+<nav>
+<ol>
+  <li><a href="#installing-ant">Installing Ant</a></li>
+  <li><a href="#using-ant-for-dhq">Using Ant for DHQ</a>
+    <ol>
+      <li><a href="#running-ant-from-the-command-line">Running Ant from the command line</a>
+        <ol>
+          <li><a href="#ant-with-saxon-for-xsl-transformations">Ant with Saxon for XSL transformations</a></li>
+          <li><a href="#setting-property-values-ahead-of-time">Setting property values ahead of time</a></li>
+        </ol>
+      </li>
+      <li><a href="#running-ant-from-oxygen">Running Ant from oXygen</a> (To do)</li>
+    </ol>
+  </li>
+  <li><a href="#build-targets">Build targets</a>
+    <ol>
+      <li><a href="#getting-an-article-preview">Getting an article preview</a></li>
+      <li><a href="#generating-a-static-copy-of-the-dhq-site">Generating a static copy of the DHQ site</a></li>
+    </ol>
+  </li>
+</ol>
+</nav>
 
 ## Installing Ant
 
