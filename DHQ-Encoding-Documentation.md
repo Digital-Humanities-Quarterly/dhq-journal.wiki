@@ -392,7 +392,7 @@ Figures are encoded with the `<figure>` element. It contains several child eleme
 
 Each `<figure>` element should carry a unique identifier (`@xml:id)` to permit cross-referencing. The value of the identifier should be &quot;figure01&quot;, &quot;figure02&quot;, etc. for ease of proofreading.
 
-To control the size of a figure, the height should be specified on the `<graphic>` element (see below).
+If necessary, to control the size of a figure in the article display, the height can be specified on the `<graphic>` element (see below).
 
 Image files should be named figure01.jpg (etc.).
 
@@ -409,7 +409,7 @@ The description should convey the image’s meaning or purpose in the context of
 
 #### graphic `<graphic>` 
 
-The `<graphic>` element is an empty element; it carries a `@url` attribute that points to the relevant image file. It should use a relative path and point to the resources directory for the article, as in the example below. To control the size of the image, use the `@style` attribute and include a CSS height property with a value that gives the number of pixels, as in the example below.
+The `<graphic>` element is an empty element; it carries a `@url` attribute that points to the relevant image file. It should use a relative path and point to the resources directory for the article, as in the example below. If necessary to control the size of the image, use the `@style` attribute and include a CSS height property with a value that gives the number of pixels, as in the example below.
 ```
 <graphic url="resources/images/figure01.jpg" style="height: 100px;">
 ```
