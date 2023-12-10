@@ -58,8 +58,8 @@ The main content of a DHQ article is contained within the `<text>` element. With
 
 In a short article with no internal subdivisions, the body element may simply contain paragraphs and paragraph-level things. In longer articles containing multiple sections, the individual sections are encoded with `<div>`. The `<div>` element should not be used if there are no internal subdivisions.
 
-* *Appendices* should be encoded with `<div>`, with an in-text heading of "Appendix" where `@type="appendix"`.
-* *Acknowledgements* should be encoded as the final `<div>` within `<body>`, with an in-text heading of "Acknowledgements" where `@type="appendix"`.
+* *Appendices* should be encoded with `<div type="appendix>`, with an in-text heading of "Appendix".
+* *Acknowledgements* should be encoded as the final `<div>` within `<body>`, with a `@type="appendix"` and an in-text heading of "Acknowledgements".
 
 #### floatingText `<floatingText>` 
 
