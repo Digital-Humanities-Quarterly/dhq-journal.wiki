@@ -124,7 +124,7 @@ The `<emph>` element is used to encode words and phrases that are intended to be
 
 #### foreign `<foreign>` 
 
-The `<foreign>` element is used to encode words and phrases that are in a language other than that of the surrounding text. It carries an `@xml:lang` attribute which should always be used to indicate what language its contents are in. The values for the `@xml:lang` attribute are two-letter language tag as follows:
+The `<foreign>` element is used to encode words and phrases that are in a language other than that of the surrounding text when it is not possible to encode this using a more semantically appropriate element. If any element other than `<foreign>` can be used with an `@xml:lang` attribute, that is preferable. That being said, `<foreign>` also carries an `@xml:lang` attribute which should always be used to indicate what language its contents are in. The values for the `@xml:lang` attribute are two-letter language tag as follows:
 
 | Language | Tag |
 | :-- | :--: |
