@@ -470,7 +470,7 @@ The `<list>` element is used to encode lists of all kinds. It contains one or mo
 
 * &quot;ordered&quot;: generates numbered labels
 * &quot;unordered&quot;: generates bullet labels
-* &quot;gloss&quot;: formats the contents of label
+* &quot;gloss&quot;: formats the contents of label (`<label>` elements are nested within an `<item>` element)
 * &quot;simple&quot;: no labels at all
 
 #### tables: `<table>`, `<row>`, `<cell>` 
