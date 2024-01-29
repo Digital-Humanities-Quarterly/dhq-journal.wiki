@@ -1,4 +1,4 @@
-# Meeting notes 2023-109-30
+# Meeting notes 2023-10-30
 ## Attendees
 - Syd Bauman
 - Julia Flanders
