@@ -288,11 +288,11 @@ The `<quote>` element is used for quotations of material from outside the text (
 
 #### cit `<cit>` 
 
-The `<cit>` element is used to represent complete citation: a quotation and the source from which it is taken. It groups together a `<quote>` element and some form of bibliographic reference.
+The `<cit>` element is used to represent complete citation: a quotation and the source from which it is taken. It groups together a `<quote>` element and some form of bibliographic reference. In principle, this element could be used wherever a `<quote>` and a `<ptr>` are paired. However, that creates more encoding work than DHQ can handle at present. Currently we limit our use of `<cit>` to block quotations, where it ensures that the `<ptr>` will be grouped visually with the quotation.
 
 * In simple cases, the bibliographic reference should be encoded with `<ptr>`
 * If the wording of the reference is distinctive and needs to be preserved, it should be encoded with `<ref>`.
-* If the wording of the reference includes material that should not be included in the link, it should be encoded with `<dhq:citRef>` (see below), which contains a `<ref>` or `<ptr>` plus text content.
+* If the wording of the reference includes material that should not be included in the link, it should be encoded with `<ref>`.
 
 In all cases, the `@target` attribute of `<ref>` or `<ptr>` points to the `@xml:id` of a `<bibl>` element in the `<listBibl>` at the end of the document. In rare cases, a `<ref>` may simply contain a brief citation without pointing to a `<bibl>` (for instance, if the quotation is from a famous speech or other non-bibliographic source), in which case `<ref>` should carry a `@type` attribute with the value `"offline"`.
 
