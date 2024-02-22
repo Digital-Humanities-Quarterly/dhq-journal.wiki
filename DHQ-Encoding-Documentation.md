@@ -193,6 +193,13 @@ The `<q>` element is used to represent words or phrases (other than technical te
 
 The `<q>` element should only be used in cases where neither `<quote>`, `<said>`,  or  `<term>` is appropriate.
 
+#### word `<word>`
+The `<word>` element is used when an author is talking about a specific word, phrase, or group of words. It differs from `<term>` below in that it is typically not a technical usage, and it differs from `<emph>` in that it does not serve as a form of rhetorical emphasis. Because this explanation is necessarily somewhat self-referential and can be hard to parse, consider this example:
+> ...and so in our project, _satrically_, _earnestly_, and _playfully_ are modes of expression...
+
+Each of the italicized words above should be wrapped in a `<word>` element since the author is talking about the word "playfully," rather than using it in a normal pattern of speech. `<word>` can also be useful when authors refer to snippets of their own text within an article itself, since this isn't a quotation:
+> ...in the above passage _ils_ represents a confusing addition to the line, since the French plural is used, despite the poem's subject being singular...
+
 #### term `<term>` 
 
 The `<term>` element is used for technical terms, and is displayed with italics (if an author's manuscript has included words which function as technical terms, but has distinguished them via scare quotes, we regularize this to be italics). Any time an author has distinguished a technical term in their manuscript by rendition, we use `<term>` to distinguish it in print. This means that encoders should only mark technical terms when the piece's author did, we do not mark every instance of the term if the original author did not. In the future this element may serve as the basis for a DHQ glossary. Authors wishing to encode terms are free to do so.
