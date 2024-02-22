@@ -195,7 +195,7 @@ The `<q>` element should only be used in cases where neither `<quote>`, `<said>`
 
 #### term `<term>` 
 
-The `<term>` element is used for technical terms, which will typically be displayed with italics. In the future this element may serve as the basis for a DHQ glossary. Authors wishing to encode terms are free to do so.
+The `<term>` element is used for technical terms, and is displayed with italics (if an author's manuscript has included words which function as technical terms, but has distinguished them via scare quotes, we regularize this to be italics). Any time an author has distinguished a technical term in their manuscript by rendition, we use `<term>` to distinguish it in print. This means that encoders should only mark technical terms when the piece's author did, we do not mark every instance of the term if the original author did not. In the future this element may serve as the basis for a DHQ glossary. Authors wishing to encode terms are free to do so.
 
 #### title `<title>` 
 
@@ -203,13 +203,11 @@ The `<title>` element is used to encode the titles of works discussed or cited i
 
 The `@rend` attribute on title may take one of three values:
 
-* italic (for books, journals, and other standalone works such as works of e-literature
+* italic (for books, journals, and other standalone works such as works of e-literature, works of art, etc.)
 * quotes (for journal articles, individual chapters or sections of larger works)
 * none (for conferences, interviews, book series, and other titles that require no formatting)
 
 For foreign-language titles, the `<title>` element should carry an `@xml:lang` attribute indicating what language the title is in. If the title is followed by a transliteration (for instance, a Chinese-language title in both roman alphabet and Chinese characters), each title should be enclosed in a separate `<title>` element.
-
-In addition, for articles that are discussing markup or programming, the following additional elements may be useful.
 
 ### Elements for Representing Markup and Code Samples 
 
