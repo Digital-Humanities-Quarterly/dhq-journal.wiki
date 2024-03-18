@@ -194,11 +194,16 @@ The `<q>` element is used to represent words or phrases (other than technical te
 The `<q>` element should only be used in cases where neither `<quote>`, `<said>`,  or  `<term>` is appropriate.
 
 #### word `<word>`
-The `<word>` element is used when an author is talking about a specific word, phrase, or group of words. It differs from `<term>` below in that it is typically not a technical usage, and it differs from `<emph>` in that it does not serve as a form of rhetorical emphasis. Because this explanation is necessarily somewhat self-referential and can be hard to parse, consider this example:
+The `<word>` element is used when an author is talking about a specific word, phrase, or group of words. Consider this example:
 > ...and so in our project, _satrically_, _earnestly_, and _playfully_ are modes of expression...
 
-Each of the italicized words above should be wrapped in a `<word>` element since the author is talking about the word "playfully," rather than using it in a normal pattern of speech. `<word>` can also be useful when authors refer to snippets of their own text within an article itself, since this isn't a quotation:
-> ...in the above passage _ils_ represents a confusing addition to the line, since the French plural is used, despite the poem's subject being singular...
+Each of the italicized words above should be wrapped in a `<word>` element since the author is talking _about_ the words "satirically," "earnestly," and "playfully," rather than using them in a normal pattern of speech. The example above would be encoded like this:
+```
+...and so in our project, <word>satirically</word>, <word>earnestly</word>, and <word>playfully</word> are modes of expression...
+```
+
+We regularize this type of usage to be in italics for the journal, even if the author's original manuscript sets it off with a different reditional distinction (e.g., scare quotes, bolding, underlining, etc.). `<word>` differs from `<term>` below in that it is typically not a technical usage, and it differs from `<emph>` in that it does not serve as a form of rhetorical emphasis. In addition to talking about words or phrases like in the first example, `<word>` can also be useful when authors refer to snippets of their own text within their article itself, since this isn't a quotation. Here's an example where "ils" would be wrapped in a `<word>` element:
+> ...in the above passage _ils_ represents a confusing addition to the poetic line, since the French plural is used, despite the poem's subject being singular...
 
 #### term `<term>` 
 
