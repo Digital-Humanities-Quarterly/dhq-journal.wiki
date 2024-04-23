@@ -3,30 +3,53 @@ DHQ uses a customization of the [TEI Guidelines](https://tei-c.org/release/doc/t
 * to focus the encoding on the _function_ of specific textual features, and to handle the _styling and presentation_ of those features through stylesheets. As a result, the encoding is generally very consistent from article to article, and there aren't many opportunities for fine-tuning the appearance of the article, or controlling things like precise positioning of images. 
 * to focus on features that will either support the fundamental requirements of making the article legible, or support some potential analysis (such as a study of citation patterns).
 
+# Finding an Article to Encode
+DHQ's encoding is tracked in the Table of Contents file (`tox.xml`), which is stored in the .../toc directory. Near the top of that file is a section titled **ENCODING QUEUE**, followed by a list of articles that are ready to be encoded (and a list of Special Issue articles occasionally). When an article is accepted for publication in OJS, it is added (by whoever accepts it) to the encoding queue. When an article enters the encoding process, its entry in the encoding queue is moved to the **ENCODING IN PROGRESS & INTERNAL PREVIEW** section of the toc and the encoder completes the steps in the section below.
+
 # Workflow for Encoding
-## Create an Entry in the TOC
-DHQ's encoding is tracked through the toc.xml file which is stored in GitHub in the toc directory. Near the top of that file is a section for "Current encoding in progress", followed by the encoding queue of articles that are ready to be encoded. When an article is accepted for publication, it is added (by whoever accepts it) to the encoding queue. 
+(Before beginning, **make sure that you have enough time to complete Steps 1–3** in one sitting.)
+## 1. Consult the TOC
+Before encoding any article, you should open the TOC and locate the **ENCODING IN PROGRESS & INTERNAL PREVIEW** section.
+* In this file is where articles are given their unique article ID numbers. These are always six digits long (including preceding zeros) and should increase sequentially without skipping any numbers.
+* Look through the entire section, find the highest current value, add one, and make note of this new ID number somewhere. (**DO NOT edit the TOC yet**).
 
-To begin encoding an article:
-* create an entry in the "Current encoding section" by adding an `<item>` element with the appropriate DHQ ID and an accompanying comment indicating the author name, the OJS number, and the current encoder's name. You will need to know the DHQ ID (so you should create a new directory in the articles folder in GitHub, using the next ID number in the sequence).
-* remove the article from the encoding queue (so that no one else accidentally starts working on it)
-* save the toc.xml file and commit/push to GitHub
+## 2. Create a New Article Directory and XML File
+In the .../articles directory, **create a folder** and name it the new ID number you've just made note of (e.g. 000789).
 
-## Creating the XML File
-There are two ways to create the initial XML file for DHQ article. When first learning the process, we recommend encoding entirely by hand since it gives more exposure to the markup:
-* Make sure your local GitHub repository is up to date
-* Check the articles directory to identify the next number in the series (e.g. 000678) and create a folder with that number
-* Open the dhq-tei_template.xml file (in the templates directory) and save a copy into your new folder with the appropriate filename (e.g. 000678.xml)
-* Commit your changes and push them to GitHub
-* Download the article manuscript from OJS, and work your way through the article, copying and pasting the content into the appropriate XML element in the encoding file. (See below for encoding guidance.)
+There are two ways to create the initial XML file for DHQ article. When first encoding, we recommend following the instructions to [encode by hand](#encoding-by-hand) because it gives a greater exposure to markup in XML. For more regular encoding, follow the instructions to [encode with the conversion utility](#encoding-with-conversion-utility).
 
-For more routine encoding, we make use of the [TEIGarage](https://teigarage.tei-c.org) automated conversion utility:
-* Make sure your local GitHub repository is up to date.
-* Check the articles directory to identify the next number in the series (e.g. 000678) and create a folder with that number on your local computer.
+### Encoding by Hand
+* Open the `dhq-tei_template.xml file` (in the .../article/templates directory)
+* Save a copy into your new folder with the appropriate filename (e.g. 000789.xml)
+* Open the file with Oxygen and navigate to the `<publicationStmt>` element
+* Find this element `<idno type="DHQarticle-id">` and **add the new ID number** after the ">" (you can delete the comment if desired)
+* Save the file again
+* Do not continue encoding yet, proceed to [Step 3](#3-edit-the-toc)
+
+### Encoding with Conversion Utility
+* Navigate to the [TEIGarage](https://teigarage.tei-c.org) automated conversion utility
 * Download the article manuscript from OJS, and upload it to the TEIGarage interface: click "Documents" and choose the appropriate input format (probably Microsoft Word .docx) and output format (TEI P5 XML Document), and then upload the article manuscript and click "Convert". TEIGarage will download the converted file to your computer.
-* Open the converted XML file in Oxygen, and then run the "convert_tei2dhq" transformation scenario. This will remove a lot of unnecessary markup and add the DHQ TEI header and metadata boilerplate. If the author has used the DHQ MS Word authoring template, this transformation will create markup for common elements including `div`, `head`, `emph`, `term`, and `title`. If the article includes embedded Zotero references, this transformation will also create encoding for pointers and bibliographic citations.
-* Save the file into the folder you created (e.g. 000678) with the appropriate filename (e.g. 000678.xml).
-* Commit your changes and push them to GitHub.
+* Open the converted XML file in Oxygen, and then run the "convert_tei2dhq" transformation scenario. (This will remove a lot of unnecessary markup and add the DHQ TEI header and metadata boilerplate. If the author has used the DHQ MS Word authoring template, this transformation will create markup for common elements including `div`, `head`, `emph`, `term`, and `title`. If the article includes embedded Zotero references, this transformation will also create encoding for pointers and bibliographic citations.)
+> After running this transformation scenario, return to the "wrench and play button" icon and un-check the checkbox next to it, click save and close. If you don't un-check this option, you may accidentally overwrite your own work later (ask me how I know!)
+> 
+* Save the converted file into your new folder with the appropriate filename (e.g. 000789.xml)
+* Navigate to the `<publicationStmt>` element
+* Find this element `<idno type="DHQarticle-id">` and **add the new ID number** after the ">" (you can delete the comment if desired)
+* Save the file again
+* Do not begin encoding yet, proceed to [Step 3](#3-edit-the-toc)
+
+## 3. Edit the TOC
+Return to the TOC, locate the **ENCODING IN PROGRESS & INTERNAL PREVIEW** section and complete the following steps.
+* Create a new empty `<item/>` element with an @id attribute whose value is the new article's ID number (e.g. `<item id="000789"/>`)
+* Add a comment next to the `<item/>` element which contains the author's last name, the article's OJS number, and your name with an encoding status
+* Save and close the TOC file
+* Commit your changes and push to GitHub
+* (Optionally) send a message on Slack letting other encoders know you've claimed a new article ID
+
+# 4. Encode your Article
+> Stop, did you complete Step 3 *and* push your changes to GitHub yet?
+
+If you are encoding by hand, you will need to download the article manuscript from OJS and open it. You will use this to copy and paste content into XML elements as you encode the article. If you are encoding with a converted file, you still will likely find it very handy to open the original manuscript file.
 
 ## The Markup Process
 Whichever approach you used to create the initial file, the goals of the markup process are the same, but the actual work flow may be different:
