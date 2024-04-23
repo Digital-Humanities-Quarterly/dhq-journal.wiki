@@ -46,7 +46,7 @@ Return to the TOC, locate the **ENCODING IN PROGRESS & INTERNAL PREVIEW** sectio
 * Commit your changes and push to GitHub
 * (Optionally) send a message on Slack letting other encoders know you've claimed a new article ID
 
-# 4. Encode your Article
+## 4. Encode your Article
 > Stop, did you complete Step 3 *and* push your changes to GitHub yet?
 
 If you are encoding by hand, you will need to download the article manuscript from OJS and open it. You will use this to copy and paste content into XML elements as you encode the article. If you are encoding with a converted file, you still will likely find it very handy to open the original manuscript file.
