@@ -58,23 +58,36 @@ The main content of a DHQ article is contained within the `<text>` element. With
 
 In a short article with no internal subdivisions, the body element may simply contain paragraphs and paragraph-level things. In longer articles containing multiple sections, the individual sections are encoded with `<div>`. The `<div>` element should not be used if there are no internal subdivisions.
 
-* *Appendices* should be encoded with `<div type="appendix>`, with an in-text heading of "Appendix".
-* *Acknowledgements* should be encoded as the final `<div>` within `<body>`, with a `@type="appendix"` and an in-text heading of "Acknowledgements".
-
-#### floatingText `<floatingText>` 
-
-To embed a complete embedded text within a DHQ article (for instance, a letter, a game, a poem that does not originate outside the text), use the `<floatingText>` element. Its structure is essentially the same as that of `<text>`. The `<floatingText>` element may go anywhere within `<body>` or `<div>`.
-
 #### div `<div>` 
 
 The `<div>` element is used to represent subdivisions of the text. This element may nest inside itself as necessary to represent nesting subdivisions. A division should begin with a `<head>` and includes one or more paragraphs and other paragraph-level structures (e.g. quotes, lists, figures, examples), or further subdivisions. DHQ does not use any `@type` or `@n` attributes on `<div>`. It is also unnecessary to assign IDs to `<div>` elements unless they are the target of a cross-reference.
 
-Division headings should not consist simply of a number, but should give the reader some idea of the section's topical focus and where the argument is going.
+DHQ's rules for `<div>`:
+* Every `<div>` must contain a `<head>`. If the division does not have a heading (like an untitled introduction, for example) use an empty head element: `<head/>`.
+* Divisions may include *Epigraphs* (short quotation with accompanying citation) following the division heading.
+* *Appendices* should be encoded with `<div type="appendix>`, with an in-text heading of "Appendix".
+* *Acknowledgements* should be encoded as the final `<div>` within `<body>`, with a `@type="appendix"` and an in-text heading of "Acknowledgements".
+* A `<div>` may contain a mix of `<p>` elements and additional sub`<div>` elements, but only if all the `<p>`s precede the `<div>`s, otherwise each `<p>` must be nested within a `<div>`. See this example:
+```
+Acceptable encoding:
+<div>
+  <p>text</p>
+  <div>
+    <p>more text</p>
+    <p>even more text</p>
+  </div>
+</div>
 
-Divisions may also include *epigraphs* (short quotation with accompanying citation) following the division heading.
-
-* *Appendices* should be encoded with `<div>`, with a heading of &quot;Appendix&quot;.<br />
-* *Acknowledgements* should be encoded as the final `<div>` within `<body>`, with a heading of &quot;Acknowledgements&quot;.
+Not allowed:
+<div>
+  <p>text</p>
+  <div>
+    <p>more text</p>
+    <p>even more text</p>
+  </div>
+  <p>later text</p>
+</div>
+```
 
 #### head `<head>` 
 
@@ -91,6 +104,12 @@ The  `<epigraph>` element is used to encode short quoted passages at the start 
    </cit>
 </epigraph>
 ```
+
+#### floatingText `<floatingText>` 
+
+To embed a complete embedded text within a DHQ article (for instance, a letter, a game, a poem that does not originate outside the text), use the `<floatingText>` element. Its structure is essentially the same as that of `<text>`. The `<floatingText>` element may go anywhere within `<body>` or `<div>`.
+
+
 ### Poetry and Drama 
 
 #### lg `<lg>` 
