@@ -14,35 +14,38 @@ When entering article metadata such as author names, author bios, etc., you shou
 * DHQ topic keywords are entered using the pre-set vocabulary as child elements of `<keywords scheme="#dhq_keywords">`
     * Each keyword is entered invididually as a `<term>` element where `@corresp` is equal to the `@xml:id` of the related keyword `<category>` as [laid out in the Topic Keywords description](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Topic-Keywords).
 * Here is an example of encoding both types of keywords:
-```<profileDesc>
-			<langUsage>
-				<language ident="en" extent="original"/>
-				<!--add <language> with appropriate @ident for any additional languages-->
-			</langUsage>
-			<textClass>
-				<keywords scheme="#dhq_keywords">
-					<!--Authors may suggest one or more keywords from the DHQ keyword list,
-					visible at http://www.digitalhumanities.org/dhq/taxonomy.xml;
-					these may be supplemented or modified by DHQ editors-->
-					<term corresp="#data_analytics"/>
-					<term corresp="#data_visualization"/>
-					<term corresp="#corpora"/>
-					<term corresp="#nlp"/>
-					<term corresp="#project_management"/>
-					<term corresp="#project_report"/>
-					<term corresp="#tools"/>
-				</keywords>
-				<keywords scheme="#authorial_keywords">
-					<!--Authors may include one or more keywords of their choice-->
-					<list type="simple">
-						<item>text mining</item>
-						<item>digital archives</item>
-						<item>topic modeling</item>
-						<item>word embeddings</item>
-						<item>corpus exploration</item>
-						<item>visualizations</item>
-					</list>
-				</keywords>
+```
+<profileDesc>
+	<langUsage>
+		<language ident="en" extent="original"/>
+		<!--add <language> with appropriate @ident for any additional languages-->
+	</langUsage>
+	<textClass>
+		<keywords scheme="#dhq_keywords">
+		<!--Authors may suggest one or more keywords from the DHQ keyword list,
+		visible at http://www.digitalhumanities.org/dhq/taxonomy.xml;
+		these may be supplemented or modified by DHQ editors-->
+			<term corresp="#data_analytics"/>
+			<term corresp="#data_visualization"/>
+			<term corresp="#corpora"/>
+			<term corresp="#nlp"/>
+			<term corresp="#project_management"/>
+			<term corresp="#project_report"/>
+			<term corresp="#tools"/>
+		</keywords>
+		<keywords scheme="#authorial_keywords">
+		<!--Authors may include one or more keywords of their choice-->
+			<list type="simple">
+				<item>text mining</item>
+				<item>digital archives</item>
+				<item>topic modeling</item>
+				<item>word embeddings</item>
+				<item>corpus exploration</item>
+				<item>visualizations</item>
+			</list>
+		</keywords>
+	</textClass>
+</profileDesc>
 ```
 
 ## DHQ-TEI Element Descriptions 
