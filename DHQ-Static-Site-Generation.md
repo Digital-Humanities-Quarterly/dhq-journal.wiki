@@ -20,6 +20,7 @@ DHQ’s static site processes are driven by the build tool [Apache Ant](https://
     <ol>
       <li><a href="#getting-an-article-preview">Getting an article preview</a></li>
       <li><a href="#generating-a-static-copy-of-the-dhq-site">Generating a static copy of the DHQ site</a></li>
+      <li><a href="#making-a-proofing-copy-of-unpublished-dhq-articles">Making a proofing copy of unpublished DHQ articles</a></li>
     </ol>
   </li>
 </ol>
@@ -127,12 +128,14 @@ DHQ’s build file contains these primary targets:
 - `help`: Describe the Ant command format and the primary build targets in depth.
 - `previewArticle`: Create an HTML preview version of a single article.
 - `zipPreviewArticle`: Create a ZIP file which contains the HTML preview for a single article, as well as the site and article assets (CSS, JS, images).
+- `makeInternalPreview`: Generate a proofing copy of the unpublished articles listed in the “editorial” section of `toc.xml`, and possibly the rest of the DHQ site.
 - `generateIssues`: Generate static HTML versions of the DHQ issues and their articles, using XSLT on `toc.xml`.
 - `generateSite`: Run `generateIssues`, then generate a full static copy of DHQ intended for the DHQ server.
+- `compressStatic`: Compress the static copy of DHQ into a ZIP file.
 
 The default target is `previewArticle`.
 
-Excepting `help`, each of the above targets relies on XSLT processing, and so, they require the Saxon processor and its dependencies to be on the classpath when Ant is called. If these resources are missing, Ant will stop and [provide instructions for running the build with Saxon](#ant-with-saxon-for-xsl-transformations).
+Excepting `help` and `compressStatic`, each of the above targets relies on XSLT processing. They require the Saxon processor and its dependencies to be on the classpath when Ant is called. If these resources are missing, Ant will stop and [provide instructions for running the build with Saxon](#ant-with-saxon-for-xsl-transformations).
 
 
 ### Getting an article preview
@@ -148,7 +151,7 @@ The `zipPreviewArticle` target is very similar in that it also stores HTML into 
 
 ### Generating a static copy of the DHQ site
 
-The `generateIssues` and `generateSite` build targets work together to generate a full, static copy of the DHQ website. As part of these targets, Ant sets up a new directory “dhq-static” *next to* the `dhq-journal` repository. By the end of the process, the new folder will contain a full copy of the DHQ website at `dhq-static/dhq/`, and a compressed copy at `dhq-static/dhq.zip`.
+The `generateIssues` and `generateSite` build targets work together to generate a full, static copy of the DHQ website. As part of these targets, Ant sets up a new directory “dhq-static” *next to* the `dhq-journal` repository. By the end of the process, the new folder will contain a full copy of the DHQ website at `dhq-static/dhq/`.
 
 It is worth mentioning that this static version of the site is not a *standalone* version of the site. Every page depends upon CSS and Javascript assets served from `/dhq/`, and as such, the static site can only be fully proofed when stored on a server in the `dhq` directory, e.g. `http://digitalhumanities.org/dhq/`. This is a known weakness in the static site building process, and one we hope to fix soon.
 
@@ -163,6 +166,31 @@ The full static site generation process (`generateSite`) looks like this:
 2. Run the `generateSite` target, which:
     1. copies article resources into the expected `dhq/vol/#/#/######` directories;
     2. copies submissions text files and most web assets (excluding `lib` and `tests`);
-    3. transforms the test file to create `starter.html` in the static directory;
-    4. generates full HTML pages from the snippets in the `about`, `contact`, `news`, `people`, and `submissions` folders; and
-    5. compresses the contents of `dhq-static/dhq/` into `dhq-static/dhq.zip`.
+    3. generates full HTML pages from the snippets in the `about`, `contact`, `news`, `people`, and `submissions` folders; and
+    4. zips up all article XML to be served out of the `data` folder.
+
+This build target does not compress the full website into a ZIP file. However, if you would like to make a backup, you can do this manually by running:
+```shell
+ant compressStatic
+```
+
+The resulting ZIP file will appear in the `dhq-static` directory.
+
+
+### Making a proofing copy of unpublished DHQ articles
+
+The `makeInternalPreview` build target generates a web version of as-yet-unpublished DHQ articles for proofing by DHQ editors and authors. When you run this build, Ant will prompt you to decide whether or not to include the whole DHQ site in the proofing copy:
+```shell
+> ant makeInternalPreview  
+Buildfile: /Users/aclark/Documents/DHQ/dhq-journal/build.xml
+
+makeInternalPreview:
+    [input] Do you want to proof the full DHQ site? If so, type "true".
+    [input] To proof only the internal preview, hit the return key or type "false". (true, [false])
+
+```
+If you are using the command line, you can [set the property `do.proofing.full` as part of your Ant command](#setting-property-values-ahead-of-time).
+
+The proofing copy will be available in the “dhq-static” directory, created *next to* the `dhq-journal` repository. Whichever portions of the DHQ site you requested will be available in the `dhq-static/dhq-preview/` folder.
+
+Under the hood, this build target calls either `generateIssues` or `generateSite`, depending on how much of the site is included in the preview. As such, the HTML output has all of the same limitations of those targets. Namely, links to other pages may not work unless placed on a server.
