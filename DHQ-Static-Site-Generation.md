@@ -13,7 +13,13 @@ DHQ’s static site processes are driven by the build tool [Apache Ant](https://
           <li><a href="#setting-property-values-ahead-of-time">Setting property values ahead of time</a></li>
         </ol>
       </li>
-      <li><a href="#running-ant-from-oxygen">Running Ant from oXygen</a> (To do)</li>
+      <li><a href="#running-ant-from-oxygen">Running Ant from oXygen</a>
+        <ol>
+          <li><a href="#importing-the-scenarios">Importing the oXygen scenarios</a></li>
+          <li><a href="#selecting-an-ant-scenario">Selecting an Ant scenario</a></li>
+          <li><a href="#re-running-a-scenario">Re-running a scenario</a></li>
+        </ol>
+      </li>
     </ol>
   </li>
   <li><a href="#build-targets">Build targets</a>
@@ -29,7 +35,7 @@ DHQ’s static site processes are driven by the build tool [Apache Ant](https://
 
 ## Installing Ant
 
-In order to run an Ant build, you will first need to have Ant installed. If you only plan to run Ant through the oXygen editor, you don’t have to do anything special — oXygen comes bundled with Ant and will be able to process your build file without any additional installation from you. If you plan to run Ant through the Terminal (command line), however, please keep reading.
+In order to run an Ant build, you will first need to have Ant installed. If you only plan to [run Ant through the oXygen editor](#running-ant-from-oxygen), you don’t have to do anything special — oXygen comes bundled with Ant and will be able to process your build file without any additional installation from you. If you plan to run Ant through the Terminal (command line), however, please keep reading.
 
 You should check to see if you already have Ant installed by running `ant -version` from your Terminal. If Ant is installed, you should see a message that includes the version number and compilation date of your copy of Ant. If Ant is *not* installed, the Terminal will report that the command was not found.
 
@@ -116,7 +122,41 @@ ant -lib common/lib -Darticle.id=000668 previewArticle
 
 ### Running Ant from oXygen
 
-*TO DO*
+Currently, three transformation scenarios are available for oXygen:
+
+- `makeInternalPreview`
+- `previewArticle`
+- `zipPreviewArticle`
+
+
+#### Importing the scenarios
+
+Before you can run the Ant scenarios, you will first have to import them. To do so:
+
+1. Click the "Options" menu.
+2. Select "Import transformation scenarios..."
+3. Navigate to the `dhq-journal/` directory.
+4. Click into the `common/` directory.
+5. Click into the `xslt/` directory.
+6. Select the file `static-site.scenarios`.
+7. Hit the "Open" button.
+8. Decide which scenarios you would like to import. (There is no harm in leaving them all selected.)
+9. Optionally, select "Global Options" for storage. (If you make heavy use of oXygen's [Projects feature](https://www.oxygenxml.com/xml_editor/xml_project.html), you may wish to use "Project Options" instead.)
+10. Hit the "Import" button.
+
+Once the scenarios are imported, you can use them while editing any file saved to the DHQ Journal repository.
+
+#### Selecting an Ant scenario
+
+To run an Ant build target, open the "[Configure Transformation Scenarios](https://www.oxygenxml.com/doc/versions/26.0/ug-editor/topics/configure-transformation-dialog.html#configure-transformation-dialog)" dialog box by clicking the wrench-with-a-play-button button in the toolbar, hitting <kbd>Command Shift C</kbd> (on a Mac), or hitting <kbd>Control Shift C</kbd> (on Windows). You can also get to this dialog by selecting the "Document" menu option, then "Transformations", then "Configure Transformation Scenarios".
+
+Once in "Configure Transformation Scenarios", you can start typing "DHQ" into the search bar to narrow your options down to the scenarios you've just imported. Check the scenario you'd like to apply, then hit "Apply associated". Note that while it is possible to run multiple scenarios, it is _not_ recommended to select multiple Ant targets here. Uncheck all but the one scenario you're most interested in.
+
+When you hit "Apply associated", you will initiate an Ant build. Oxygen may prompt you for information (such as an article ID). It will then show you any Ant messages that appear during the transformation. Finally, when Ant is done, oXygen will open a file in your browser, allowing you to check the results.
+
+#### Re-running a scenario
+
+To re-run the same transformation while the same file is open, you can click the play button to "Apply transformation scenario(s)", hit <kbd>Command Shift T</kbd> (on a Mac), or <kbd>Control Shift T</kbd> (on Windows).
 
 
 ***
