@@ -124,9 +124,8 @@ ant -lib common/lib -Darticle.id=000668 previewArticle
 
 Currently, three transformation scenarios are available for oXygen:
 
-- `makeInternalPreview`
-- `previewArticle`
-- `zipPreviewArticle`
+- `makeInternalPreview` (See “[Making a proofing copy of unpublished DHQ articles](#making-a-proofing-copy-of-unpublished-dhq-articles)”)
+- `previewArticle` and `zipPreviewArticle` (See “[Getting an article preview](#getting-an-article-preview)”)
 
 
 #### Importing the scenarios
