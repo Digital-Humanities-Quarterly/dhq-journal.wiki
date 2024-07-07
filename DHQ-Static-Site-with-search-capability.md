@@ -1,8 +1,16 @@
+[Note — This page is not a set of fleshed-out instructions for beginners, but rather more of a crib sheet for myself that has been somewhat expanded in the hopes of being useful to others.]
+
 A search feature can be added to the DHQ static site so that a user can search across all articles for a particular string. This feature is currently supported through the [University of Victoria Endings Project StaticSearch tool](https://endings.uvic.ca/staticSearch/docs/) (hereafter “UVEPSS”) tool.
 
 This capability has been added to the main Ant configuration file `build.xml` [described elsewhere](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Static-Site-Generation). For basic instructions on installing or running ant, see that page.
 
-This page is not a set of fleshed-out instructions for beginners, but rather more of a crib sheet for myself that has been slightly expanded in the hopes of being useful to others.
+# How UVEPSS works
+
+UVEPSS (which some would call UVPESS) is a software package that reads in a set of well-formed HTML5 files, and generates a full-text index into them, and an HTML search page that can be used for searching them. The index is entirely in JSON; thus it provides a search interface to a website without any dependency on a server-side database.
+
+At its very core, UVEPSS reads the HTML5 files, and for each word it encounters (after ignoring various parts of the file, ignoring stop words, and performing stemming on the remaining words) writes into a JSON file whose filename is the word that was found a JSON object that records where that word was found. So, e.g., the words “swallow”, “swallows”, “swallow’s”, and “swallowed” currently occur 34 times in DHQ articles. Thus UVEPSS creates a file `swallow.json` that has 34 entries, each pointing to one occurrence.
+
+# Getting UVEPSS to work for (static) DHQ
 
 To build a static DHQ with search capability you can follow these steps.
 
