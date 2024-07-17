@@ -211,7 +211,6 @@ The `<q>` element is used to represent words or phrases (other than technical te
 
 * expressing ironic distance: the "benevolent" motivations in this case were starkly illustrated...
 * drawing attention to specific usages: the"dungeon" in this case is intended metaphorically...
-* identification of words as words: when we consider the word "phthisis" we are immediately struck...
 
 The `<q>` element should only be used in cases where neither `<quote>`, `<said>`,  or  `<term>` is appropriate.
 
@@ -315,7 +314,7 @@ If the author has several different code notebooks and wants the reader to just 
 The `<quote>` element is used for quotations of material from outside the text (e.g. other articles, books, aphorisms, etc.).
 
 * The `@rend` attribute takes values &quot;inline&quot; and &quot;block&quot;; inline quotations will be formatted with quotation marks; block quotations will be set off as blocks.
-* The `@source` attribute carries a pointer to the associated <bibl> in the bibliography.
+* The `@source` attribute carries a pointer to the associated `<bibl>` in the bibliography.
 * When accompanied by a bibliographic citation (encoded as `<ptr>` or `<ref>`), a quote should be enclosed within a `<cit>` element to associate the quote and the citation.
 
 #### cit `<cit>` 
@@ -361,18 +360,41 @@ The `<bibl>` element carries up to four attributes:
 * `@sortKey` which allows for forcing correct alphabetization with diacritics or lowercase prefixes.
 * `@key` whose value is used as a lookup/link to the Biblio database
 
-The value of `@xml:id` should take the form "lastnameYYYY", where YYYY is the four-digit year of publication. If there is more than one item by the same author in the same year, then letters may be used for disambiguation: smith2008a, smith2008b, etc. ID values should always be all lower case and should not contain diacritics or punctuation. For multi-author items, use the last name of the first author only followed by &quot;_etal&quot; no matter the number of additional authors. If there is no date associated with the reference, then the `@xml:id` may be just the last name or other identifying information.
+Below the explanation of all four attributes, is a [table with examples](#Examples) of a multiple fictitious references and the values an encoder could use for each.
 
-The value of the `@label` attribute should be the label that will be displayed in the text when the item is cited, e.g. Smith 2008. The label should be the last name(s) of the authors plus the four-digit year of publication, separated by a space, without a comma. If there is no date associated with the reference, use &quot;n.d.&quot; in place of the date. For multi-author items, use the Harvard Reference Style convention of abbreviating with "et al." for items with four or more authors. Some useful examples:
+##### `@xml:id`
 
-* Smith 2008
-* Smith and Jones 2008
-* Smith et al. 2008
-* Sinclair-Smith 2008
+In ideal cases, the value of `@xml:id` should take the form "lastnameYYYY", where YYYY is the four-digit year of publication. If there is more than one item by the same author in the same year, then letters may be used for disambiguation: smith2008a, smith2008b, etc. ID values should always be all lower case and should not contain diacritics or punctuation. This means accent marks, hypens, spaces, etc. should all be dropped for the purposes of the `@xml:id`.
 
-The value of `@sortKey` is given only when necessary (i.e. if a particular record is not sorting in the correct place in the output). `@sortKey` can be used to approximate the spelling of a name so that it is alphabetized properly in the article's bibliography, rather than sorted by its Unicode character value. For example, a reference where the `@label` is &quot;Jørgensen 2008&quot; should also be given a `@sortKey` attribute whose value is &quot;Jorgensen&quot;. Doing so would correctly place the reference to Jørgensen 2008 alphabetically after James 1999, but before Judge 2011. Using `@sortKey` is also necessary to properly order names like &quot;de Vries&quot; or &quot;van der Wal,&quot; which would be given `@sortKey` values of &quot;Devries&quot; and &quot;Vanderwal&quot; respectively.
+For multi-author items, use the last name of the first author only followed by &quot;_etal&quot; no matter the number of additional authors. If there is no date associated with the reference, then the `@xml:id` may be just the last name or other identifying information. When there is no obvious author (cases like items published by a professional association, a corporate website, or a government document), use whatever short form reference will be easy for you, the encoder, to remember *and* is consistent across other similar items in the bibliography. For example, consider beginning every item written by the Library of Congress with "loc" rather than some also beginning with "library".
 
-The value of `@key` is typically the same as `@xml:id,` unless the disambiguation characters within the DHQ article are different from those used within Biblio.
+##### `@label`
+
+The value of the `@label` attribute should be the label that will be displayed in the text when the item is cited, e.g. Smith 2008. In ideal cases, the label should be the last name(s) of the authors plus the four-digit year of publication, separated by a space, without a comma. The value of `@label` should look like the way an author spells their own last name, *including* diacritics, spaces, hypens, etc.
+
+If there is no date associated with the reference, use &quot;n.d.&quot; in place of the date. For multi-author items, use the Harvard Reference Style convention of abbreviating with "et al" for items with four or more authors. As with `@xml:id`, when authorship cannot be attributed to a clear person or list of people, use your best judgement to be concise while retaining distinguishing information. A good `@label` is brief, but distinctive.
+
+##### `@sortKey`
+
+The value of `@sortKey` is given only when necessary (i.e. if a particular record is not sorting in the correct place in the output). `@sortKey` can be used to approximate the spelling of a name so that it is alphabetized properly in the article's bibliography, rather than sorted by its Unicode character value. For example, a reference where the `@label` is &quot;Jørgensen 2008&quot; should also be given a `@sortKey` attribute whose value is &quot;Jorgensen&quot;. Doing so would correctly place the reference to Jørgensen 2008 alphabetically after James 1999, but before Judge 2011. Using `@sortKey` is also necessary to properly order names like &quot;de Vries&quot; or &quot;van der Wal,&quot; which would be given `@sortKey` values of &quot;Devries&quot; and &quot;Vanderwal&quot; respectively. Capitalization is important in this case, since the sorting happens based upon Unicode character values, which are ordered first by uppercase letters and then by lowercase letters.
+
+##### `@key`
+
+The value of `@key` is typically the same as `@xml:id,` unless the disambiguation characters within the DHQ article are different from those used within Biblio. Regular encoding does not use `@key`.
+
+##### Examples
+
+|Harvard Citation (abbreviated)|`@xml:id`|`@label`|`@sortKey`|
+|:--|:--|:--|:--|
+|Lee, James (2008) *Discourses on...*|lee2008|Lee 2008|n/a|
+|Smith, John and Jones, Diana (1998) "Some thoughts about..."|smith_etal1998|Smith and Jones 1998|n/a|
+|Duncan, S., et al (1975) *Stories about...*|duncan_etal1975|Duncan et al 1975|n/a|
+|Sinclair-Jackson, Kris (2013) "Results from..."|sinclairjackson2013|Sinclair-Jackson 2013|n/a|
+|Gärtner, P. (1956) "On the origins of..."|gartner1956|Gärtner 1956|Gartner|
+|*Constitutions of the Association for...*|constitutions|Constitutions n.d.|n/a|
+|Alliance of Digital Humanities Organizations (1904) "Documents from before..."|adho1904|ADHO 1904|Adho|
+|Newman, A. (2018) "Preliminary results..."|newman2018a|Newman 2018(a)|n/a|
+|Newman, A. (2018) "Results after thinking some more..."|newman2018b|Newman 2018(b)|n/a|
 
 #### ptr `<ptr>` 
 
