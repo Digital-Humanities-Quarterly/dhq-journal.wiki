@@ -7,6 +7,8 @@
 
 [Encoding Checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Encoding-Checklist)
 
+[Publication Checklist](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/Publication-Checklist)
+
 [Encoding Documentation](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Encoding-Documentation)
 
 ## Keywords Resources
