@@ -18,6 +18,7 @@ For the new "preview" issue:
 
 For the new "current" issue:
 * on the `<journal>` element, change `preview="true"` to `current="true"`
+* remove the `current="true"` value from the previous current issue
 * add a comment at the start of the `<journal>` element indicating the date the issue was published
 
 Additional steps:
