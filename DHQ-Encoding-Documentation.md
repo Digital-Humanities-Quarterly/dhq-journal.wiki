@@ -684,7 +684,7 @@ If the author has several different code notebooks and wants the reader to just 
 ### Live Code
 In situations where the author includes HTML code (or potentially other code) that needs to be executed (and hence needs to be embedded in the TEI markup and passed through for execution to the HTML output) DHQ uses a custom element `<dhq:passThroughCode>`.
 
-#### dhq:passThroughCode `<dhq:passThroughCode>`
+#### Pass Through Code `<dhq:passThroughCode>`
 This element can contain any well-formed fragment of XHTML code. This element can be treated as analogous to `<dhq:example>` and can go in the same kinds of places: either within or between paragraphs. However, if it needs a DHQ caption/heading it can also go inside a `<dhq:example>` element, with a `<head>` as the first child. The `@lang` attribute (not `@xml:lang)` indicates what formal language, such as XHTML, the code in question is expressed in. The `@rend` attribute indicates whether the code sample should be treated as an inline or block element. Typical uses for this element include:
 
 * embedded iFrames (for instance, to embed maps, visualizations, examples from other sites)
