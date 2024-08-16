@@ -87,7 +87,7 @@ To embed a complete separate text within a DHQ article (for instance, a letter, 
 #### Notes `<note>` 
 Notes in DHQ articles are encoded with the `<note>` element, which is placed at the location of the note anchor in the original manuscript. When the article is transformed, the note will be moved to the end of the document, and a note anchor will be generated that provides a link to the note.
 
-#### dhq:example `<dhq:example>` 
+#### Structured Example `<dhq:example>` 
 The `<dhq:example>` element is used for any kind of structured examples, including sample code and non-code examples, that includes a caption/heading or requires some internal markup beyond `<hi>`. and do not require exact preservation of white space (for instance, a sample text that will be discussed in the article). This is a DHQ-specific element; it contains an optional `<head>` followed by the sample text (which may be encoded with `<floatingText>`, `<eg>`, or with other structural elements such as `<p>`, `<sp>`, etc. as needed). *This description requires updating to reflect usage of `<dhq:caption>` as of August 2024*
 
 [↑ Back to Elements Description](#elements-description)
