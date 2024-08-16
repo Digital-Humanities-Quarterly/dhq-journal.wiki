@@ -147,7 +147,7 @@ The `<name>` element is used to encode names in the text: typically the names of
 
 ### Appearance
 
-#### hi `<hi>` 
+#### Style Highlighting `<hi>` 
 The `<hi>` element is a fall-back element used to apply necessary formatting that is not driven by one of the more semantically distinctive elements provided in the schema. For instance, it might be used to represent superscripts or subscripts, or to highlight a portion of a code sample to bring it to the reader's attention. Its `@rend` attribute takes the following values:
 
 * bold
@@ -266,7 +266,7 @@ out by new technology</quote>
 
 ### Citation Mechanics
 
-#### bibl `<bibl>` 
+#### Bibliographic Items `<bibl>` 
 The `<bibl>` element is used to encode individual items in the bibliography for the article. In the future, most bibliographic items will be stored in a comprehensive bibliographic database and their data will be extracted and imported automatically into DHQ articles. However, all items will be represented by a "stub" `<bibl>` element, typically carrying an attribute that will point to the full bibliographic record in the database. Some items may be unsuitable for inclusion in Biblio, either because they are too odd or because they are too article-specific (e.g. "Personal interview with the author, June 2008"). These should receive a full bibliographic entry in the article itself.
 
 The `<bibl>` element carries up to four attributes:
@@ -307,7 +307,7 @@ The value of `@key` is typically the same as `@xml:id,` unless the disambiguatio
 |Newman, A. (2018) "Preliminary results..."|newman2018a|Newman 2018(a)|n/a|
 |Newman, A. (2018) "Results after thinking some more..."|newman2018b|Newman 2018(b)|n/a|
 
-#### ptr `<ptr>` 
+#### Pointer `<ptr>` 
 The `<ptr>` element is an empty element, used for internal bibliographic references and certain external URIs. Its `@loc` attribute can be used to provide a page number or page range (for printed sources) or a section or paragraph number (for online sources).
 
 The `<ptr>` element is used in three cases:
@@ -324,7 +324,7 @@ For display purposes, the information encoded with `<ptr>` will be presented eit
 
 For values of `@loc` that are not simple page numbers, a prefix should be included that indicates what kind of reference number is being used (e.g., ¶1 or §7.3 or Folder 9A. DHQ uses the pilcrow and section symbol rather than writing the words out. The value of `@loc` will be displayed exactly as encoded.
 
-#### ref `<ref>` 
+#### Reference `<ref>` 
 The `<ref>` element is very similar to `<ptr>`, but it must contain content. It is used for several purposes:
 
 * cases where the wording of a bibliographic reference is significant and needs to be preserved. For instance, &quot;McGann 2006, 16 (emphasis in original)&quot;. In these cases, page number information needs to be represented in the content of `<ref>` as well as on `@loc,` so that it is accessible to readers and for processing.
@@ -348,7 +348,7 @@ Where a citation accompanies an epigraph, it may be desirable for aesthetic reas
 
 ### Images and Media
 
-#### figure `<figure>` 
+#### Figure `<figure>` 
 Figures are encoded with the `<figure>` element. It contains several child elements:
 
 * an optional `<head>` containing whatever text the author has supplied to describe the figure (a heading with the figure number will be automatically generated and any author-supplied heading will be appended to this)
@@ -362,11 +362,11 @@ If necessary, to control the size of a figure in the article display, the height
 
 Image files should be named figure01.jpg (etc.).
 
-#### dhq:caption `<dhq:caption>` 
+#### Captions `<dhq:caption>` 
 *This item needs to be updated to reflect changes in August 2024*
 The `<dhq:caption>` element is now deprecated in favor of `<head>`. The following information is provided for historical purposes only. `<dhq:caption>` was a DHQ-specific element used to encode captions (of figures, tables, and examples). ~~It may contain plain text with phrase-level elements, or a series of paragraphs. The content is supplied by the author; if none is supplied, the element is not needed. This element was only used for captions that contain significant internal structure (such as paragraphing).~~
 
-#### figDesc `<figDesc>` 
+#### Alt-Text `<figDesc>` 
 The `<figDesc>` element contains a short description of the accompanying figure, to be used when the image itself cannot be viewed or displayed. DHQ typically supplies the contents of `<figDesc>` but in cases where specialized knowledge is required the author should supply a description. Key points in writing a figure description:
 
 * The figure description should be short: from a short phrase to a sentence in length in most cases
@@ -376,13 +376,13 @@ The description should convey the image’s meaning or purpose in the context of
 * Do not reuse the text from the image caption, as the repetition is not necessary for visual or audio access to the article.
 * For graphs, focus on the meaning or outcomes of the data, rather than what the chart looks like. Consider the following template by Amy Cesal as a beginning point: “[chart type] of [type of data] where [ reason for including chart]”. You may need to deviate from this form to avoid redundancy or provide the most appropriate description for the context.
 
-#### graphic `<graphic>` 
+#### Graphi `<graphic>` 
 The `<graphic>` element is an empty element; it carries a `@url` attribute that points to the relevant image file. It should use a relative path and point to the resources directory for the article, as in the example below. If necessary to control the size of the image, use the `@style` attribute and include a CSS height property with a value that gives the number of pixels, as in the example below.
 ```
 <graphic url="resources/images/figure01.jpg" style="height: 100px;">
 ```
 
-#### media `<media>` 
+#### Media `<media>` 
 Embedded audio and video materials are encoded using `<media>`. In both cases the `@mimeType` attribute indicates what format the audiovisual resource is in, and the `@url` attribute provides a file path or URL to the resource. 
 
 ##### Audio
@@ -493,13 +493,13 @@ Cells can also be made to span multiple rows using the `@rows` attribute. If a c
 
 ### XML
 
-#### gi `<gi>` 
+#### Generic Identifier `<gi>` 
 The `<gi>` element is used to encode the name of an XML element (without attributes). It will typically be formatted in a way that signals this fact: e.g. by enclosing it within angle brackets. For XML tags that include attributes, use `<code>` (and include the angle-bracket delimiters since those will not be supplied automatically).
 
-#### att `<att>` 
+#### Attribute `<att>` 
 The `<att>` element is used to encode the name of an XML attribute. It will typically be formatted in a way that signals this fact: e.g. using the conventional @ prefix.
 
-#### val `<val>` 
+#### Value `<val>` 
 The `<val>` element is used to encode an XML attribute value. It will typically be formatted in a way that signals this fact: e.g. by enclosing it within straight quotation marks.
 
 [↑ Back to Elements Description](#elements-description)
@@ -516,10 +516,10 @@ Representing markup and code samples within the context of an XML-encoded articl
 
 The elements below represent different semantic constructs, and also produce specific formatting behaviors. Many of them can also be used in combination with a CDATA section.
 
-#### code `<code>` 
+#### Code (brief examples) `<code>` 
 The `<code>` element is used for short snippets of code (such as XML or programming languages), typically no more than a single line. It is treated as an inline element for display purposes, so it will wrap with the text that surrounds it. By default, its contents will typically be displayed in a fixed-width font. As with the `<eg>` element, if the contents of `<code>` are XML, they will need to be enclosed within a CDATA section or else the individual characters will need to be escaped. This is done by typing `&lt;`tag-content`&gt;`.
 
-#### eg `<eg>` 
+#### Code (longer examples) `<eg>` 
 The `<eg>` element is used to encode multi-line literal examples, which may be sample code or other material that needs to be presented with its formatting and line breaks intact. The contents of `<eg>` should be enclosed inside a CDATA section, which will protect the formatting and line breaks. The `<eg>` element is treated as a block-level element for display purposes, so it will be set off from the surrounding text and all internal white space and lineation will be preserved. By default its contents will be displayed in a fixed-width font. Within `<eg>`, the `<hi>` element is permitted to allow for highlighting of significant sections, and the `<formula>` element is permitted to allow for the representation of mathematical expressions. (See for instance article 000526.xml.) However, if the code sample is XML (and hence the `<eg>` element contains a CDATA section), the `<hi>` element cannot be nested directly within the CDATA section. Instead, the contents of `<eg>` will need to be broken into sections, working around the `<hi>` elements as needed. Syntax highlighting within a CDATA section is also possible using the `<hi>` element. See the encoding examples article (000000.xml) or article 000699.xml for strategies on adding customized syntax highlighting.
 
 The `@lang` attribute on `<eg>` is required, to designate the language of the code sample, which supports syntax highlighting. We do not provide automated syntax highlighting for all machine languages. If the example is in a language not on our list of supported languages, there are two alternatives:
@@ -556,7 +556,7 @@ If we are encoding mathematical expression ourselves, we recommend using LaTeX, 
 
 Full documentation for MathML is here: [https://developer.mozilla.org/en-US/docs/Web/MathML](https://developer.mozilla.org/en-US/docs/Web/MathML) and a good tutorial is here: [http://danielscully.co.uk/projects/mathml-guide/subsuperscripts.php](http://danielscully.co.uk/projects/mathml-guide/subsuperscripts.php). There is also a sample encoded document in the DHQ templates area in Subversion (TEI_MathJax_sample.xml), and another sample (article 999888.xml) which is visible in the internal preview area. Below we cover the basic encoding that surrounds the mathematical expression, and some of the most common components.
 
-#### formula `<formula>`
+#### Formula `<formula>`
 Mathematical expressions should be encoded within the `<formula>` element.
 `@notation` indicates which notation is being used:
 * notation="tex"
@@ -568,7 +568,7 @@ Mathematical expressions should be encoded within the `<formula>` element.
 
 In the interest of readability, if there is any possibility that an expression would span more than a line of text, its `@rend` should be set to "block."
 
-#### TeX 
+#### TeX (or LaTeX)
 For expressions encoded with TeX, inline expressions must begin with \\\( and end with \\\) (i.e. escaped parentheses). Block-level expressions must begin and end with a double dollar sign ($$). These delimiters are a signal to the JavaScript that processes the display, letting it know which parts of the code are TeX.
 
 Examples: 
