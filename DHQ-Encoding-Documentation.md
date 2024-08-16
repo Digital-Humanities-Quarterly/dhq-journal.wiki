@@ -8,7 +8,7 @@ Other useful materials:
 
 ***
 ## Specialized Encoding Situations
-Quick links: [Encode Article Keywords](#encoding-article-keywords) | [Make Revisions to a Published Article](#post-publication-major-revisions) | [Add [Code Notebooks and Data Sets](#code-notebooks-and-data-sets) | [Live Code](#live-code) | [Special Characters](#special-characters)
+Quick links: [Encode Article Keywords](#encoding-article-keywords) | [Make Revisions to a Published Article](#post-publication-major-revisions) | [Code Notebooks and Data Sets](#code-notebooks-and-data-sets) | [Live Code](#live-code) | [Use Special Characters](#special-characters)
 ***
 ## Elements Description
 | Category | Elements |
