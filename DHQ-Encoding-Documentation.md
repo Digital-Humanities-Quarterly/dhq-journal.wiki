@@ -14,7 +14,7 @@ Quick links: [Encode Article Keywords](#encoding-article-keywords) | [Make Revis
 | Category | Elements |
 | :--: | :-- |
 | [Structural](#structural) | text, body, div (division), head, epigraph, floatingText, note, dhq:example |
-| [Poetry and Drama](#poetry-and-drama) | lg (Line Group), l (Line), sp (Speaker), stage |
+| [Poetry and Drama](#poetry-and-drama) | lg (line group), l (line), sp (speaker), stage |
 | [Word Use](#word-use) | said, term, q, word, emphasis, name |
 | [Appearance](#appearance) | hi (style highlighting) |
 | [Language](#language) | foreign |
