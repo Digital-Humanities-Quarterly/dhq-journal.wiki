@@ -140,7 +140,7 @@ We regularize this type of usage to be in italics for the journal, even if the a
 > ...in the above passage _ils_ represents a confusing addition to the poetic line, since the French plural is used, despite the poem's subject being singular...
 
 #### Proper Names `<name>` 
-The `<name>` element is used to encode names in the text: typically the names of persons, but also place names and the names of organizations as well. At present this element is not processed in any special way, but in the future we may provide a more detailed rationale for encoding certain types of names (e.g. the names of significant figures in digital humanities) to support analysis. Authors wishing to encode names are free to do so.
+**This element is currently deprecated. We have used it in the past and any existing instances are being retained, but we do not actively encode it.** The `<name>` element has been used in the past to encode names in the text: typically the names of persons, but also place names and the names of organizations as well. At present this element is not processed in any special way, but in the future we may provide a more detailed rationale for encoding certain types of names (e.g. the names of significant figures in digital humanities) to support analysis. Authors wishing to encode names are free to do so.
 
 [↑ Back to Elements Description](#elements-description)
 ***
