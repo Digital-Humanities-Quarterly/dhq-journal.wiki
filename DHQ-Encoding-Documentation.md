@@ -569,7 +569,7 @@ Mathematical expressions should be encoded within the `<formula>` element.
 In the interest of readability, if there is any possibility that an expression would span more than a line of text, its `@rend` should be set to "block."
 
 #### TeX (or LaTeX)
-For expressions encoded with TeX, inline expressions must begin with \\\( and end with \\\) (i.e. escaped parentheses). Block-level expressions must begin and end with a double dollar sign ($$). These delimiters are a signal to the JavaScript that processes the display, letting it know which parts of the code are TeX.
+For expressions encoded with TeX, inline expressions must begin with \\\( and end with \\\) (i.e. escaped parentheses). Block-level expressions must begin and end with a double dollar sign ($$). These delimiters are a signal to the JavaScript that processes the display, letting it know which parts of the code are TeX. Note: because the display depends on JavaScript, mathematical expressions will not display until the article is on the server (it will not work on your locally generated proofing copy).
 
 Examples: 
 
@@ -577,7 +577,7 @@ Examples:
 
 `<formula notation="tex" rend="block">$$ax^2 + bx + c = 0$$</formula>`
 
-You can check the accuracy of the TeX code using a TeX renderer like this one: [http://www.texrendr.com](http://www.texrendr.com)
+You can check the accuracy of the TeX code using a TeX renderer like this one: [http://www.texrendr.com](http://www.texrendr.com). Also, for reference, DHQ has a sample article (999888.xml) with examples of TeX and MathML encoding; you can see the results at the bottom of the internal preview page.
 
 #### MathML 
 For expressions encoded with MathML, no special delimiters are needed, but within the `<formula>` element the MathML encoding must be enclosed within a `<m:math>` element.
