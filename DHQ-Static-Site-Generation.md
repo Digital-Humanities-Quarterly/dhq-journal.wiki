@@ -1,4 +1,4 @@
-DHQ’s static site processes are driven by the build tool [Apache Ant](https://ant.apache.org/manual/index.html). When you run Ant, it will look for a `build.xml` file in your current directory, and use the “targets” defined in that file to execute a series of tasks. [DHQ’s build file](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/static_site_generation/build.xml) can be found in the main directory of the repository, along with the [modifiable properties](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/static_site_generation/build-properties.xml) defined by DHQ.
+DHQ’s static site processes are driven by the build tool [Apache Ant](https://ant.apache.org/manual/index.html). When you run Ant, it will look for a `build.xml` file in your current directory, and use the “targets” defined in that file to execute a series of tasks. [DHQ’s build file](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/build.xml) can be found in the main directory of the repository, along with the [modifiable properties](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/build-properties.xml) defined by DHQ.
 
 ## Page contents
 
@@ -25,7 +25,11 @@ DHQ’s static site processes are driven by the build tool [Apache Ant](https://
   <li><a href="#build-targets">Build targets</a>
     <ol>
       <li><a href="#getting-an-article-preview">Getting an article preview</a></li>
-      <li><a href="#generating-a-static-copy-of-the-dhq-site">Generating a static copy of the DHQ site</a></li>
+      <li><a href="#generating-a-static-copy-of-the-dhq-site">Generating a static copy of the DHQ site</a>
+         <ol>
+           <li><a href="#generating-a-searchable-static-site">Generating a searchable static site</a> (stub)</li>
+         </ol>
+      </li>
       <li><a href="#making-a-proofing-copy-of-unpublished-dhq-articles">Making a proofing copy of unpublished DHQ articles</a></li>
     </ol>
   </li>
@@ -50,9 +54,10 @@ To install Ant from a binary distribution, you can obtain a copy of the current 
 
 This is an overview on how to use Ant with DHQ’s build file. More specific use cases are covered in the [“Build targets” section](#build-targets).
 
-An Ant [build file](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/static_site_generation/build.xml) lists various `<target>`s, each of which represents a separate workflow you might employ. If you do not name the `<target>` you want to execute, Ant will run the target named in the `default` attribute on `<project>`, found at the top of the file.
+An Ant [build file](https://github.com/Digital-Humanities-Quarterly/dhq-journal/blob/main/build.xml) lists various `<target>`s, each of which represents a separate workflow you might employ. If you do not name the `<target>` you want to execute, Ant will run the target named in the `default` attribute on `<project>`, found at the top of the file.
 
 In the DHQ’s build file, the default build target is `previewArticle`, which generates HTML for proofing an article.
+
 
 ### Running Ant from the command line
 
@@ -140,7 +145,7 @@ Before you can run the Ant scenarios, you will first have to import them. To do 
 6. Select the file `static-site.scenarios`.
 7. Hit the "Open" button.
 8. Decide which scenarios you would like to import. (There is no harm in leaving them all selected.)
-9. Optionally, select "Global Options" for storage. (If you make heavy use of oXygen's [Projects feature](https://www.oxygenxml.com/xml_editor/xml_project.html), you may wish to use "Project Options" instead.)
+9. Optionally, select "Global Options" for storage. (If you make heavy use of oXygen’s [Projects feature](https://www.oxygenxml.com/xml_editor/xml_project.html), you may wish to use "Project Options" instead.)
 10. Hit the "Import" button.
 
 Once the scenarios are imported, you can use them while editing any file saved to the DHQ Journal repository.
@@ -152,6 +157,7 @@ To run an Ant build target, open the "[Configure Transformation Scenarios](https
 Once in "Configure Transformation Scenarios", you can start typing "DHQ" into the search bar to narrow your options down to the scenarios you've just imported. Check the scenario you'd like to apply, then hit "Apply associated". Note that while it is possible to run multiple scenarios, it is _not_ recommended to select multiple Ant targets here. Uncheck all but the one scenario you're most interested in.
 
 When you hit "Apply associated", you will initiate an Ant build. Oxygen may prompt you for information (such as an article ID). It will then show you any Ant messages that appear during the transformation. Finally, when Ant is done, oXygen will open a file in your browser, allowing you to check the results.
+
 
 #### Re-running a scenario
 
@@ -170,9 +176,12 @@ DHQ’s build file contains these primary targets:
 - `makeInternalPreview`: Generate a proofing copy of the unpublished articles listed in the “editorial” section of `toc.xml`, and possibly the rest of the DHQ site.
 - `generateIssues`: Generate static HTML versions of the DHQ issues and their articles, using XSLT on `toc.xml`.
 - `generateSite`: Run `generateIssues`, then generate a full static copy of DHQ intended for the DHQ server.
+- `generateSiteToGo`: Run `generateSite`, then ZIP the static site directory for portability (such as to a server).
+- `generateSearchable`: Run `generateSite`, then generates the Static Search index from the DHQ articles.
+- `generateSearchableToGo`: Run `generateSearchable`, then ZIP the static site directory for portability (such as to a server).
 - `compressStatic`: Compress the static copy of DHQ into a ZIP file.
 
-The default target is `previewArticle`.
+If you don’t include a target name and just run `ant`, you will run the `help` target.
 
 Excepting `help` and `compressStatic`, each of the above targets relies on XSLT processing. They require the Saxon processor and its dependencies to be on the classpath when Ant is called. If these resources are missing, Ant will stop and [provide instructions for running the build with Saxon](#ant-with-saxon-for-xsl-transformations).
 
@@ -192,7 +201,7 @@ The `zipPreviewArticle` target is very similar in that it also stores HTML into 
 
 The `generateIssues` and `generateSite` build targets work together to generate a full, static copy of the DHQ website. As part of these targets, Ant sets up a new directory “dhq-static” *next to* the `dhq-journal` repository. By the end of the process, the new folder will contain a full copy of the DHQ website at `dhq-static/dhq/`.
 
-It is worth mentioning that this static version of the site is not a *standalone* version of the site. Every page depends upon CSS and Javascript assets served from `/dhq/`, and as such, the static site can only be fully proofed when stored on a server in the `dhq` directory, e.g. `http://digitalhumanities.org/dhq/`. This is a known weakness in the static site building process, and one we hope to fix soon.
+The build target `generateSiteToGo` additionally ZIPs all content in `dhq-static/dhq/` and stores the archive as `dhq-static/dhq.zip`.
 
 Since `generateSite` runs the `generateIssues` target, you will likely find that running `generateSite` alone will serve your needs. You may wish to run `generateIssues` on its own in order to test changes to the XSLT stylesheets, however.
 
@@ -208,12 +217,16 @@ The full static site generation process (`generateSite`) looks like this:
     3. generates full HTML pages from the snippets in the `about`, `contact`, `news`, `people`, and `submissions` folders; and
     4. zips up all article XML to be served out of the `data` folder.
 
-This build target does not compress the full website into a ZIP file. However, if you would like to make a backup, you can do this manually by running:
+Unlike `generateSiteToGo`, the `generateSite` build target does not compress the full website into a ZIP file. However, if you already ran `generateSite` and would like to make a backup, you can do this manually by running:
 ```shell
 ant compressStatic
 ```
 
 The resulting ZIP file will appear in the `dhq-static` directory.
+
+#### Generating a searchable static site
+
+The `generateSearchable` and `generateSearchableToGo` builds are described in the “[DHQ Static Site with search capability](https://github.com/Digital-Humanities-Quarterly/dhq-journal/wiki/DHQ-Static-Site-with-search-capability)” wiki page.
 
 
 ### Making a proofing copy of unpublished DHQ articles
