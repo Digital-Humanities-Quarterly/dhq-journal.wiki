@@ -1,12 +1,19 @@
 # Process for publishing DHQ articles and issues
 
-## Publishing individual articles
+## Overall process
+The public DHQ site is published from the main branch. Work on articles, issues, and static content is done in the encoding_workflow branch, and any changes to code or schemas is merged first into that branch.
+
+To publish to the public site from encoding_workflow, create a pull request from encoding_workflow describing the changes that will be included, and then merge that pull request into the main branch.
+
+## Managing the toc.xml file
+
+### Publishing individual articles
 When we publish individual articles, we are moving them from the internal preview space to the public preview space. This process involves the following :
 * Check every article for validity and fix all errors
 * Check every article's metadata: Author name, email address, bio; publication date; article ID
 * For each article being added to public preview, include a comment in the toc.xml file indicating the date when the file was added
 
-## Creating a new "preview" issue and promoting an entire issue to "current" status
+### Creating a new "preview" issue and promoting an entire issue to "current" status
 When we publish a new issue, we create a new preview issue and also promote the previous "preview" issue to "current" status. This process involves the following steps:
 
 For the new "preview" issue:
@@ -22,7 +29,7 @@ For the new "current" issue:
 * add a comment at the start of the `<journal>` element indicating the date the issue was published
 
 ## Additional steps:
-* prior to issuing the pull request to update the public site, we need to update the article recommendations by running the "pull recommendations from DHQ-similar papers" action
+* prior to issuing the pull request to update the public site, update the article recommendations by running the "pull recommendations from DHQ-similar papers" action
 * once the pull request has been merged and the public site has been updated, contact the Communication and Outreach team to let them know the new issue has been published
 * generate PDFs for each article in the new issue and upload them to the server (Julia does this)
 * contact the authors of the newly published articles
