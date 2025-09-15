@@ -14,7 +14,7 @@ When we publish individual articles, we are moving them from the internal previe
 * For each article being added to public preview, include a comment in the toc.xml file indicating the date when the file was added
 
 ### Creating a new "preview" issue and promoting an entire issue to "current" status
-When we publish a new issue, we create a new preview issue and also promote the previous "preview" issue to "current" status. This process involves the following steps:
+When we publish a new issue, we create a new preview issue in the toc.xml file and also promote the previous "preview" issue to "current" status. This process involves the following steps:
 
 For the new "preview" issue:
 * create a new `<journal>` element with an attribute `preview="true"`
