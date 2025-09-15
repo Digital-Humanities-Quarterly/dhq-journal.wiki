@@ -22,6 +22,7 @@ For the new "current" issue:
 * add a comment at the start of the `<journal>` element indicating the date the issue was published
 
 Additional steps:
+* prior to issuing the pull request to update the public site, we need to update the article recommendations by running the "pull recommendations from DHQ-similar papers" action
 * once the server has been updated, contact the Communication and Outreach team to let them know the new issue has been published
 * generate PDFs for each article in the new issue and upload them to the server (Julia does this)
 * contact the authors of the newly published articles
