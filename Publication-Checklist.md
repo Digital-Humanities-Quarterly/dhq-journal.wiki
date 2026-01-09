@@ -5,6 +5,11 @@ The public DHQ site is published from the main branch. Work on articles, issues,
 
 To publish to the public site from encoding_workflow, create a pull request from encoding_workflow describing the changes that will be included, and then merge that pull request into the main branch.
 
+Remember as well a few steps in OJS:
+* move the article to "Production"
+* add the [Published] prefix to the title
+* unassign the Managing Editor and assign the article to the DHQEditor identity
+
 ## Managing the toc.xml file
 
 ### Publishing individual articles
