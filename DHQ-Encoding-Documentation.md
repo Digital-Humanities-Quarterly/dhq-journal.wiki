@@ -186,6 +186,7 @@ The `<foreign>` element is used to encode words and phrases that are in a langua
 | German | de |
 | Greek (modern) | el |
 | Greek (ancient) | grc |
+| Haitian Creole | ht |
 | Hebrew | iw |
 | Hindi | hi |
 | Hungarian | hu |
