@@ -646,6 +646,7 @@ Multilingual articles are encoded using the multilingual article template: dhq_t
 
 * a shared `<back>` containing the bibliography and any other back matter that is shared across all versions of the article (such as a data set or appendix that is not translated)
 
+
 ### Encoding Article Keywords
 When entering article metadata such as author names, author bios, etc., you should also encode the appropriate keywords for the article. Author-defined keywords are found in OJS under **Publication** → **Metadata**. Suggestions for DHQ topic keywords from the author(s) may also be found there, preceded by a \#. Both the author-defined keywords and the DHQ Topic Keywords may also be found in the author's submitted manuscript.
 
