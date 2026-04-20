@@ -625,6 +625,27 @@ Articles 000164.xml and 999882.xml provide examples of this encoding.
 [↑ Back to Top](#start-of-content)
 ***
 
+### Encoding Multilingual Articles
+Multilingual articles are articles that DHQ publishes in more than one language. A multilingual article may have the following components:
+* a version the "default" language: this is the language that the author considers to be the primary language for the article, and it is the language that will be shown to the reader by default.
+* one or more versions in "alternate" languages: these are languages that the author considers to be alternatives to the default language. 
+* one or more abstracts in additional languages, without a full translation ("abstract only")
+
+All multilingual articles must have one "default" language version, plus at least one of the other components. 
+
+Multilingual articles are encoded using the multilingual article template: dhq_translation_template.xml. That template has a specialized structure:
+* a single TEI header with metadata for the article as a whole
+    * a `<title>` element should be included for each language (containing the article title in that language)
+    * a `<dhq:translatorInfo>` element for each human translator should be included
+    * if the article is machine-translated, a `<respStmt xml:id="AI_trans_info_[language code]">` should be included that describes the machine translation process
+    * a `<language>` element for each language should be included, indicating the extent of that language in the article ("default", "alternate", or "abstract only")
+
+* within the `<text>` element, there is a `<group>` containing a separate `<text>` element for each version of the article
+    * each of those nested `<text>` elements must have an @xml:lang attribute indicating the language, a @type attribute indicating whether it is the "default", "alternate" or "abstract only", and a @resp attribute pointing to the author or the human and/or machine translators responsible for the content
+    * if there is back matter that is translated, such as an appendix, the version of that material specific to each language should be in `<back>` within the appropriate nested `<text>`
+
+* a shared `<back>` containing the bibliography and any other back matter that is shared across all versions of the article (such as a data set or appendix that is not translated)
+
 ### Encoding Article Keywords
 When entering article metadata such as author names, author bios, etc., you should also encode the appropriate keywords for the article. Author-defined keywords are found in OJS under **Publication** → **Metadata**. Suggestions for DHQ topic keywords from the author(s) may also be found there, preceded by a \#. Both the author-defined keywords and the DHQ Topic Keywords may also be found in the author's submitted manuscript.
 
