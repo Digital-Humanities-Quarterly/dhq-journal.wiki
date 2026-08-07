@@ -172,6 +172,8 @@ The `<foreign>` element is used to encode words and phrases that are in a langua
 
 | Language | Tag |
 | :-- | :--: |
+| unknown language | x-unk1 (use only in cases where we genuinely cannot identify the language) |
+| non-language (such as emoticons) | zxx |
 | Arabic | ar |
 | Armenian | hy |
 | Basque | eu |
@@ -205,7 +207,7 @@ The `<foreign>` element is used to encode words and phrases that are in a langua
 | Tibetan | bo |
 | Welsh | cy |
 
-[More information about how these language tags function](https://www.w3.org/International/articles/language-tags/) and how to find one which isn't listed here is available. You can also see the [comprehensive language tag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry), the values which are relevant are the "subtag" line.
+[More information about how these language tags function](https://www.w3.org/International/articles/language-tags/), and about how to find one which isn't listed here, is available. You can also see the [comprehensive language tag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry), the values which are relevant are the "subtag" line.
 
 [↑ Back to Elements Description](#elements-description)
 ***
