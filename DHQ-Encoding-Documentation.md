@@ -168,11 +168,11 @@ No other values have any processing attached to them at this time. For unusual s
 ### Language
 #### Foreign `<foreign>` 
 
-The `<foreign>` element is used to encode words and phrases that are in a language other than that of the surrounding text when it is not possible to encode this using a more semantically appropriate element. If any element other than `<foreign>` can be used with an `@xml:lang` attribute, that is preferable. That being said, `<foreign>` also carries an `@xml:lang` attribute which should always be used to indicate what language its contents are in. The values for the `@xml:lang` attribute are two-letter language tag as follows:
+The `<foreign>` element is used to encode words and phrases that are in a language other than that of the surrounding text when it is not possible to encode this using a more semantically appropriate element. If any element other than `<foreign>` can be used with an `@xml:lang` attribute, that is preferable. That being said, `<foreign>` also carries an `@xml:lang` attribute which should always be used to indicate what language its contents are in. The values for the `@xml:lang` attribute are “language tags,” usually only two letters long, as follows:
 
 | Language | Tag |
 | :-- | :--: |
-| unknown language | x-unk1 (use only in cases where we genuinely cannot identify the language) |
+| unknown language | x-unk1 ¹ |
 | non-language (such as emoticons) | zxx |
 | Arabic | ar |
 | Armenian | hy |
@@ -206,6 +206,8 @@ The `<foreign>` element is used to encode words and phrases that are in a langua
 | Spanish | es |
 | Tibetan | bo |
 | Welsh | cy |
+
+¹ Use only in cases where we genuinely cannot identify the language.
 
 [More information about how these language tags function](https://www.w3.org/International/articles/language-tags/), and about how to find one which isn't listed here, is available. You can also see the [comprehensive language tag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry), the values which are relevant are the "subtag" line.
 
