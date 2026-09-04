@@ -209,7 +209,7 @@ The `<foreign>` element is used to encode words and phrases that are in a langua
 
 ¹ Use only in cases where we genuinely cannot identify the language.
 
-[More information about how these language tags function](https://www.w3.org/International/articles/language-tags/), and about how to find one which isn't listed here, is available. You can also see the [comprehensive language tag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry), the values which are relevant are the "subtag" line.
+[More information about how these language tags function](https://www.w3.org/International/articles/language-tags/), and about how to find one which isn't listed here, is available. You can also see the [comprehensive language tag registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry), wherein the most relevant values are  those on the "Subtag:" records.
 
 [↑ Back to Elements Description](#elements-description)
 ***
