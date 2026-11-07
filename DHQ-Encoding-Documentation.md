@@ -382,9 +382,10 @@ The description should convey the image’s meaning or purpose in the context of
 * For graphs, focus on the meaning or outcomes of the data, rather than what the chart looks like. Consider the following template by Amy Cesal as a beginning point: “[chart type] of [type of data] where [ reason for including chart]”. You may need to deviate from this form to avoid redundancy or provide the most appropriate description for the context.
 
 #### Graphic `<graphic>` 
-The `<graphic>` element is an empty element; it carries a `@url` attribute that points to the relevant image file. It should use a relative path and point to the resources directory for the article, as in the example below. If necessary to control the size of the image, use the `@style` attribute and include a CSS height property with a value that gives the number of pixels, as in the example below.
+The `<graphic>` element is an empty element; it carries a `@url` attribute that points to the relevant image file. It should use a relative path and point to the resources directory for the article, as in the example below. If necessary to control the size of the image, use the `@style` attribute and include a CSS height or width property with a value that gives the number of pixels, as in the example below. Use either height or width, not both (which risks distorting the aspect ratio).
 ```
 <graphic url="resources/images/figure01.jpg" style="height: 100px;">
+<graphic url="resources/images/figure01.jpg" style="width: 700px;">
 ```
 
 #### Media `<media>` 
